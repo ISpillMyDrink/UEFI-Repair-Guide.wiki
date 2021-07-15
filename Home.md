@@ -28,7 +28,7 @@
 
 [5. BIOS Repair]()
 + [5.1. Identifying Corrupt Sections]()
-+ [5.2. Serial Information]()
++ [5.2. Serial Information](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Serial-Information)
 + [5.3. Partial Update Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Update-Images)
 
 ***
