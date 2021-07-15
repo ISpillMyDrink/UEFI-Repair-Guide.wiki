@@ -4,19 +4,27 @@
 + [1.3. Intel Converged Security and Manageability Engine (CSME)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Converged-Security-and-Manageability-Engine)
 + [1.4. AMD Platform Security Processor (PSP)]()
 
+***
+
 [2. Programming](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Programming)
 + [2.1. Serial Peripheral Interface]()
 + [2.2. Flash Memory]()
 + [2.3. Programming Hardware]()
 + [2.4. Replacing Flash Chips]()
 
+***
+
 [3. CSME Cleaning]()
 + [3.1. Intel Flash Image Tool]()
 + [3.2. ME Analyzer]()
 + [3.3. The Cleaning Process]()
 
+***
+
 [4. Getting Images]()
 + [4.1 Extracting Manufacturer Updates]()
+
+***
 
 [5. BIOS Repair]()
 + [5.1. Identifying Corrupt Sections]()
