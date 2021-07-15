@@ -1,6 +1,6 @@
 [1. Introduction](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki)
 + [1.1. Unified Extensible Firmware Interface (UEFI)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Unified-Extensible-Firmware-Interface)
-+ [1.2. Chipset / Platform Controller Hub (PCH)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Chipset)
++ [1.2. Chipset / Platform Controller Hub (PCH)]()
 + [1.3. Intel Converged Security and Manageability Engine (CSME)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Converged-Security-and-Manageability-Engine)
 + [1.4. AMD Platform Security Processor (PSP)]()
 
@@ -9,3 +9,16 @@
 + [2.2. Flash Memory]()
 + [2.3. Programming Hardware]()
 + [2.4. Replacing Flash Chips]()
+
+[3. CSME Cleaning]()
++ [3.1. Intel Flash Image Tool]()
++ [3.2. ME Analyzer]()
++ [3.3. The Cleaning Process]()
+
+[4. Getting Images]()
++ [4.1 Extracting Manufacturer Updates]()
+
+[5. BIOS Repair]()
++ [5.1. Identifying Corrupt Sections]()
++ [5.2. Serial Information]()
++ [5.3. Partial Update Images]()
