@@ -44,3 +44,9 @@
 + [7.1. Adding DXE Drivers]()
 + [7.2. Owning the Splash Screen]()
 + [7.3. Disabling the Management Engine]()
+
+***
+
+[8. Experimentation]()
++ [8.1. Listening to the SPI Bus]()
++ [8.2. The Spispy]()
