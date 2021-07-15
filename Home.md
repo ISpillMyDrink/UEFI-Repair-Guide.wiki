@@ -30,3 +30,10 @@
 + [5.1. Identifying Corrupt Sections]()
 + [5.2. Serial Information]()
 + [5.3. Partial Update Images]()
+
+***
+
+[6. EC Firmware]()
++ [6.1. Embedded Controller (EC)]()
++ [6.2. Identifying EC Firmware]()
++ [6.3. Replacing EC Firmware]()
