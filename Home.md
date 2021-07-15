@@ -1,4 +1,4 @@
-1.[Home](https://github.com/<Username>/<Project Name>/wiki)
-+ [<FirstPageName>](https://github.com/<Username>/<Project Name>/wiki/<FirstPageName>)
-+ [<SecondPageName>](https://github.com/<Username>/<Project Name>/wiki/<SecondPageName>)
-+ [<ThirdPageName>](https://github.com/<Username>/<Project Name>/wiki/<ThirdPageName>)
+1.[Introduction](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki)
++ [Unified Extensible Firmware Interface](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/UEFI)
++ [Chipset / Platform Controller Hub](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Chipset)
++ [Intel Converged Security and Manageability Engine](https://github.com/<Username>/<Project Name>/wiki/Intel-Converged-Security-and-Manageability-Engine)
