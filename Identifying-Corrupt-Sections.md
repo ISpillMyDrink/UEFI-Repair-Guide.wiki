@@ -1,0 +1,1 @@
+A few words on obvious indicators of corrupt firmware.
