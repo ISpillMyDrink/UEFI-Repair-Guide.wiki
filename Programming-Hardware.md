@@ -22,3 +22,5 @@ RT809H
 
 
 Xgecu TL866II+ and T56
+- powerful allround programmers
+- expensive compared to stated alternatives, 50€ for the TL866II+ and around 150€ for the T56
