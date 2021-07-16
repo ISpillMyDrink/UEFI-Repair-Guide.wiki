@@ -13,6 +13,8 @@
 + [2.2. Flash Memory]()
 + [2.3. Programming Hardware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Programming-Hardware)
 + [2.4. Replacing Flash Chips](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-Flash-Chips)
+
+
 [3. CSME Cleaning]()
 + [3.1. Intel Flash Image Tool (FIT)]()
 + [3.2. ME Analyzer]()
