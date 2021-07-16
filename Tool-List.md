@@ -6,3 +6,5 @@ The one and only UEFITool, differences between old engine and new engine version
 Intel Engine parser.
 
 
+### [Insyde Image Extractor by LongSoft](https://github.com/LongSoft/InsydeImageExtractor)
+Small tool to identify Insyde Flash Images and extract their image portion.
