@@ -1,6 +1,5 @@
 To understand what the Unified Extensible Firmware Interface (UEFI) is, we firstly need to take a step back
-and look at the history of personal computing from the late 1990s to the early 2000s, specifically the
-Basic Input/Output System (BIOS), UEFIs direct predecessor.
+and take a look at UEFI's direct predecessor, the Basic Input/Output System (BIOS).
 
 The BIOS is firmware used to perform hardware initialization of
 a computer system before any operating system or software can run on the machine.
