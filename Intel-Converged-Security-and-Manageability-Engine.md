@@ -8,4 +8,4 @@ The ME is initialized before the main processor is released from reset and the B
 Therefore it's important that the ME initializes properly as otherwise the system may fail to POST.
 
 
-The ME was created to tackle problems in the world of IT administration and its main function is to serve as the backbone of Intel's Active Management Technology, Intel Boot Guard, and many others.
+The ME was created to tackle problems in the realm of IT administration and its main function is to serve as the backbone of Intel's Active Management Technology, Intel Boot Guard, and many others.
