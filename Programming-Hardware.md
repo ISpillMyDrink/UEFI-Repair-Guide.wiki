@@ -17,9 +17,9 @@ Raspberry Pi
 
 
 
-RT809H
+RT809F
 
-![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/RT809F_Hardware.png)
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/RT809F_Hardware.jpg)
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/RT809F_Software.png)
 
