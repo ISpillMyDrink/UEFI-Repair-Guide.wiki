@@ -1,1 +1,1 @@
-[Inside the InsydeH2O BIOS](https://ristovski.github.io/posts/inside-insydeh2o/)
++ [Inside the InsydeH2O BIOS](https://ristovski.github.io/posts/inside-insydeh2o/)
