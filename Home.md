@@ -40,7 +40,7 @@
 
 ***
 
-[7. BIOS Modding]()
+[7. Modding]()
 + [7.1. Adding DXE Drivers]()
 + [7.2. Owning the Splash Screen]()
 + [7.3. Updating the Management Engine]()
