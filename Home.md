@@ -56,4 +56,5 @@
 
 [List of Tools]()
 
+
 [Further Reading](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Further-Reading)
