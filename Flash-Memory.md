@@ -1,0 +1,1 @@
+Technical background on flash memory, specifically NOR flash.
