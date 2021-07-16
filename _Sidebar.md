@@ -14,6 +14,8 @@
 + [3.1. Intel Flash Image Tool (FIT)]()
 + [3.2. ME Analyzer]()
 + [3.3. The Cleaning Process]()
+
+
 [4. Getting Images]()
 + [4.1 Extracting Manufacturer Updates](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Extracting-Manufacturer-Updates)
 [5. BIOS Repair]()
@@ -24,13 +26,19 @@
 + [6.1. Embedded Controller (EC)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller)
 + [6.2. Identifying EC Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Identifying-EC-Firmware)
 + [6.3. Replacing EC Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-EC-Firmware)
+
+
 [7. Modding]()
 + [7.1. Adding DXE Drivers]()
 + [7.2. Owning the Splash Screen]()
 + [7.3. Updating the Management Engine]()
 + [7.4. Disabling the Management Engine]()
+
+
 [8. Experimentation]()
 + [8.1. Listening to the SPI Bus]()
 + [8.2. The Spispy]()
+
+
 [List of Tools]()
 [Further Reading](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Further-Reading)
