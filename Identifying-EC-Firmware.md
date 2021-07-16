@@ -6,6 +6,10 @@ Firmware for ECs manufactured by ITE can be identified by their magic number in 
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EC_Section_ITE_Hex.PNG)
 
+And here is an example of an UEFI image from a Lenovo NM-B911 board.
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EC_Region.PNG)
+
 ## ENE Firmware
 Firmware for ECs manufactured by ENE can be identified by the string "ENE" within the first couple of bytes.
 Here is an example of an UEFI image from an ASUS UX510UWK board.
