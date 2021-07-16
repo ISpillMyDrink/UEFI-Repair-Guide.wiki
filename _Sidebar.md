@@ -49,7 +49,7 @@
 + [8.2. The Spispy]()
 
 
-[List of Tools]()
+[List of Tools](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Tool-List)
 
 
 [Further Reading](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Further-Reading)
