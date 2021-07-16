@@ -1,0 +1,24 @@
+A few words on some of the more popular programming devices that can handle SPI flash, their benefits,
+and disadvantages.
+
+
+CH341A
+- cheap, programmer itself can cost around 5€
+- whilst VCC is powered by a 3.3V LDO, the CH341A itself is powered by 5V, so all logic signals sent to the SPI flash will be 5V high
+
+
+EZP2019
+- as cheap as the CH341A
+
+
+
+Raspberry Pi
+- functional alternative to specialized programmers
+
+
+
+RT809H
+
+
+
+Xgecu TL866II+ and T56
