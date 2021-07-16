@@ -43,7 +43,8 @@
 [7. BIOS Modding]()
 + [7.1. Adding DXE Drivers]()
 + [7.2. Owning the Splash Screen]()
-+ [7.3. Disabling the Management Engine]()
++ [7.3. Updating the Management Engine]()
++ [7.4. Disabling the Management Engine]()
 
 ***
 
