@@ -3,12 +3,11 @@ these often contain the EC firmware and are easily identified by their size (bet
 ("ENE" as part of the first couple of bytes, or "A5 A5 A5 A5 A5 A5" in hexadecimal for ITE chips).
 
 ## ITE Firmware
-***
-
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EC_Section_ITE_UEFITool.PNG)
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EC_Section_ITE_Hex.PNG)
 
+## ENE Firmware
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EC_Section_ENE_UEFITool.PNG)
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EC_Section_ENE_Hex.PNG)
