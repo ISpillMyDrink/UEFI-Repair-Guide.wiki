@@ -1,5 +1,3 @@
-Purpose of this guide and general description of the content.
-
 ## [1.1. Unified Extensible Firmware Interface (UEFI)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Unified-Extensible-Firmware-Interface)
 
 
