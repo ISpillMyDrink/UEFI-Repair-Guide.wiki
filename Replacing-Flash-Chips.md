@@ -1,6 +1,6 @@
 Relevant specifications to look out for when replacing SPI flash.
 
-### Vendor Specific Component Capabilities
+## Vendor Specific Component Capabilities
 For Intel-based systems it's important to choose replacement flash that is contained in the Management Engine's
 Vendor Specific Component Capabilities (VSCC) table.
 To check this we can open the dumped UEFI image from our original flash with UEFITool.
