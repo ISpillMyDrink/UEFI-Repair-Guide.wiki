@@ -1,4 +1,4 @@
-[Home](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/)
+[Index](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/)
 
 
 [1. Introduction](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki)
