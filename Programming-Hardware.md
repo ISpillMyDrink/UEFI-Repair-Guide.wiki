@@ -23,7 +23,7 @@ and disadvantages.
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/RT809F_Software.png)
 
 
-### Xgecu TL866II+ and T56
+### Xgecu TL866II/T56
 - powerful allround programmers
 - functional software, easy to use, with powerful features
 - expensive compared to stated alternatives, 50€ for the TL866II+ and around 150€ for the T56
