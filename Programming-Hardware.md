@@ -11,6 +11,8 @@ and disadvantages.
 ### EZP2019
 - as cheap as the CH341A
 
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EZP2019_Software.png)
+
 
 
 ### Raspberry Pi
