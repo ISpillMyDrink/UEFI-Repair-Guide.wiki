@@ -21,7 +21,7 @@
 + [3.3. The Cleaning Process]()
 
 
-[4. Getting Images]()
+[4. Getting Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Getting-Images)
 + [4.1 Extracting Manufacturer Updates](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Extracting-Manufacturer-Updates)
 
 
