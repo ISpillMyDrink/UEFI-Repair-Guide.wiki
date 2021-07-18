@@ -16,5 +16,3 @@ Here is an example of an UEFI image from an ASUS UX510UWK board.
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EC_Section_ENE_UEFITool.PNG)
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EC_Section_ENE_Hex.PNG)
-
-[Some Dells seem to have a specific EC region in Intel images, investigate further]
