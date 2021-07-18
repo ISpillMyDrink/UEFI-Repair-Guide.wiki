@@ -6,6 +6,7 @@ Files in AMI's capsule format are extracted easiest by opening them in UEFITool,
 and extracting it as is.
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/AMI_Capsule_UEFITool.PNG)
 These capsule files simply contain an additional header 2kB in size, so it's also possible to just remove the first 2kB of data with a hex editor.
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/AMI_Capsule_HexPNG.PNG)
 
 ## Insyde Flash Firmware Tool (H2OFFT) Updates
 Insyde FFT update file for an Acer Aspire E1-572G
