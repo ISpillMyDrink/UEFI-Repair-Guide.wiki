@@ -1,11 +1,11 @@
 Getting UEFI images from manufacturer updates is not always easy, many OEMs only offer executable firmware update programs that flash the firmware from Windows
 with no obvious binary file we can use for external flashing.
-Some OEMs use AMI's capsule format (.cap files), those are just the UEFI image with an additional header added to the beginning of the file.
 
 ## AMI Capsule Format
-Files in AMI's capsule format can be easily extracted by opening them in UEFITool, right-clicking on the image inside,
-extracting it as is.
+Files in AMI's capsule format are extracted easiest by opening them in UEFITool, right-clicking on the image inside,
+and extracting it as is.
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/AMI_Capsule_UEFITool.PNG)
+These capsule files simply contain an additional header 2kB in size, so it's also possible to just remove the first 2kB of data with a hex editor.
 
 ## Insyde Flash Firmware Tool (H2OFFT) Updates
 Insyde FFT update file for an Acer Aspire E1-572G
