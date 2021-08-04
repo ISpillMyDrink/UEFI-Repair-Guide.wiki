@@ -4,6 +4,6 @@
 
 + [Breaking Through Another Side: Bypassing Firmware Security Boundaries from Embedded Controller](https://www.blackhat.com/us-19/briefings/schedule/#breaking-through-another-side-bypassing-firmware-security-boundaries-from-embedded-controller-15902)
 
-+ [Bootguard](https://trmm.net/Bootguard/)
++ [Trammell Hudson's Blog - Bootguard](https://trmm.net/Bootguard/)
 
 + [Who Watch BIOS Watchers?](https://medium.com/firmware-threat-hunting/bypass-intel-boot-guard-cc05edfca3a9)
