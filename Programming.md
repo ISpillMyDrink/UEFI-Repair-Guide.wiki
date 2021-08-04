@@ -1,3 +1,5 @@
+For a quick guide on how to correctly flash a SPI ROM continue to chapter 2.3.
+
 ## [2.1. Serial Peripheral Interface (SPI)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Serial-Peripheral-Interface)
 
 
