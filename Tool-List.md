@@ -8,3 +8,5 @@ Intel Engine parser.
 
 ### [Insyde Image Extractor by LongSoft](https://github.com/LongSoft/InsydeImageExtractor)
 Small tool to identify Insyde Flash Images and extract their image portion.
+
+### [Intel Systems Tools available from the Win-Raid Forum](https://www.win-raid.com/t624f39-Intel-Converged-Security-Trusted-Execution-Engine-Drivers-Firmware-and-Tools.html)
