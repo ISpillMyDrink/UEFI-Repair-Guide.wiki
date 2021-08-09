@@ -1,4 +1,4 @@
-Relevant specifications to look out for when replacing SPI flash.
+When replacing SPI flash, it's usually a good idea to use the exact same chip as was originally on the board.
 
 ## Vendor Specific Component Capabilities
 For Intel-based systems it's important to choose replacement flash that is contained in the Management Engine's
