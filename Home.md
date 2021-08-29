@@ -1,4 +1,4 @@
-Disclaimer: This wiki is a work in progress. Do not assume that all the information here is correct or complete. At this point everything is subject to change.
+Disclaimer: This wiki is a work in progress. Do not assume that all the information here is correct or complete. At this point everything is subject to change. Most pages have not yet been written or only contain limited amounts of information.
 
 [1. Introduction](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Introduction)
 + [1.1. Unified Extensible Firmware Interface (UEFI)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Unified-Extensible-Firmware-Interface)
