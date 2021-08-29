@@ -1,3 +1,5 @@
+Disclaimer: This wiki is a work in progress. Do not assume that all the information here is correct or complete. At this point everything is subject to change.
+
 [1. Introduction](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Introduction)
 + [1.1. Unified Extensible Firmware Interface (UEFI)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Unified-Extensible-Firmware-Interface)
 + [1.2. Chipset / Platform Controller Hub (PCH)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Chipset)
