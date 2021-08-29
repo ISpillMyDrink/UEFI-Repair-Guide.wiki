@@ -15,10 +15,10 @@
 + [2.4. Replacing Flash Chips](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-Flash-Chips)
 
 
-[3. CSME Cleaning]()
-+ [3.1. Intel Flash Image Tool (FIT)]()
-+ [3.2. ME Analyzer]()
-+ [3.3. The Cleaning Process]()
+[3. CSME Cleaning](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/CSME-Cleaning)
++ [3.1. Intel Flash Image Tool (FIT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Flash-Image-Tool)
++ [3.2. ME Analyzer](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/ME-Analyzer)
++ [3.3. The Cleaning Process](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/The-Cleaning-Process)
 
 
 [4. Getting Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Getting-Images)
