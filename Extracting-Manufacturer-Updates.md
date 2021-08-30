@@ -22,5 +22,6 @@ At this point the updater program can be closed which will result in the tempora
 The files that we just copied need to be extracted before we can use them to flash.
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Insyde_FFT_IsFlash_UEFITool.PNG)
 
-Extraction can easily be done with the [Insyde Image Extractor](https://github.com/LongSoft/InsydeImageExtractor/).
+Extraction can easily be done with the [Insyde Image Extractor](https://github.com/LongSoft/InsydeImageExtractor/) where synatax would be
+"extractor.exe PATH\TO\INPUT.fd PATH\TO\OUTPUT.bin".
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Insyde_FFT_Extracted_UEFITool.PNG)
