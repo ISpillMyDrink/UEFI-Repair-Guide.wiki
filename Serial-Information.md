@@ -1,2 +1,5 @@
 How we can find and recover serial information from BIOS dumps and transplant them to our new image.
 Will quickly go over Windows activation keys and other stuff that can be found in dumps.
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/ASUS_Serial_Information.PNG)
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/ASUS_Windows_Key.PNG)
