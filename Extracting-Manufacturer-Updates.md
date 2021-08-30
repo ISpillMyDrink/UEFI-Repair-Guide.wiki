@@ -16,9 +16,11 @@ Executable updaters for Insyde firmware are best extracted by opening (and keepi
 folder that is decompressed into the temporary file directory (%TEMP%).
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Insyde_FFT_Installer.PNG)
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Insyde_FFT_7zFolder.PNG)
+
 In the temporary directory locate the files with .bin or .fd file extension and copy them to another location.
 At this point the updater program can be closed which will result in the temporary directory being deleted.
 The files that we just copied need to be extracted before we can use them to flash.
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Insyde_FFT_IsFlash_UEFITool.PNG)
+
 Extraction can easily be done with the [Insyde Image Extractor](https://github.com/LongSoft/InsydeImageExtractor/).
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Insyde_FFT_Extracted_UEFITool.PNG)
