@@ -4,8 +4,9 @@ and disadvantages.
 
 ## CH341A
 - cheap, programmer itself can cost around 5€
-- whilst VCC is powered by a 3.3V LDO, in a lot of cases the CH341A itself is powered by 5V, so all logic signals sent to the SPI flash will be 5V high
 - works with Flashrom in Linux
+- whilst VCC is powered by a 3.3V LDO, in a lot of cases the CH341A itself is powered by 5V, so all logic signals sent to the SPI flash will be 5V high
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/CH341A_Logic_Level.jpg)
 
 
 ## EZP2019
