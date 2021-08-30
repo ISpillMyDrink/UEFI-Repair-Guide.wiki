@@ -7,3 +7,5 @@
 + [Trammell Hudson's Blog - Bootguard](https://trmm.net/Bootguard/)
 
 + [Who Watch BIOS Watchers?](https://medium.com/firmware-threat-hunting/bypass-intel-boot-guard-cc05edfca3a9)
+
++ [Neutralizing the Intel Management Engine on Librem Laptops](https://puri.sm/posts/neutralizing-intel-management-engine-on-librem-laptops/)
