@@ -9,11 +9,12 @@ There is one problem with the CH341A though, whilst VCC is powered by a 3.3V LDO
 so all logic signals sent to the SPI flash will be at 5V level, which in theory can lower the life expectancy of the flash chips.
 Not all versions of the CH341A have this problem and it can be fixed by modifying the PCB on those models that are affected.
 Probing the MISO line of the CH341A with an oscilloscope whilst programming shows whether a given model is affected.
+
 ![Oscilloscope reading of the MISO line whilst programming with the CH341A](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/CH341A_Logic_Level.jpg)
 
 
 ## EZP2019
-- as cheap as the CH341A
+The EZP2019 is a programmer that is almost as cheap as the CH341A and doesn't have any of its problems. It's a reliable tool and works with pretty much any given flash chip.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EZP2019_Software.png)
 
