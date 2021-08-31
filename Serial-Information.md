@@ -3,7 +3,9 @@ Will quickly go over Windows activation keys and other stuff that can be found i
 
 ## ASUS Machines with AMI Firmware
 Most ASUS laptops have serial information, Windows activation key, and a few other settings stored in what UEFITool parses as the second Padding section of the BIOS region. It can be extracted from the original image and replaced as is in the new one.
+
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/ASUS_Serial_Information.PNG)
 
 ME Injector can be used to quickly check whether the Windows activation key was transferred correctly in these cases.
+
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/ASUS_Windows_Key.PNG)
