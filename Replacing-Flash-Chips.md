@@ -1,5 +1,10 @@
 When replacing SPI flash, it's usually a good idea to use the exact same chip as was originally on the board though
-it is possible to replace with similar ones. When doing so, there are a few things that have to be taken into account.
+it is possible to replace with similar ones. When doing so, there are a few things that have to be taken into account:
++ The replacement chip will have to have the same pinout (duh).
++ The replacement chip will have to work at the same supply voltage. That'll either be 1.8V or 3.3V. _Do not under any circumstances use a chip that doesn't work on the same supply voltage._
++ The replacement chip will have to have at least the same size of storage. If your original chip is 8MB in size, it's fine to use a 16MB sized one.
++ If the original chip supported Dual or Quad SPI, the replacement chip will also have to support those.
++ The replacement chip will have to support at least the same clock speed as the replacement.
 
 ## Vendor Specific Component Capabilities
 For Intel-based systems it's important to choose replacement flash that is contained in the Management Engine's
