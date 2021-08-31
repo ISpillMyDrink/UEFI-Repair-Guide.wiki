@@ -6,6 +6,8 @@ it is possible to replace with similar ones. When doing so, there are a few thin
 + If the original chip supported Dual or Quad SPI, the replacement chip will also have to support those.
 + The replacement chip will have to support at least the same clock speed as the replacement.
 
+Some makes of SPI flash tend to fail more frequently than others. When in doubt I recommend to replace with a flash chip made by Winbond.
+
 ## Vendor Specific Component Capabilities
 For Intel-based systems it's important to choose replacement flash that is contained in the Management Engine's
 Vendor Specific Component Capabilities (VSCC) table. If the replacement chip is not contained in this table the ME
