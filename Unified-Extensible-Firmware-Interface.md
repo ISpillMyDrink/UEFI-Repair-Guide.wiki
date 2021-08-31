@@ -8,4 +8,3 @@ The BIOS runs the power-on self-test (POST) in which all the components of the s
 such as drives, video cards, etc., are identified, tested and initialized.
 After POST has finished, the BIOS attempts to locate a boot loader from any storage device
 and executes it.
-
