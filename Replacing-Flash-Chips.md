@@ -8,7 +8,7 @@ it is possible to replace with similar ones. When doing so, there are a few thin
 
 Some makes of SPI flash tend to fail more frequently than others. When in doubt I recommend to replace with a flash chip made by Winbond.
 
-When working on a system which stores UEFI firmware on more than one flash chip, where one of the chips has become damaged, it might be prudent to replace both chips.
+When working on a system which stores UEFI firmware on more than one flash chip, where one of the chips is damaged, it might be prudent to replace both chips.
 
 ## Vendor Specific Component Capabilities
 For Intel-based systems it's important to choose replacement flash that is contained in the Management Engine's
