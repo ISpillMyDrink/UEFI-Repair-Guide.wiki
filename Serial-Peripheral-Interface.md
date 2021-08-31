@@ -4,7 +4,7 @@ between a PC's chipset and the flash components that contain the firmware. The S
 ![Typical configuration of the Flash Components in the Intel Flash Image Tool](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/FIT_Flash_Configuration.PNG)
 
 ## Dual/Quad SPI
-Dual SPI is an extension of the SPI protocol that adds the ability for the master to request responses both from the MISO line and the MOSI line via a command byte. In this case the MOSI line becomes Serial I/O 0 (SIO0) and MISO becomes Serial I/O 1 (SIO1), where SIO0 carries the even bits and SIO1 the uneven bits of a response. Quad SPI is an extension of the Dual SPI protocol that adds two new data lines SIO3 and SIO4 and sends 4 data bits per clock cycle.
+Dual SPI is an extension of the SPI protocol that adds the ability for the master to request responses both from the MISO line and the MOSI line via a command byte. In this case the MOSI line becomes Serial I/O 0 (SIO0) and MISO becomes Serial I/O 1 (SIO1), where SIO0 carries the even bits and SIO1 the uneven bits of a response. Quad SPI is an extension of the Dual SPI protocol that adds two new data lines SIO3 and SIO4, and sends 4 data bits per clock cycle.
 
 Both of these extensions are popular for communication with flash components.
 
