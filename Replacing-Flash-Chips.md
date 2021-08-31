@@ -15,3 +15,4 @@ may not be able to communicate with the chip.
 To check this we can open the dumped UEFI image from our original flash with UEFITool and read the VSCC table
 from the Descriptor region.
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/VSCC_Table.PNG)
+This table can in theory be edited with the Intel Flash Image Tool to add or change entries but that is very much not recommended.
