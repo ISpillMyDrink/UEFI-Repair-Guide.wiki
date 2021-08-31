@@ -1,5 +1,6 @@
 A few words on some of the more popular programming devices that can handle SPI flash, their benefits,
 and disadvantages.
+Instructions on how to use any of these programmers.
 
 
 ## CH341A
