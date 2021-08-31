@@ -10,3 +10,6 @@ Each clock cycle the master sends 1 bit to the slave and the slave sends 1 bit t
 Dual SPI is an extension of the SPI protocol that adds the ability for the master to request responses both from the MISO line and the MOSI line via a command byte. In this case the MOSI line becomes Serial I/O 0 (SIO0) and MISO becomes Serial I/O 1 (SIO1), where SIO0 carries the even bits and SIO1 the uneven bits of a response.
 Quad SPI is an extension of the Dual SPI protocol that adds two new data lines SIO3 and SIO4 and sends 4 data bits per clock cycle.
 Both of these extensions are popular for communication with flash components.
+
+## Multiple Slaves
+On any given SPI bus there may be only one master but there can be as many slaves as needed as long as every slave has its own CS line, allowing the master to toggle on or off any given slave by pulling its CS line low or high respectively.
