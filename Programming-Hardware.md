@@ -5,8 +5,10 @@ and disadvantages.
 ## CH341A
 The CH341A is a cheap programmer that can cost around 8€, works well with Flashrom on Linux and has been well tested by the community.
 There is one problem with the CH341A though, whilst VCC is powered by a 3.3V LDO, in a lot of cases the CH341A itself is powered by 5V,
-so all logic signals sent to the SPI flash will be at 5V level, which in theory can lower the life expectancy of the flash chips. Not all versions of the CH341A have this problem and it can be fixed by modifying the PCB on those models that are affected.
+so all logic signals sent to the SPI flash will be at 5V level, which in theory can lower the life expectancy of the flash chips.
+Probing the MISO line of the CH341A whilst programming shows this.
 ![Oscilloscope reading of the MISO line whilst programming with the CH341A](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/CH341A_Logic_Level.jpg)
+Not all versions of the CH341A have this problem and it can be fixed by modifying the PCB on those models that are affected.
 
 
 ## EZP2019
