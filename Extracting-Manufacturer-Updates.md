@@ -14,6 +14,7 @@ These capsule files simply contain an additional header 2kB in size, so it's als
 ## Insyde Flash Firmware Tool (H2OFFT) Updates
 Executable updaters for Insyde firmware are best extracted by opening (and keeping open) the updater and locating the
 folder that is decompressed into the temporary file directory (%TEMP%).
+_With some versions of Insyde Flasher executables it is possible to open the program directly with something like 7-Zip and extract the files directly without going through the trouble of running the program._
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Insyde_FFT_Installer.PNG)
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Insyde_FFT_7zFolder.PNG)
