@@ -1,4 +1,4 @@
-When replacing SPI flash, it's usually a good idea to use the exact same chip as was originally on the board though
+When replacing flash chips, it's usually a good idea to use the exact same chip as was originally on the board though
 it is possible to replace with similar ones. When doing so, there are a few things that have to be taken into account:
 + The replacement chip will have to have the same pinout (duh).
 + The replacement chip will have to work at the same supply voltage. That'll either be 1.8V or 3.3V. _Do not under any circumstances use a chip that doesn't work on the same supply voltage._
