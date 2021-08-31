@@ -4,7 +4,7 @@ The SPI bus consists of the serial clock line (SCLK/SCK), the master output/slav
 To establish communication via the SPI protocol, the master device (of which there can be only one on any given bus, and for our purposes will always be either the chipset or an embedded controller) selects the slave device via the CS line and drives the SCLK at a frequency less or equal to the maximum frequency supported by the slave (in Intel systems that will typically be 20, 33, or 50Mhz depending on the configuration of the PCH).
 Each clock cycle the master sends 1 bit to the slave and the slave sends 1 bit to the master, so communication is full-duplex.
 
-![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/FIT_Flash_Configuration.PNG)
+![Typical configuration of the Flash Components in the Intel Flash Image Tool](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/FIT_Flash_Configuration.PNG)
 
 ## Dual/Quad SPI
 Dual SPI is an extension of the SPI protocol that adds the ability for the master to request responses both from the MISO line and the MOSI line via a command byte. In this case the MOSI line becomes Serial I/O 0 (SIO0) and MISO becomes Serial I/O 1 (SIO1), where SIO0 carries the even bits and SIO1 the uneven bits of a response.
