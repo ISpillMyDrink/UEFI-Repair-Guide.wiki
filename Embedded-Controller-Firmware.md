@@ -1,5 +1,6 @@
 Typical problems that can arise when the EC firmware has become corrupted include:
-+ No reaction to the power button
++ System does not react to power button press.
++ Fans spin at 100% at all times independent of temperature or load.
 
 ## [6.1. Identifying EC Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Identifying-EC-Firmware)
 
