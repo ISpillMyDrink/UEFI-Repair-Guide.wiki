@@ -1,5 +1,7 @@
 Getting UEFI images from manufacturer updates is not always easy, many OEMs only offer executable firmware update programs that flash the firmware from Windows with no obvious binary file we can use for external flashing.
 
-## [4.1 AMI Capsule Format](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/AMI-Capsule-Format)
+## [4.1. AMI Capsule Format](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/AMI-Capsule-Format)
 
-## [4.2 Insyde Flash Firmware Tool (H2OFFT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Insyde-Flash-Firmware-Tool-(H2OFFT))
+## [4.2. Insyde Flash Firmware Tool (H2OFFT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Insyde-Flash-Firmware-Tool-(H2OFFT))
+
+## [4.3. Dell Firmware Update Tool](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Dell-Firmware-Update-Tool)
