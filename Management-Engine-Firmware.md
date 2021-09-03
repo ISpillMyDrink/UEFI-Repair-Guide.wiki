@@ -4,6 +4,7 @@ related to it, we will cover the process of "cleaning" its firmware first.
 Typical problems that can arise when the ME firmware has become corrupted include:
 + System powers on to some extent (either on power up or power button press), display backlight is on but there is no picture.
 + System works normally but powers off after _exactly_ 30 minutes (more on this later).
++ On Apple devices, the system may power on normally but the system kernel panics during boot.
 
 ## [3.1. Intel Flash Image Tool (FIT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Flash-Image-Tool)
 
