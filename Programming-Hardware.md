@@ -5,6 +5,7 @@ TODO: Instructions on how to use any of these programmers.
 
 ## CH341A
 The CH341A is a cheap programmer that can cost around 8€, works well with Flashrom on Linux and has been well tested by the community.
+
 There is one problem with the CH341A though, whilst VCC is powered by a 3.3V LDO, in a lot of cases the CH341A itself is powered by 5V,
 so all logic signals sent to the SPI flash will be at 5V level, which in theory can lower the life expectancy of the flash chips.
 Not all versions of the CH341A have this problem and it can be fixed by modifying the PCB on those models that are affected.
