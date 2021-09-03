@@ -22,7 +22,7 @@
 + [3.3. ME Cleaning](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/ME-Cleaning)
 
 
-[4. Getting Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Getting-Images)
+[4. Extracting Manufacturer Updates](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Extracting-Manufacturer-Updates)
 + [4.1 AMI Capsule Format](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/AMI-Capsule-Format)
 
 
