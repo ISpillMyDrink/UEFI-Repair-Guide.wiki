@@ -1,6 +1,3 @@
-Getting UEFI images from manufacturer updates is not always easy, many OEMs only offer executable firmware update programs that flash the firmware from Windows
-with no obvious binary file we can use for external flashing.
-
 ## AMI Capsule Format
 Files in AMI's capsule format are extracted easiest by opening them in UEFITool, right-clicking on the image inside,
 and extracting it as is.
