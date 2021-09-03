@@ -24,8 +24,9 @@
 
 
 [4. Extracting Manufacturer Updates](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Extracting-Manufacturer-Updates)
-+ [4.1 AMI Capsule Format](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/AMI-Capsule-Format)
-+ [4.2 Insyde Flash Firmware Tool (H2OFFT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Insyde-Flash-Firmware-Tool-(H2OFFT))
++ [4.1. AMI Capsule Format](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/AMI-Capsule-Format)
++ [4.2. Insyde Flash Firmware Tool (H2OFFT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Insyde-Flash-Firmware-Tool-(H2OFFT))
++ [4.3. Dell Firmware Update Tool](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Dell-Firmware-Update-Tool)
 
 
 [5. UEFI/BIOS Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/UEFI-BIOS-Firmware)
