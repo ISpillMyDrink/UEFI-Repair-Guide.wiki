@@ -29,13 +29,13 @@ Disclaimer: This wiki is a work in progress. Do not assume that all the informat
 + [4.1 AMI Capsule Format](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/AMI-Capsule-Format)
 + [4.2 Insyde Flash Firmware Tool (H2OFFT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Insyde-Flash-Firmware-Tool-(H2OFFT))
 + [4.3. Dell Firmware Update Tool](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Dell-Firmware-Update-Tool)
++ [4.4. Partial Update Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Update-Images)
 
 ***
 
 [5. UEFI/BIOS Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/UEFI-BIOS-Firmware)
 + [5.1. Identifying Corrupt Sections](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Identifying-Corrupt-Sections)
 + [5.2. Serial Information](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Serial-Information)
-+ [5.3. Partial Update Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Update-Images)
 
 ***
 
