@@ -5,6 +5,7 @@ Disclaimer: This wiki is a work in progress. Do not assume that all the informat
 + [1.2. Chipset / Platform Controller Hub (PCH)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Chipset)
 + [1.3. Intel Converged Security and Manageability Engine (CSME)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Converged-Security-and-Manageability-Engine)
 + [1.4. AMD Platform Security Processor (PSP)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Platform-Security-Processor)
++ [1.5. Embedded Controller (EC)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-(EC))
 
 ***
 
