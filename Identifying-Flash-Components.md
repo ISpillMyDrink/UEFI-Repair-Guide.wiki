@@ -1,0 +1,1 @@
+A few words on how to identify different flash components on any given board.
