@@ -15,7 +15,7 @@
 + [2.4. Replacing Flash Chips](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-Flash-Chips)
 
 
-[3. CSME Cleaning](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/CSME-Cleaning)
+[3. Management Engine Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/CSME-Cleaning)
 + [3.1. Intel Flash Image Tool (FIT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Flash-Image-Tool)
 + [3.2. ME Analyzer](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/ME-Analyzer)
 + [3.3. The Cleaning Process](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/The-Cleaning-Process)
@@ -31,7 +31,7 @@
 + [5.3. Partial Update Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Update-Images)
 
 
-[6. Embedded Controller (EC)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller)
+[6. Embedded Controller Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller)
 + [6.1. Identifying EC Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Identifying-EC-Firmware)
 + [6.2. Replacing EC Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-EC-Firmware)
 
