@@ -3,6 +3,7 @@ related to it, we will cover the process of "cleaning" its firmware first.
 
 Typical problems that can arise when the ME firmware has become corrupted include:
 + System powers on to some extent, but doesn't POST.
++ System powers on but POST takes up to a few minutes.
 + System works normally but powers off after _exactly_ 30 minutes (more on this later).
 + On Apple devices, the system may power on normally but the system kernel panics during boot.
 
