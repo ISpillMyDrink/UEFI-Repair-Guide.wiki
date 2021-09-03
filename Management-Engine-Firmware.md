@@ -5,4 +5,4 @@ related to it, we will cover the process of "cleaning" its firmware first.
 
 ## [3.2. ME Analyzer](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/ME-Analyzer)
 
-## [3.3. The Cleaning Process](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/The-Cleaning-Process)
+## [3.3. ME Cleaning](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/ME-Cleaning)
