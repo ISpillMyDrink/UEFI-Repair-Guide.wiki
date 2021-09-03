@@ -5,4 +5,4 @@ Most of these ECs contain a small flash memory that is programmed pre-deployment
 and some contain the firmware in the main SPI flash that also contains the UEFI/BIOS firmware.
 Those "BIOS-programmed" ones are the ones we will be focusing on here.
 
-For typical problems that can arise due to bad EC firmware refer to [6. Embedded Controller Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-Firmware)
+For typical problems that can arise due to bad EC firmware refer to [6. Embedded Controller Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-Firmware).
