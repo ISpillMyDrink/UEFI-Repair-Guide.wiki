@@ -6,6 +6,7 @@ Typical problems that can arise when the ME firmware has become corrupted includ
 + System powers on but POST takes up to a few minutes.
 + System works normally but powers off after _exactly_ 30 minutes (more on this later).
 + On Apple devices, the system may power on normally but the system kernel panics during boot.
++ Fans spin at 100% at all times independent of temperature or load.
 
 ## [3.1. Intel Flash Image Tool (FIT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Flash-Image-Tool)
 
