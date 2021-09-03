@@ -5,3 +5,5 @@ Getting UEFI images from manufacturer updates is not always easy, many OEMs only
 ## [4.2. Insyde Flash Firmware Tool (H2OFFT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Insyde-Flash-Firmware-Tool-(H2OFFT))
 
 ## [4.3. Dell Firmware Update Tool](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Dell-Firmware-Update-Tool)
+
+## [4.4. Partial Update Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Update-Images)
