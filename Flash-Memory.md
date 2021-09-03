@@ -12,3 +12,5 @@ a per-byte basis. A block first needs to be erased before any writes can be done
 ## Reliability
 NAND flash typically has a certain amount of defective cells straight out of production; this is due to the denser layout
 of the transistors in NAND memory whilst NOR flash is generally expected to be fault-free.
+
+## SPI Flash
