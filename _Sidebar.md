@@ -32,7 +32,7 @@
 + [5.3. Partial Update Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Update-Images)
 
 
-[6. Embedded Controller Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller)
+[6. Embedded Controller Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-Firmware)
 + [6.1. Identifying EC Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Identifying-EC-Firmware)
 + [6.2. Replacing EC Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-EC-Firmware)
 
