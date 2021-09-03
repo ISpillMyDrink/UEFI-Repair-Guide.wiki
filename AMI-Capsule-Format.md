@@ -1,4 +1,3 @@
-## AMI Capsule Format
 Files in AMI's capsule format are extracted easiest by opening them in UEFITool, right-clicking on the image inside,
 and extracting it as is.
 
