@@ -1,0 +1,1 @@
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/HP_System_BIOS_Update.png)
