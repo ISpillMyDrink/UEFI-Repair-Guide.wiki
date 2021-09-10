@@ -28,7 +28,7 @@
 + [4.2. Insyde Flash Firmware Tool (H2OFFT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Insyde-Flash-Firmware-Tool-(H2OFFT))
 + [4.3. Dell Firmware Update Tool](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Dell-Firmware-Update-Tool)
 + [4.4. HP System BIOS Update Utility](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/HP-System-BIOS-Update-Utility)
-+ [4.5. Partial Update Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Update-Images)
++ [4.5. Partial Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Images)
 
 
 [5. UEFI/BIOS Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/UEFI-BIOS-Firmware)
