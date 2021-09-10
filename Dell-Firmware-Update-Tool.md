@@ -2,4 +2,4 @@ Dell firmware updates are usually delivered as executable files and are easiest 
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Dell_PFS_Extractor_Folder.PNG)
 
-As the extracted images are only part of a full SPI ROM image, they will need to be [stitching](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Update-Images#stitching) together with the help of the backup image taken of the machine.
+As the extracted images are only part of a full SPI ROM image, they will need to be [stitched](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Update-Images#stitching) together with the help of the backup image taken of the machine.
