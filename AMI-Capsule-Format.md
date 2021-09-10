@@ -6,3 +6,5 @@ and extracting it as is.
 These capsule files simply contain an additional header 2kB in size, so it's also possible to just remove the first 2kB of data with a hex editor.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/AMI_Capsule_HexPNG.PNG)
+
+Capsules do not necessarily contain the entire flash image, it might be necessary to [stitch](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Update-Images#stitching) the extracted image together with the backup image taken from the machine.
