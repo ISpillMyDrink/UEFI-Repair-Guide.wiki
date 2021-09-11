@@ -20,3 +20,6 @@ We can now extract the body of the file with UEFITool to get the BIOS Region tha
 Having identified correct replacement sections, we can now continue with stitching together our backup image taken from the machine with the extracted parts from update images.
 
 Continuing the example of the Acer Aspire V5-132, we can now open the backup image with UEFITool (old engine version), click on the BIOS Region to select it and press "Ctrl+R" (or "Replace as is..." in the right-click menu) to replace the entire Region with the file we have extracted before.
+
+After doing so we are left with a new image, containing the old Descriptor and ME Region and the BIOS Region extracted from the Update image.
+When faced with a no-POST situation as was the case in this particular example, it's a good idea to afterwards clean the ME Region of the image to be left with a clean image that can be used with any machine of that particular model.
