@@ -11,3 +11,5 @@
 + [Breaking Through Another Side: Bypassing Firmware Security Boundaries from Embedded Controller](https://www.blackhat.com/us-19/briefings/schedule/#breaking-through-another-side-bypassing-firmware-security-boundaries-from-embedded-controller-15902)
 
 + [Neutralizing the Intel Management Engine on Librem Laptops](https://puri.sm/posts/neutralizing-intel-management-engine-on-librem-laptops/)
+
++ [Dissecting the AMD Platform Security Processor](https://media.ccc.de/v/thms-38-dissecting-the-amd-platform-security-processor)
