@@ -18,7 +18,7 @@
 
 
 [3. Management Engine Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Management-Engine-Firmware)
-+ [3.1. Intel Flash Image Tool (FIT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Flash-Image-Tool)
++ [3.1. Intel Flash Image Tool (FITC)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Flash-Image-Tool)
 + [3.2. ME Analyzer](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/ME-Analyzer)
 + [3.3. ME Cleaning](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/ME-Cleaning)
 
