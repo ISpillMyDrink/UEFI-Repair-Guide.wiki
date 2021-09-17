@@ -8,3 +8,7 @@ The BIOS runs the power-on self-test (POST) in which all the components of the s
 such as drives, video cards, etc., are identified, tested and initialized.
 After POST has finished, the BIOS attempts to locate a boot loader from any storage device
 and executes it.
+
+In 2002 Intel released its Extensible Firmware Interface (EFI) specification, which describes a standardized interface
+between a system's firmware and the operating system running on it. The EFI specification introduced the concept
+of firmware drivers and applications, allowing for further modularization and reusability of firmware implementations.
