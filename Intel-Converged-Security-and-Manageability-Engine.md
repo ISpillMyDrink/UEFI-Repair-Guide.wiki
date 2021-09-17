@@ -14,7 +14,7 @@ On power-up of a modern Intel system, the ME coprocessor boots up from its on-di
 one-time-programmable (OTP) fuses and the Flash Descriptor Region on the SPI ROM, and copies the flash partition table of the
 ME Region to its on-die SRAM. It then continues to check that the hash of the key stored in the partition manifest matches the one in its
 on-die ROM and validates the signature of the rest of the partition manifest. What follows is a complex interaction of the ME booting up the
-main x86 CPU, the CPU fetching microcode from the firmware image on the SPI ROM, followed by the ME sending the OEM Public Key (PK) hash
+main x86 CPU, the CPU fetching microcode from the firmware image on the SPI ROM, followed by the ME serving the OEM Public Key (PK) hash
 and Bootguard Profile. The CPU continues to read the BootGuard Key Manifest from the SPI ROM and checks whether it matches the OEM PK.
 The manifest is then used to verify the Initial Boot Block, at which point the classic boot process begins (assuming all the verifications were successful).
 
