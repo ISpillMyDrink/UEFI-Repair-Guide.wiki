@@ -1,3 +1,11 @@
 In the next few pages we'll take a look at some of the possible modifications that are possible
 with some device's firmware implementations. None of these things should be done in a repair for
 obvious reasons.
+
+## [7.1. Adding DXE Drivers](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Adding-DXE-Drivers)
+
+## [7.2. Owning the Splash Screen]()
+
+## [7.3. Updating the Management Engine]()
+
+## [7.4. Disabling the Management Engine]()
