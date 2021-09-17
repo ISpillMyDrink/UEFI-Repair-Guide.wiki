@@ -41,7 +41,7 @@
 + [6.2. Replacing EC Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-EC-Firmware)
 
 
-[7. Modding]()
+[7. Modding](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Modding)
 + [7.1. Adding DXE Drivers]()
 + [7.2. Owning the Splash Screen]()
 + [7.3. Updating the Management Engine]()
