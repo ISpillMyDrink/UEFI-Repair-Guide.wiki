@@ -47,7 +47,7 @@ Disclaimer: This wiki is a work in progress. Do not assume that all the informat
 ***
 
 [7. Modding](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Modding)
-+ [7.1. Adding DXE Drivers]()
++ [7.1. Adding DXE Drivers](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Adding-DXE-Drivers)
 + [7.2. Owning the Splash Screen]()
 + [7.3. Updating the Management Engine]()
 + [7.4. Disabling the Management Engine]()
