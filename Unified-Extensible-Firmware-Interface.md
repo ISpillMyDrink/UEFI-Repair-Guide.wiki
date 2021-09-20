@@ -13,8 +13,8 @@ In 2002 Intel released its Extensible Firmware Interface (EFI) specification, wh
 between a system's firmware and the operating system running on it. The EFI specification introduced the concept
 of firmware drivers and applications, allowing for further modularization and reusability of firmware implementations.
 
-In 2004 Intel released their EFI implementation "Foundation Core", which later evolved into the EFI Development Kit (EDK).
+In 2004 Intel released their EFI implementation Foundation Core, which later evolved into the _EFI Development Kit (EDK)_.
 
-Nowadays the de-facto reference implementation for UEFI is the open source TianoCore EFI Development Kit II (EDKII),
-which is forked and extended by so-called Independent BIOS Vendors (IBVs) like American Megatrends International (AMI) or Insyde Software
+Nowadays the de-facto reference implementation for UEFI is the open source _TianoCore EFI Development Kit II (EDKII)_,
+which is forked and extended by so-called Independent BIOS Vendors (IBVs) like _American Megatrends International (AMI)_ or _Insyde Software_
 to suit the needs of Original Equipment Manufacturers (OEMs) like ASUS, Acer, etc. which in turn also make their own modifications.
