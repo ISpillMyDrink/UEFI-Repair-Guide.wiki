@@ -12,3 +12,7 @@ and executes it.
 In 2002 Intel released its Extensible Firmware Interface (EFI) specification, which describes a standardized interface
 between a system's firmware and the operating system running on it. The EFI specification introduced the concept
 of firmware drivers and applications, allowing for further modularization and reusability of firmware implementations.
+
+The reference implementation for UEFI is Tianocore, the open source EFI Development Kit II (maintained by intel),
+which is forked and extended by so-called Independent BIOS Vendors (IBVs) like American Megatrends International (AMI) or Insyde Software
+to suit the needs of Original Equipment Manufacturers (OEMs) like ASUS, Acer, etc. which in turn also add their own modifications.
