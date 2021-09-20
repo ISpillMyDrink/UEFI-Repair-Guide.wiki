@@ -9,12 +9,12 @@ such as drives, video cards, etc., are identified, tested and initialized.
 After POST has finished, the BIOS attempts to locate a boot loader from any storage device
 and executes it.
 
-In 2002 Intel released its Extensible Firmware Interface (EFI) specification, which describes a standardized interface
+In 2002 Intel released its _Extensible Firmware Interface (EFI)_ specification, which describes a standardized interface
 between a system's firmware and the operating system running on it. The EFI specification introduced the concept
 of firmware drivers and applications, allowing for further modularization and reusability of firmware implementations.
 
 In 2004 Intel released their EFI implementation Foundation Core, which later evolved into the _EFI Development Kit (EDK)_.
 
 Nowadays the de-facto reference implementation for UEFI is the open source _TianoCore EFI Development Kit II (EDKII)_,
-which is forked and extended by so-called Independent BIOS Vendors (IBVs) like _American Megatrends International (AMI)_ or _Insyde Software_
-to suit the needs of Original Equipment Manufacturers (OEMs) like ASUS, Acer, etc. which in turn also make their own modifications.
+which is forked and extended by so-called _Independent BIOS Vendors (IBVs)_ like American Megatrends International (AMI) or Insyde Software
+to suit the needs of _Original Equipment Manufacturers (OEMs)_ like ASUS, Acer, etc. which in turn also make their own modifications.
