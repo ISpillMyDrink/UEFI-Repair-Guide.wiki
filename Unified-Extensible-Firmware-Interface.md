@@ -24,12 +24,12 @@ All x86 processors start off in 16-bit mode and begin executing from the so-call
 
 _This is actually not true for most modern systems, on Intel machines the ME will power on the x86 but only release it from reset after the ME bringup is completed. Similar is true for AMD's PSP._
 
-# Security Phase (SEC)
+### Security Phase (SEC)
 
 
-# Pre-EFI Initialization Phase (PEI)
+### Pre-EFI Initialization Phase (PEI)
 
 
-# Driver Execution Environment (DXE)
+### Driver Execution Environment (DXE)
 
 
