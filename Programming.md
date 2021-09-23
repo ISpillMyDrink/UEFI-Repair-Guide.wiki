@@ -11,3 +11,6 @@
 
 
 ## [2.5. Replacing Flash Chips](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-Flash-Chips)
+
+
+## [2.6. Flash Layout](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Flash-Layout)
