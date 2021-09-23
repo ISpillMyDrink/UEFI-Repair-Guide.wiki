@@ -15,6 +15,7 @@ Disclaimer: This wiki is a work in progress. Do not assume that all the informat
 + [2.3. Programming Hardware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Programming-Hardware)
 + [2.4. Identifying Flash Components](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Identifying-Flash-Components)
 + [2.5. Replacing Flash Chips](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-Flash-Chips)
++ [2.6. Flash Layout](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Flash-Layout)
 
 ***
 
