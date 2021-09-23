@@ -24,7 +24,7 @@ All x86 processors start off in 16-bit mode and begin executing from the so-call
 
 _This is actually not true for most modern systems; on Intel machines the ME will power on the x86 but only release it from reset after the ME bringup is completed. Similar is true for AMD's PSP._
 
-The UEFI boot process is split up in 3 distinct phases, that are executed consecutively.
+The UEFI boot process is split up in 3 distinct phases, that are executed consecutively. One of the first instructions to be executed after the Reset Vector will be a jump instruction to the beginning of the Security Phase instructions.
 
 ### Security Phase (SEC)
 When the SEC is executed the entire system is in a fully unconfigured state, the CPU is still in 16-bit mode and DRAM is not set up yet.
