@@ -1,3 +1,5 @@
++ [EDK II Build Specification](https://edk2-docs.gitbook.io/edk-ii-build-specification/)
+
 + [Guide-How To: Clean Dumped Intel Engine (CS)ME/(CS)TXE Regions with Data Initialization](https://www.win-raid.com/t1658f39-Guide-Clean-Dumped-Intel-Engine-CS-ME-CS-TXE-Regions-with-Data-Initialization.html)
 
 + [Inside the InsydeH2O BIOS](https://ristovski.github.io/posts/inside-insydeh2o/)
