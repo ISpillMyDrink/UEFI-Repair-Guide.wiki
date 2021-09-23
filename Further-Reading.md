@@ -17,3 +17,5 @@
 + [Dissecting the AMD Platform Security Processor](https://media.ccc.de/v/thms-38-dissecting-the-amd-platform-security-processor)
 
 + [Anatomy of the UEFI Boot Sequence on the Intel Galileo](https://blog.hansenpartnership.com/anatomy-of-the-uefi-boot-sequence-on-the-intel-galileo/)
+
++ [HOW TO: Display an Image Using UEFI ](https://uefi.blogspot.com/2012/09/displaying-image-using-uefi.html)
