@@ -1,0 +1,1 @@
+A few notes on how the flash is layed out on different devices. Will go over the Intel flash layout specifically.
