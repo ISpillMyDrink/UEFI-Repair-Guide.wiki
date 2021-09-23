@@ -20,11 +20,15 @@ which is forked and extended by so-called _Independent BIOS Vendors (IBVs)_ like
 to suit the needs of _Original Equipment Manufacturers (OEMs)_ like ASUS, Acer, etc. which in turn also make their own modifications.
 
 ## The UEFI Boot Process
-All x86 processors start off in 16-bit mode and begin executing from the so-called Reset Vector (logical memory location 0xFFFFFFF0; on most devices the last 128kB of logical memory map to the last 128kB of the SPI ROM on power-on, meaning the Reset Vector is executed directly from the ROM).
+All x86 processors start off in 16-bit mode and begin executing from the so-called Reset Vector (logical memory location 0xFFFFFFF0; on most devices the top 128kB of logical memory map to the last 128kB of the SPI ROM on power-on, meaning the Reset Vector is executed directly from the ROM).
 
-_This is actually not true for most modern systems, on Intel machines the ME will power on the x86 but only release it from reset after the ME bringup is completed. Similar is true for AMD's PSP._
+_This is actually not true for most modern systems; on Intel machines the ME will power on the x86 but only release it from reset after the ME bringup is completed. Similar is true for AMD's PSP._
+
+The UEFI boot process is split up in 3 distinct phases, that are executed consecutively.
 
 ### Security Phase (SEC)
+When the SEC is executed the entire system is in a fully unconfigured state, the CPU is still in 16-bit mode and DRAM is not set up yet.
+The job of the SEC phase is to configure the system far enough for the PEI phase to be validated and executed. Therefore one of the first things to happen in the SEC phase is the transition to 32-bit mode, initialization of the DRAM, and mapping of the contents of the SPI ROM to the top of logical memory.
 
 
 ### Pre-EFI Initialization Phase (PEI)
