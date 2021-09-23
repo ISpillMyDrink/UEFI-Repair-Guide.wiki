@@ -18,3 +18,5 @@ In 2004 Intel released their EFI implementation Foundation Core, which later evo
 Nowadays the de-facto reference implementation for UEFI is the open source _TianoCore EFI Development Kit II (EDKII)_,
 which is forked and extended by so-called _Independent BIOS Vendors (IBVs)_ like American Megatrends International (AMI) or Insyde Software
 to suit the needs of _Original Equipment Manufacturers (OEMs)_ like ASUS, Acer, etc. which in turn also make their own modifications.
+
+## The UEFI Boot Process
