@@ -13,3 +13,5 @@
 + [Neutralizing the Intel Management Engine on Librem Laptops](https://puri.sm/posts/neutralizing-intel-management-engine-on-librem-laptops/)
 
 + [Dissecting the AMD Platform Security Processor](https://media.ccc.de/v/thms-38-dissecting-the-amd-platform-security-processor)
+
++ [Anatomy of the UEFI Boot Sequence on the Intel Galileo](https://blog.hansenpartnership.com/anatomy-of-the-uefi-boot-sequence-on-the-intel-galileo/)
