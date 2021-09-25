@@ -1,3 +1,3 @@
 
 
-### Command Set
+## SPI Flash Instruction Set
