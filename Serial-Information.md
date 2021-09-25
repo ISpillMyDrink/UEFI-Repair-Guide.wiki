@@ -1,5 +1,7 @@
-How we can find and recover serial information from BIOS dumps and transplant them to our new image.
-Will quickly go over Windows activation keys and other stuff that can be found in dumps.
+It's often times necessary to transfer serial information, Windows activation keys, etc. from corrupted to functional dumps.
+As there is no universal tool to achieve this, it is often times a matter of looking for differences between images with something like a hex editor.
+
+Serial information is usually contained in what UEFITool parses as Padding between UEFI structures, which greatly reduces the amount of data we need to manually compare.
 
 ## ASUS Machines with AMI Firmware
 Most Intel-based ASUS laptops have serial information, Windows activation key, and a few other settings stored in what UEFITool parses as the second Padding section of the BIOS region (the non-empty space after the FS containing the NVRAM and before the next FS). It can be extracted from the original image and replaced as is in the new one.
