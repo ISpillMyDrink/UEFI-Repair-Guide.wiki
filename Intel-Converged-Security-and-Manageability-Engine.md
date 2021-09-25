@@ -16,6 +16,6 @@ ME Region to its on-die SRAM. It then continues to check that the hash of the ke
 on-die ROM and validates the signature of the rest of the partition manifest. What follows is a complex interaction of the ME booting up the
 main x86 CPU, the CPU fetching microcode from the firmware image on the SPI ROM, followed by the ME serving the OEM Public Key (PK) hash
 and Bootguard Profile. The CPU continues to read the BootGuard Key Manifest from the SPI ROM and checks whether it matches the OEM PK.
-The manifest is then used to verify the Initial Boot Block, at which point the classic boot process begins (assuming all the verifications were successful).
+The manifest is then used to verify the Initial Boot Block (IBB, roughly covers SEC and PEI phase), at which point the classic boot process begins (assuming all the verifications were successful).
 
 For typical problems that can arise due to a corrupt ME Region, refer to [3. Management Engine Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Management-Engine-Firmware).
