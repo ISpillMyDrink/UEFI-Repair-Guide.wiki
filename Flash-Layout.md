@@ -1,1 +1,18 @@
 A few notes on how the flash is layed out on different devices. Will go over the Intel flash layout specifically.
+
+### Intel Flash Layout
+
+Intel images are split into multiple distinct regions, some of which can be omitted.
+
+
+Any Intel image begins with the Descriptor Region at offset 0x0.
+The Descriptor contains the offsets of all other Regions, their access permissions, softstraps for the PCH and CPU, and
+the ME VSCC table among others.
+
+Any Intel image contains an ME Region, which holds firmware and configuration settings for the Management Engine.
+
+On platforms with an Intel Gigabit Ethernet interface, the Intel image will also contain the GbE Region, which contains LAN firmware and MAC address.
+
+Some Intel images may contain a Platform Data Region (PDR).
+
+Some Intel images may contain an EC Region, which holds firmware for the embedded controller.
