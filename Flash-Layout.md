@@ -1,9 +1,8 @@
 A few notes on how the flash is layed out on different devices. Will go over the Intel flash layout specifically.
 
-### Intel Flash Layout
+## Intel Flash Layout
 
 Intel images are split into multiple distinct regions, some of which can be omitted.
-
 
 Any Intel image begins with the Descriptor Region at offset 0x0.
 The Descriptor contains the offsets of all other Regions, their access permissions, softstraps for the PCH and CPU, and
