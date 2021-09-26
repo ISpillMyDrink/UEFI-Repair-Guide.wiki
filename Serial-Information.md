@@ -3,8 +3,14 @@ As there is no universal tool to achieve this, it is often times a matter of loo
 
 Serial information is usually contained in what UEFITool parses as Padding between UEFI structures, which greatly reduces the amount of data we need to manually compare.
 
-## ASUS Machines with AMI Firmware
-Most Intel-based ASUS laptops have serial information, Windows activation key, and a few other settings stored in what UEFITool parses as the second Padding section of the BIOS region (the non-empty space after the FS containing the NVRAM and before the next FS). It can be extracted from the original image and replaced as is in the new one.
+## ASUS
+On some ASUS motherboards serial information and MAC address are contained within the SMBiosFlashData structure with GUID _FD44820B-F1AB-41C0-AE4E-0C55556EB9BD_ and can either be copied with UEFITool or modified with the [FD44Editor](https://github.com/LongSoft/FD44Editor).
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/FD44.PNG)
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/FD44Editor.PNG)
+
+Most ASUS laptops have serial information, Windows activation key, and a few other settings stored in what UEFITool parses as the second Padding section of the BIOS region (the non-empty space after the FS containing the NVRAM and before the next FS). It can be extracted from the original image and replaced as is in the new one.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/ASUS_Serial_Information.PNG)
 
