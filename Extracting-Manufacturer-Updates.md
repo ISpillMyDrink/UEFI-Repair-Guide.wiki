@@ -8,4 +8,4 @@ Getting UEFI images from manufacturer updates is not always easy, many OEMs only
 
 ## [4.4. HP System BIOS Update Utility](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/HP-System-BIOS-Update-Utility)
 
-## [4.5. Partial Update Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Update-Images)
+## [4.5. Partial Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Images)
