@@ -19,3 +19,8 @@ and Bootguard Profile. The CPU continues to read the BootGuard Key Manifest from
 The manifest is then used to verify the Initial Boot Block (IBB, roughly covers SEC and PEI phase), at which point the classic boot process begins (assuming all the verifications were successful).
 
 For typical problems that can arise due to a corrupt ME Region, refer to [3. Management Engine Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Management-Engine-Firmware).
+
+## Bootguard
+
+
+## Platform Trust Technology
