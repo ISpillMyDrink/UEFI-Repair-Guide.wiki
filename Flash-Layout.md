@@ -14,7 +14,7 @@ All Intel images contain an **ME Region**, which holds firmware and configuratio
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Intel_Image_ME_Region.png)
 
-On platforms with an Intel Gigabit Ethernet interface, the Intel image will also contain the **GbE Region**, which contains LAN configuration such as the device's MAC address. _Not all platforms, such as ASUS devices) necessarily store the MAC address in the GbE Region._
+On platforms with an Intel Gigabit Ethernet interface, the Intel image will also contain the **GbE Region**, which contains LAN configuration such as the device's MAC address. _Not all platforms, such as some ASUS devices, necessarily store the MAC address in the GbE Region._
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Intel_Image_GbE_Region.png)
 
