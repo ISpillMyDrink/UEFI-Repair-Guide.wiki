@@ -20,6 +20,6 @@ On platforms with an Intel Gigabit Ethernet interface, the Intel image will also
 
 Some Intel images may contain a **Platform Data Region** (PDR).
 
-Some Intel images may contain an **EC Region**, which holds firmware for the embedded controller.
+Some Intel images may contain an **EC Region**, which holds firmware for the [Embedded Controller](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-(EC)).
 
 All Intel images contain a **BIOS Region**, which will always be aligned to the end of the flash image and contains the UEFI implementation.
