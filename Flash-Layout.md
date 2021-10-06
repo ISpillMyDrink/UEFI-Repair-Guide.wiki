@@ -6,7 +6,7 @@ Intel images are split into multiple distinct regions, some of which can be omit
 
 All Intel images begin with the **Descriptor Region** at offset _0x0_.
 The Descriptor contains the offsets of all other Regions, their access permissions, softstraps for the PCH and CPU, and
-the ME VSCC table among others.
+the [ME's VSCC Table](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-Flash-Chips#vendor-specific-component-capabilities) among others.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Intel_Image_Descriptor_Region.png)
 
