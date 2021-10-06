@@ -6,11 +6,11 @@ Intel images are split into multiple distinct regions, some of which can be omit
 
 All Intel images begin with the **Descriptor Region** at offset _0x0_.
 The Descriptor contains the offsets of all other Regions, their access permissions, softstraps for the PCH and CPU, and
-the [ME's VSCC Table](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-Flash-Chips#vendor-specific-component-capabilities) among others.
+the [Management Engine's VSCC Table](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-Flash-Chips#vendor-specific-component-capabilities) among others.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Intel_Image_Descriptor_Region.png)
 
-All Intel images contain an **ME Region**, which holds firmware and configuration settings for the Management Engine.
+All Intel images contain an **ME Region**, which holds firmware and configuration settings for the [Management Engine](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Converged-Security-and-Manageability-Engine).
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Intel_Image_ME_Region.png)
 
