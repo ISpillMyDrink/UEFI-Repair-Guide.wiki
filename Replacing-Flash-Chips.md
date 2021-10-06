@@ -16,7 +16,7 @@ For Intel-based systems it's important to choose replacement flash that is conta
 Vendor Specific Component Capabilities (VSCC) table. If the replacement chip is not contained in this table the ME
 may not be able to communicate with the chip.
 To check this we can open the dumped UEFI image from our original flash with UEFITool and read the VSCC table
-from the Descriptor region.
+from the Descriptor region. It is not enough to only choose replacement flash based on this table, other specifications have to match aswell!
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/VSCC_Table.PNG)
 
