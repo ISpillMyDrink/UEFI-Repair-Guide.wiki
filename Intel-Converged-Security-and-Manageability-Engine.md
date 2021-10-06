@@ -10,17 +10,16 @@ Therefore it's important that the ME initializes properly as otherwise the syste
 
 The ME was created to tackle problems in the realm of IT administration and its main function is to serve as the backbone of Intel's Active Management Technology, Intel Boot Guard, and many others.
 
-On power-up of a modern Intel system, the ME coprocessor boots up from its on-die boot ROM, reads hard- and softstraps from its internal
-one-time-programmable (OTP) fuses and the Flash Descriptor Region on the SPI ROM, and copies the flash partition table of the
-ME Region to its on-die SRAM. It then continues to check that the hash of the key stored in the partition manifest matches the one in its
-on-die ROM and validates the signature of the rest of the partition manifest. What follows is a complex interaction of the ME booting up the
-main x86 CPU, the CPU fetching microcode from the firmware image on the SPI ROM, followed by the ME serving the OEM Public Key (PK) hash
-and Bootguard Profile. The CPU continues to read the BootGuard Key Manifest from the SPI ROM and checks whether it matches the OEM PK.
-The manifest is then used to verify the Initial Boot Block (IBB, roughly covers SEC and PEI phase), at which point the classic boot process begins (assuming all the verifications were successful).
 
 For typical problems that can arise due to a corrupt ME Region, refer to [3. Management Engine Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Management-Engine-Firmware).
 
 ## Bootguard
 
+On power-up of a modern Bootguard-enabled Intel system, the ME coprocessor boots up from its on-die boot ROM, reads hard- and softstraps from its internal one-time-programmable (OTP) fuses and the Flash Descriptor Region on the SPI ROM, and copies the flash partition table of the
+ME Region to its on-die SRAM. It then continues to check that the hash of the key stored in the partition manifest matches the one in its
+on-die ROM and validates the signature of the rest of the partition manifest. What follows is a complex interaction of the ME booting up the
+main x86 CPU, the CPU fetching microcode from the firmware image on the SPI ROM, followed by the ME serving the OEM Public Key (PK) hash
+and Bootguard Profile. The CPU continues to read the BootGuard Key Manifest from the SPI ROM and checks whether it matches the OEM PK.
+The manifest is then used to verify the Initial Boot Block (IBB, roughly covers SEC and PEI phase), at which point the classic boot process begins (assuming all the verifications were successful).
 
 ## Platform Trust Technology
