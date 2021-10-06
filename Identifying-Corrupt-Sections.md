@@ -2,6 +2,8 @@ It is generally impossible to determine whether any given firmware image is corr
 of corruption that can still be checked.
 
 ## Invalid Checksums
+A section with corrupted body might be marked by UEFITool as having an invalid checksum. By comparing a dump with a known-working or update image we can easily spot those. _Note that UEFITool might mark perfectly valid sections as having an invalid checksum. Comparison with a good image is still required!_
+
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Comparison_UEFITool_HP.PNG)
 
 ## Missing Sections
