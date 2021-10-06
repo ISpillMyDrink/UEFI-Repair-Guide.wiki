@@ -1,3 +1,5 @@
+AMI: American Megatrends International
+
 BIOS: Basic Input/Output System
 
 CSME: Intel Converged Security and Manageability Engine
