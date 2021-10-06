@@ -15,7 +15,7 @@ For typical problems that can arise due to a corrupt ME Region, refer to [3. Man
 
 ## Bootguard
 
-On power-up of a modern Bootguard-enabled Intel system, the ME coprocessor boots up from its on-die boot ROM, reads hard- and softstraps from its internal one-time-programmable (OTP) fuses and the Flash Descriptor Region on the SPI ROM, and copies the flash partition table of the
+On power-up of a modern Bootguard-enabled Intel system, the ME co-processor boots up from its on-die boot ROM, reads hard- and softstraps from its internal one-time-programmable (OTP) fuses and the Flash Descriptor Region on the SPI ROM, and copies the flash partition table of the
 ME Region to its on-die SRAM. It then continues to check that the hash of the key stored in the partition manifest matches the one in its
 on-die ROM and validates the signature of the rest of the partition manifest. What follows is a complex interaction of the ME booting up the
 main x86 CPU, the CPU fetching microcode from the firmware image on the SPI ROM, followed by the ME serving the OEM Public Key (PK) hash
