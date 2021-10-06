@@ -1,3 +1,5 @@
+**ACM** _Authenticated Code Module_
+
 **BIOS** _Basic Input/Output System_
 
 **CSME** _Intel Converged Security and Manageability Engine_
