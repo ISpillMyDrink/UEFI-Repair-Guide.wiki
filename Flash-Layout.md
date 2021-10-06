@@ -4,16 +4,20 @@ A few notes on how the flash is layed out on different devices. Will go over the
 
 Intel images are split into multiple distinct regions, some of which can be omitted.
 
-Any Intel image begins with the Descriptor Region at offset 0x0.
+Any Intel image begins with the **Descriptor Region** at offset 0x0.
 The Descriptor contains the offsets and sizes of all other Regions, their access permissions, softstraps for the PCH and CPU, and
 the ME VSCC table among others.
 
-Any Intel image contains an ME Region, which holds firmware and configuration settings for the Management Engine.
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Intel_Image_Descriptor_Region.png)
 
-On platforms with an Intel Gigabit Ethernet interface, the Intel image will also contain the GbE Region, which contains LAN configuration such as the device's MAC address.
+Any Intel image contains an **ME Region**, which holds firmware and configuration settings for the Management Engine.
 
-Some Intel images may contain a Platform Data Region (PDR).
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Intel_Image_ME_Region.png)
 
-Some Intel images may contain an EC Region, which holds firmware for the embedded controller.
+On platforms with an Intel Gigabit Ethernet interface, the Intel image will also contain the **GbE Region**, which contains LAN configuration such as the device's MAC address.
 
-All Intel images contain a BIOS Region (for obvious reasons).
+Some Intel images may contain a **Platform Data Region** (PDR).
+
+Some Intel images may contain an **EC Region**, which holds firmware for the embedded controller.
+
+All Intel images contain a **BIOS Region**, which will always be aligned to the end of the flash image.
