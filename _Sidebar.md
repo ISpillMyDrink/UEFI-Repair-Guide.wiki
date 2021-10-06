@@ -59,3 +59,6 @@
 
 
 [Further Reading](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Further-Reading)
+
+
+[Terminology](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Terminology)
