@@ -18,3 +18,6 @@ Here is an example of an UEFI image from an ASUS UX510UWK board.
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EC_Section_ENE_UEFITool.PNG)
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EC_Section_ENE_Hex.PNG)
+
+
+_Note that sometimes none of the identifiers described here are present. It might be necessary to compare with a dump found on the internet._
