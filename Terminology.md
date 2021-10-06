@@ -1,4 +1,4 @@
-BIOS: Basic Input/Output System
+BIOS _Basic Input/Output System_
 
 CSME: Intel Converged Security and Manageability Engine
 
