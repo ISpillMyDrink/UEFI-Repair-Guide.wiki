@@ -4,13 +4,14 @@ A few notes on how the flash is layed out on different devices. Will go over the
 
 Intel images are split into multiple distinct regions, some of which can be omitted.
 
-Any Intel image begins with the **Descriptor Region** at offset _0x0_.
+All Intel image begin with the **Descriptor Region** at offset _0x0_.
+
 The Descriptor contains the offsets of all other Regions, their access permissions, softstraps for the PCH and CPU, and
 the ME VSCC table among others.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Intel_Image_Descriptor_Region.png)
 
-Any Intel image contains an **ME Region**, which holds firmware and configuration settings for the Management Engine.
+All Intel images contain an **ME Region**, which holds firmware and configuration settings for the Management Engine.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Intel_Image_ME_Region.png)
 
