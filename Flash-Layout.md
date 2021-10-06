@@ -10,7 +10,7 @@ the ME VSCC table among others.
 
 Any Intel image contains an ME Region, which holds firmware and configuration settings for the Management Engine.
 
-On platforms with an Intel Gigabit Ethernet interface, the Intel image will also contain the GbE Region, which contains LAN firmware and MAC address.
+On platforms with an Intel Gigabit Ethernet interface, the Intel image will also contain the GbE Region, which contains LAN configuration such as the device's MAC address.
 
 Some Intel images may contain a Platform Data Region (PDR).
 
