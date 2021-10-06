@@ -19,3 +19,5 @@
 + [Anatomy of the UEFI Boot Sequence on the Intel Galileo](https://blog.hansenpartnership.com/anatomy-of-the-uefi-boot-sequence-on-the-intel-galileo/)
 
 + [HOW TO: Display an Image Using UEFI ](https://uefi.blogspot.com/2012/09/displaying-image-using-uefi.html)
+
++ [UEFI boot: how does that actually work, then?](https://www.happyassassin.net/posts/2014/01/25/uefi-boot-how-does-that-actually-work-then/)
