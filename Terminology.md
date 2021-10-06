@@ -1,39 +1,39 @@
 **BIOS** _Basic Input/Output System_
 
-CSME: Intel Converged Security and Manageability Engine
+**CSME** _Intel Converged Security and Manageability Engine_
 
-DXE: Driver Execution Environment
+**DXE** _Driver Execution Environment_
 
-EC: Embedded Controller
+**EC** _Embedded Controller_
 
-FCH: AMD Fusion Controller Hub
+**FCH** _AMD Fusion Controller Hub_
 
-FIT: Firmware Interface Table
+**FIT** _Firmware Interface Table_
 
-FITC: Intel Firmware Image Tool
+**FITC** _Intel Firmware Image Tool_
 
-IBB: Initial Boot Block
+**IBB** _Initial Boot Block_
 
-OTP: One-Time Programmable
+**OTP** _One-Time Programmable_
 
-PCH: Platform Controller Hub
+**PCH** _Platform Controller Hub_
 
-PEI: Pre-EFI Initialization Phase
+**PEI** _Pre-EFI Initialization Phase_
 
-POST: Power On Self Test
+**POST** _Power On Self Test_
 
-PSP: AMD Platform Security Processor
+**PSP** _AMD Platform Security Processor_
 
-PTT: Intel Platform Trust Technology
+**PTT** _Intel Platform Trust Technology_
 
-Q-SPI: Quad SPI
+**Q-SPI** _Quad SPI_
 
-ROM: Read Only Memory
+**ROM** _Read Only Memory_
 
-SEC: Security Phase
+**SEC** _Security Phase_
 
-SPI: Serial Peripheral Interface
+**SPI** _Serial Peripheral Interface_
 
-TXE: Intel Trusted Execution Environment
+**TXE** _Intel Trusted Execution Environment_
 
-UEFI: Unified Extensible Firmware Interface
+**UEFI** _Unified Extensible Firmware Interface_
