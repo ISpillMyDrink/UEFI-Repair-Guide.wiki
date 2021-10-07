@@ -34,3 +34,5 @@ _Note that we're talking about the logical image here and not the content of a s
 ### DXE Drivers
 
 ### PEI Modules
+
+### SMM Modules
