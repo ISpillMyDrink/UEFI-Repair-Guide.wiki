@@ -17,3 +17,5 @@ Small tool to identify Insyde Flash Images and extract their image portion.
 ### [Xgecu Programmer Software](https://www.mediafire.com/folder/hfg5kfj7euw5j/xgecu)
 
 ### [Insyde BIOS Tools](https://github.com/Road-Drum/Insider_BIOS_Tools)
+
+### [Fiano](https://github.com/linuxboot/fiano)
