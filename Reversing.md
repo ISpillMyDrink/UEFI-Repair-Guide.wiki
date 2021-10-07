@@ -1,0 +1,1 @@
+A few notes on reverse engineering UEFI firmware. Don't expect much.
