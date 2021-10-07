@@ -25,3 +25,12 @@ Some Intel images may contain an **EC Region**, which holds firmware for the [Em
 All Intel images contain a **BIOS Region**, which will always be aligned to the end of the flash image and contains the [UEFI](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Unified-Extensible-Firmware-Interface) implementation.
 
 _Note that we're talking about the logical image here and not the content of a single flash chip as some systems use multiple flash components to store firmware._
+
+
+## UEFI Structures
+
+### Filesystems
+
+### DXE Drivers
+
+### PEI Modules
