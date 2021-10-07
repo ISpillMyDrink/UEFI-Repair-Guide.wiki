@@ -10,6 +10,8 @@
 
 **FCH** _AMD Fusion Controller Hub_
 
+**FET** _Firmware Entry Table_
+
 **FIT** _Firmware Interface Table_
 
 **FITC** _Intel Firmware Image Tool_
