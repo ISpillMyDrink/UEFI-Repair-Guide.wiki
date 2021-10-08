@@ -18,6 +18,8 @@
 
 **IBB** _Initial Boot Block_
 
+**OBB** _OEM Boot Block_
+
 **OTP** _One-Time Programmable_
 
 **PCH** _Platform Controller Hub_
