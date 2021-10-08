@@ -20,9 +20,9 @@ which is forked and extended by so-called _Independent BIOS Vendors (IBVs)_ like
 to suit the needs of _Original Equipment Manufacturers (OEMs)_ like ASUS, Acer, etc. which in turn also make their own modifications.
 
 ## The UEFI Boot Process
-All x86 processors start off in 16-bit mode and begin executing from the so-called Reset Vector (logical memory location 0xFFFFFFF0; on most devices the top 128kB of logical memory map to the last 128kB of the SPI ROM on power-on, meaning the Reset Vector is executed directly from the ROM).
+All x86 processors start off in 16-bit mode and begin executing from the so-called Reset Vector (logical memory location 0xFFFFFFF0; on most devices the top of logical memory map to the SPI ROM on power-on, meaning the Reset Vector is executed directly from the ROM).
 
-_This is actually not true for most modern systems; on Intel machines the ME will power on the x86 but only release it from reset after the ME bringup is completed. Similar is true for AMD's PSP._
+_This is actually not true for most modern systems for a couple of reasons; on Intel machines the ME will power on the x86 but only release it from reset after the ME bringup is completed and the CPU has undergone a Microcode update. Similar is true for AMD's PSP. The reset vector is no longer the entry point to the system but rather is executed early in the sequence. On some systems the SPI ROM contents are also not directly read but rather mirrored on a separate SRAM before execution, which is then mapped to the top of logical memory._
 
 The UEFI boot process is split up in 3 distinct phases, that are executed consecutively. One of the first instructions to be executed after the Reset Vector will be a jump instruction to the beginning of the Security Phase instructions.
 
