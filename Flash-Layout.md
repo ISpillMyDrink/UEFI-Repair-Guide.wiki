@@ -27,16 +27,3 @@ All Intel images contain a **BIOS Region**, which will always be aligned to the 
 _Note that we're talking about the logical image here and not the content of a single flash chip as some systems use multiple flash components to store firmware._
 
 ### Firmware Interface Table
-
-
-## UEFI Structures
-
-### Filesystems
-
-### DXE Drivers
-
-### PEI Modules
-
-### SMM Modules
-
-### NVRAM
