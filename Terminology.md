@@ -40,6 +40,8 @@
 
 **SPI** _Serial Peripheral Interface_
 
+**SRAM** _Static Random Access Memory_
+
 **TXE** _Intel Trusted Execution Environment_
 
 **UEFI** _Unified Extensible Firmware Interface_
