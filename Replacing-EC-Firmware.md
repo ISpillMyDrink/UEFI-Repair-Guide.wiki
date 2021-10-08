@@ -11,3 +11,6 @@ Now, what can we do in this situation? Simple, we modify only the EC region of t
 As the BIOS version will stay the same, Windows won't try to install the firmware update again.
 Replacing the EC firmware is as straightforward as opening up the image with UEFITool (OE), selecting the appropriate Padding section and replacing it
 as is with the known working one we extracted in (6.1).
+
+
+## Case Studies
