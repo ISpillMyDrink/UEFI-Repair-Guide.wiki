@@ -20,6 +20,8 @@ failure that renders the data corrupt.
 When "cleaning" the ME firmware, we use a stock Intel ME firmware image of appropriate version, replace its OEM configuration
 with the one extracted from our image, and use the resulting ME firmware to replace our original one.
 
+## Integrated Firmware Image (IFWI)
+
 ## [3.1. Intel Flash Image Tool (FIT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Flash-Image-Tool)
 
 ## [3.2. ME Analyzer](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/ME-Analyzer)
