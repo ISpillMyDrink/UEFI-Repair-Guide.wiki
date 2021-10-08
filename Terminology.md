@@ -26,6 +26,8 @@
 
 **PEI** _Pre-EFI Initialization Phase_
 
+**PMC** _Power Management Controller_
+
 **POST** _Power On Self Test_
 
 **PSP** _AMD Platform Security Processor_
