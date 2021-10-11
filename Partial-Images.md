@@ -16,6 +16,9 @@ We note that the structure of the original BIOS Region looks very similar to the
 We can now extract the body of the file with UEFITool to get the BIOS Region that we'd like to replace.
 
 
+***
+
+
 In this next example, we'll look at an update for an ASUS FX705GM. The original image as parsed by UEFITool looks like this:
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/ASUS_FX705GM_Original.PNG)
