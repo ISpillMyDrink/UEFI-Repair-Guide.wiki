@@ -5,15 +5,24 @@ Some OEM updates only contain the BIOS Region, ME Region, or just the EC Region/
 
 In this example we'll take a look at an Acer Aspire V5-132. This is what UEFITool parses from our original image:
 
-![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Update_Image_Original.PNG)
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/Acer_Aspire_V5-132_Original.PNG)
 
 And this is the available update image from Acer:
 
-![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Update_Image.PNG)
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/Acer_Aspire_V5-132_Update.PNG)
 
 We note that the structure of the original BIOS Region looks very similar to the content of the file we find within the sub-partition of the update capsule from Acer, only the FpNvStorage volume seems to be different, which we would expect as this volume contains the Non-Volatile RAM (NVRAM) and needn't be populated in a clean image. The size of the BIOS Region and the body of the file are also the same.
 
 We can now extract the body of the file with UEFITool to get the BIOS Region that we'd like to replace.
+
+
+In this next example, we'll look at an update for an ASUS FX705GM. The original image as parsed by UEFITool looks like this:
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/ASUS_FX705GM_Original.PNG)
+
+And the available update capsule from ASUS looks like this:
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/ASUS_FX705GM_Update.PNG)
 
 ## Stitching
 
