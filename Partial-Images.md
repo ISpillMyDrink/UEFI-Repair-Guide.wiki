@@ -27,6 +27,10 @@ And the available update capsule from ASUS looks like this:
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/ASUS_FX705GM_Update.PNG)
 
+To note here is that the image contained within the AMI capsule matches our original BIOS region both in size as well as structure up to the last volume at offset 0xC00000 (which is also the size of our original BIOS region). This last volume seems to contain an update for the Management Engine of this machine and is likely executed during the update procedure. As it isn't required for stitching together our backup with the update, we will cut it out of the image after extracting the image from the capsule by opening the resulting file in a hex editor and removing any content starting at offset 0xC00000 to the end of the file. The resulting image looks like this:
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/ASUS_FX705GM_Update_Extracted.PNG)
+
 ## Stitching
 
 Having identified correct replacement sections, we can now continue with stitching together our backup image taken from the machine with the extracted parts from update images.
