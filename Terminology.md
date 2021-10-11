@@ -22,7 +22,7 @@
 
 **OTP** _One-Time Programmable_
 
-**PCH** _Platform Controller Hub_
+**PCH** _Intel Platform Controller Hub_
 
 **PEI** _Pre-EFI Initialization Phase_
 
