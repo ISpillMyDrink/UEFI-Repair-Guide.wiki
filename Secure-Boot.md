@@ -1,0 +1,1 @@
+A few words on transferring the Secure Boot database from one image to another.
