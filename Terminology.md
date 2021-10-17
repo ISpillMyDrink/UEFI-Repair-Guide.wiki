@@ -18,6 +18,8 @@
 
 **IBB** _Initial Boot Block_
 
+**LPC** Low Pin Count Bus
+
 **OBB** _OEM Boot Block_
 
 **OTP** _One-Time Programmable_
