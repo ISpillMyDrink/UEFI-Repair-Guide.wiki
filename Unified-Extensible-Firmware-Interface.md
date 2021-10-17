@@ -33,7 +33,7 @@ The job of the SEC phase is to configure the system far enough for the PEI phase
 
 ### Pre-EFI Initialization Phase (PEI)
 One of the first things to happen in the PEI is the transfer of ROM-based data to early memory (e.g. CPU cache). At that point a series of PEI modules (PEIM) is executed in order of dependencies (modules with no dependencies are executed first) until all are run. PEIMs include modules to setup CPU-related functions such as cache interface and frequency selection, modules to initialize the Memory Controller and I/O Hub, and modules to complete the initialization of DRAM for use in the DXE phase.
-The PEI ends with the check for the current boot mode. When the system is in S3 boot mode, control is transferred to the S3 Boot Script and subsequently to the OS Resume Vector. If not, control is transferred to the DXE entry point.
+The PEI ends with the check for the current boot mode. When the system is in S3 boot mode, control is transferred to the [S3 Boot Script](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Unified-Extensible-Firmware-Interface#the-s3-boot-script) and subsequently to the OS Resume Vector. If not, control is transferred to the DXE entry point.
 
 
 ### Driver Execution Environment (DXE)
