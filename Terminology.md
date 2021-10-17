@@ -18,6 +18,8 @@
 
 **IBB** _Initial Boot Block_
 
+**KEK** _Key Exchange Key_
+
 **LPC** Low Pin Count Bus
 
 **OBB** _OEM Boot Block_
@@ -27,6 +29,8 @@
 **PCH** _Intel Platform Controller Hub_
 
 **PEI** _Pre-EFI Initialization Phase_
+
+**PK** _Public Key_
 
 **PMC** _Power Management Controller_
 
