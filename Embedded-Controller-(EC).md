@@ -3,3 +3,8 @@ Embedded Controller (EC), in desktop systems often times also called SuperIOs (S
 Most of these ECs (especially on mobile platforms) are programmable and either contain a writeable internal flash memory, have a seperate ROM on the board, or share storage components with the UEFI.
 
 For typical problems that can arise due to bad EC firmware refer to [6. Embedded Controller Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-Firmware).
+
+## Power Management (ACPI)
+
+
+## Keyboard / KeyScan
