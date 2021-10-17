@@ -28,11 +28,12 @@ The UEFI boot process is split up in 3 distinct phases, that are executed consec
 
 ### Security Phase (SEC)
 When the SEC is executed the entire system is in a fully unconfigured state, the CPU is still in 16-bit mode and DRAM is not set up yet.
-The job of the SEC phase is to configure the system far enough for the PEI phase to be validated and executed. Therefore one of the first things to happen in the SEC phase is the transition to 32-bit mode (though that might also happen as late as the PEI phase), initialization of temporary memory, and mapping of the full contents of the SPI ROM to the top of logical memory, if that hasn't happened up to this point. At that point the PEI phase will be validated and control transferred to it.
+The job of the SEC phase is to configure the system far enough for the PEI phase to be validated and executed. Therefore one of the first things to happen in the SEC phase is the transition to 32-bit mode (though that might also happen as late as the PEI phase), initialization of temporary memory (for example by using Cache-as-RAM), and mapping of the full contents of the SPI ROM to the top of logical memory, if that hasn't happened up to this point. At that point the PEI phase will be validated and control transferred to it.
 
 
 ### Pre-EFI Initialization Phase (PEI)
-Most of the heavy lifting is done in the PEI phase, the chipset and other peripherals are initialized far enough for device enumeration to happen. 
+One of the first things to happen in the PEI is the transfer of ROM-based data to early memory (e.g. CPU cache). At that point a series of PEI modules (PEIM) is executed in order of dependencies (modules with no dependencies are executed first) until all are run. PEIMs include modules to setup CPU-related functions such as cache interface and frequency selection, modules to initialize the Memory Controller and I/O Hub, and modules to complete the initialization of DRAM for use in the DXE phase.
+The PEI ends with the check for the current boot mode. When the system is in S3 boot mode, control is transferred to the S3 Boot Script and subsequently to the OS Resume Vector. If not, control is transferred to the DXE entry point.
 
 
 ### Driver Execution Environment (DXE)
