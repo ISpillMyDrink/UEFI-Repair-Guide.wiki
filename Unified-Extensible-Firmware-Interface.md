@@ -36,7 +36,7 @@ One of the first things to happen in the PEI is the transfer of ROM-based data t
 The PEI ends with the check for the current boot mode. When the system is in S3 boot mode, control is transferred to the [S3 Boot Script](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Unified-Extensible-Firmware-Interface#the-s3-boot-script) and subsequently to the OS Resume Vector. If not, control is transferred to the DXE entry point.
 
 
-### Driver Execution Environment (DXE)
+### Driver Execution Environment (DXE) / Boot Device Select (BDS)
 
 
 
