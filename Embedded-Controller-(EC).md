@@ -9,6 +9,7 @@ On server platforms ECs are also called Baseboard Management Controller (BMC), a
 For typical problems that can arise due to bad EC firmware refer to [6. Embedded Controller Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-Firmware).
 
 ## Power Management (ACPI)
-
+_TODO_
 
 ## Keyboard / KeyScan
+_TODO_
