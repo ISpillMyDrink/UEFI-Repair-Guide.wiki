@@ -18,7 +18,7 @@ For typical problems that can arise due to a corrupt ME Region, refer to [3. Man
 On power-up of a modern Bootguard-enabled Intel system, the ME co-processor boots up from its on-die boot ROM, reads hard- and softstraps from its internal one-time-programmable (OTP) fuses and the Flash Descriptor Region on the SPI ROM, and copies the flash partition table of the
 ME Region to its on-die SRAM. It then continues to check that the hash of the key stored in the partition manifest matches the one in its
 on-die ROM and validates the signature of the rest of the partition manifest. What follows is a complex interaction of the ME booting up the
-main x86 CPU, the CPU processing the [Firmware Interface Table (FIT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Flash-Layout#firmware-interface-table-fit) fetching microcode from the firmware image on the SPI ROM, followed by the ME serving the OEM Public Key (PK) hash and Bootguard Profile. The CPU continues to read the BootGuard Key Manifest from the SPI ROM and checks whether it matches the OEM PK.
+main x86 CPU, the CPU processing the [Firmware Interface Table (FIT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Flash-Layout#firmware-interface-table-fit) fetching microcode from the firmware image on the SPI ROM, the OEM Public Key (PK) hash and Bootguard Profile. The CPU continues to read the BootGuard Key Manifest from the SPI ROM and checks whether it matches the OEM PK.
 The manifest is then used to verify the Initial Boot Block (IBB, roughly covers SEC and PEI phase), at which point the classic boot process begins (assuming all the verifications were successful).
 
 ## Platform Trust Technology
