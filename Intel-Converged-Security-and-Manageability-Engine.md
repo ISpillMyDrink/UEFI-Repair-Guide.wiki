@@ -22,3 +22,4 @@ main x86 CPU, the CPU processing the [Firmware Interface Table (FIT)](https://gi
 The manifest is then used to verify the Initial Boot Block (IBB, roughly covers SEC and PEI phase), at which point the classic boot process begins (assuming all the verifications were successful).
 
 ## Platform Trust Technology
+_TODO_
