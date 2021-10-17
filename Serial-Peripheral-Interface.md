@@ -12,3 +12,5 @@ Both of these extensions are popular for communication with flash components.
 On any given SPI bus there may be only one master but there can be as many slaves as needed as long as every slave has its own CS line, allowing the master to toggle on or off any given slave by pulling its CS line low or high respectively.
 
 This is often used for chipset communication with multiple flash components, where the firmware is stored on multiple flash chips.
+
+## Enhanced Serial Peripheral Interface (eSPI)
