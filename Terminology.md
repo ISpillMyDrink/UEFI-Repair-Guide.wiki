@@ -50,6 +50,8 @@
 
 **SRAM** _Static Random Access Memory_
 
+**TCB** _Trusted Computing Base_
+
 **TXE** _Intel Trusted Execution Environment_
 
 **UEFI** _Unified Extensible Firmware Interface_
