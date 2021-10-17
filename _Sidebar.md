@@ -35,6 +35,7 @@
 [5. UEFI/BIOS Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/UEFI-BIOS-Firmware)
 + [5.1. Identifying Corrupt Sections](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Identifying-Corrupt-Sections)
 + [5.2. Serial Information](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Serial-Information)
++ [5.3. Non-Volatile RAM](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Non-Volatile-RAM)
 
 
 [6. Embedded Controller Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-Firmware)
