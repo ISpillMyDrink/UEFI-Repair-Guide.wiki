@@ -18,3 +18,6 @@
 
 
 ## [5.3. Non-Volatile RAM](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Non-Volatile-RAM)
+
+
+## [5.4. Secure Boot](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Secure-Boot)
