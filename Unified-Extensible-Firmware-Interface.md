@@ -40,3 +40,6 @@ Most of the heavy lifting is done in the PEI phase, the chipset and other periph
 
 
 ## The S3 Boot Script
+
+
+## Secure Boot
