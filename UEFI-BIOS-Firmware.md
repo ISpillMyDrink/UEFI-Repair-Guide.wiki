@@ -17,4 +17,4 @@
 ## [5.2. Serial Information](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Serial-Information)
 
 
-## [5.3. Partial Update Images](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Update-Images)
+## [5.3. Non-Volatile RAM](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Non-Volatile-RAM)
