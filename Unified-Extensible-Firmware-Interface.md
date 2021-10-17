@@ -32,8 +32,11 @@ The job of the SEC phase is to configure the system far enough for the PEI phase
 
 
 ### Pre-EFI Initialization Phase (PEI)
+Most of the heavy lifting is done in the PEI phase, the chipset and other peripherals are initialized far enough for device enumeration to happen. 
 
 
 ### Driver Execution Environment (DXE)
 
 
+
+## The S3 Boot Script
