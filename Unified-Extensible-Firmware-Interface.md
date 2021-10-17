@@ -43,3 +43,4 @@ Most of the heavy lifting is done in the PEI phase, the chipset and other periph
 
 
 ## Secure Boot
+Secure Boot is a feature defined by the UEFI specification, creating a mechanism for verification of UEFI executables such as Bootloaders and Option ROMs through a firmware-backed key database. It's function is to assure that only certified code may be executed by the UEFI and it's intended to protect the platform from bootkits.
