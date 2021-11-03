@@ -15,7 +15,7 @@ Probing the MISO line of the CH341A with an oscilloscope whilst programming show
 
 
 ## EZP2019
-The EZP2019 is a programmer that is almost as cheap as the CH341A and doesn't have any of its problems. It's a reliable tool and works with pretty much any given 25 series chip.
+The EZP2019 is a programmer based on the CH552G that is almost as cheap as the CH341A and doesn't have any of its problems. It's a reliable tool and works with pretty much any given 25 series chip.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EZP2019_Software.png)
 
