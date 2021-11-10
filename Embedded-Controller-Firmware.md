@@ -1,5 +1,5 @@
 Typical problems that can arise when the EC firmware has become corrupted include:
-+ System does not react to power button press.
++ System does not react to power button press either due to the power button signal not being translated or the activation of the S5 plane not being acknowledged.
 + Fans spin at 100% at all times independent of temperature or load.
 + Some peripherals such as keyboard do not function or show odd behavior (mismatched keys for example).
 + System does not detect OEM charger (on Dells for example).
