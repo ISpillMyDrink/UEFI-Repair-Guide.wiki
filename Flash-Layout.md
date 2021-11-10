@@ -1,4 +1,4 @@
-A few notes on how the flash is layed out on different devices. Will go over the Intel flash layout specifically.
+This page explains some platform specific differences between AMD and Intel flash images for example. For an explanation of general structures present in UEFI images, refer to [UEFI/BIOS Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/UEFI-BIOS-Firmware).
 
 ## Intel Flash Layout
 
