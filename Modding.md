@@ -11,3 +11,5 @@ obvious reasons.
 ## [7.4. Disabling the Management Engine]()
 
 ## [7.5. Adding Microcode]()
+
+## [7.6. Coreboot](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Coreboot)
