@@ -5,10 +5,11 @@ A few notes on how the flash is layed out on different devices. Will go over the
 ### Descriptor Mode vs. Non-Descriptor Mode
 Up to Intel's I/O Controller Hub 7 Family (ICH7), the contents of the firmware flash image were purely the BIOS code without any segmentation.
 Starting with the ICH8 the chipset can be initialized either in **Descriptor Mode** or **Non-Descriptor Mode**. **Non-Descriptor Mode** uses the same non-segmented flash layout as the ICH7 and earlier whilst **Descriptor Mode** adds segmentation of the flash in regions with independent access permissions.
+
 _Intel's current Platform Controller Hubs (PCHs) cannot be used in **Non-Descriptor Mode**, a valid Flash Descriptor at the beginning of the flash is required._
 
-In the following we'll be concentrating on the flash layout as found in images utilizing Descriptor Mode.
 
+In the following we'll be concentrating on the flash layout as found in images utilizing Descriptor Mode.
 
 All Intel images begin with the **Descriptor Region** at offset _0x0_ and with a size of 4KB.
 The Descriptor contains the offsets of all other Regions, their access permissions, soft-straps for the PCH and CPU, and
