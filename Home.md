@@ -72,3 +72,6 @@ Disclaimer: This wiki is a work in progress. Do not assume that all the informat
 
 
 [Terminology](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Terminology)
+
+
+[Signals List](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List)
