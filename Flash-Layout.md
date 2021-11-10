@@ -4,7 +4,7 @@ This page explains some platform specific differences between flash images, for 
 
 ### Descriptor Mode vs. Non-Descriptor Mode
 Up to Intel's I/O Controller Hub 7 Family (ICH7), the contents of the firmware flash image were purely the BIOS code without any segmentation.
-Starting with the ICH8 the chipset can be initialized either in **Descriptor Mode** or **Non-Descriptor Mode**. **Non-Descriptor Mode** uses the same non-segmented flash layout as the ICH7 and earlier whilst **Descriptor Mode** adds segmentation of the flash in regions with independent access permissions.
+Starting with the ICH8 the chipset can be initialized either in **Descriptor Mode** or **Non-Descriptor Mode**. **Non-Descriptor Mode** uses the same non-segmented flash layout as the ICH7 and earlier whilst **Descriptor Mode** adds segmentation of the flash in regions with independent access permissions and additional features such as the usage of Intel's Integrated GbE controller, the usage of soft- instead of hardstraps for chipset initialization, the Management Engine including use of Active Management Technology, as well as support for multiple flash components.
 
 _Intel's current Platform Controller Hubs (PCHs) cannot be used in **Non-Descriptor Mode**, a valid Flash Descriptor at the beginning of the flash is required._
 
