@@ -9,7 +9,7 @@ Starting with the ICH8 the chipset can be initialized either in **Descriptor Mod
 _Intel's current Platform Controller Hubs (PCHs) cannot be used in **Non-Descriptor Mode**, a valid Flash Descriptor at the beginning of the flash is required._
 
 
-In the following we'll be concentrating on the flash layout as found in images utilizing Descriptor Mode.
+In the following we'll be concentrating on the flash layout as found in images utilizing **Descriptor Mode**.
 
 All Intel images begin with the **Descriptor Region** at offset _0x0_ and with a size of 4KB.
 The Descriptor contains the offsets of all other Regions, their access permissions, soft-straps for the PCH and CPU, and
