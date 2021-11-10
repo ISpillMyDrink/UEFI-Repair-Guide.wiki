@@ -39,4 +39,4 @@ The Firmware Interface Table (FIT) is a structure present in any modern Intel sy
 
 ## AMD Flash Layout
 
-**TODO**
+_TODO_
