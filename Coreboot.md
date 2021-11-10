@@ -1,0 +1,1 @@
+A few notes on using Coreboot instead of the vendor specific firmware.
