@@ -35,3 +35,8 @@ _Note that we're talking about the logical image here and not the content of a s
 
 ### Firmware Interface Table (FIT)
 The Firmware Interface Table (FIT) is a structure present in any modern Intel system's firmware image. It consists of a table with entries for Microcode updates, Bootguard configuration, and others. A Microcode patch for any processor stepping supported by the platform must be present within the FIT. The CPU locates the FIT pointer at logical address 0xFFFFFFC0 and processes the FIT before control is transferred to the BIOS. That means all Microcode patches matching the current processor that are present in the FIT will be applied before execution of the Reset Vector. If a startup Authenticated Code Module (ACM) is present within the FIT, control will be transferred to its entry point instead of the execution of the Reset Vector.
+
+
+## AMD Flash Layout
+
+_**TODO**_
