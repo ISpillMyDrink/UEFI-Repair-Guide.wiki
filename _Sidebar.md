@@ -65,3 +65,6 @@
 
 
 [Terminology](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Terminology)
+
+
+[Signals List](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List)
