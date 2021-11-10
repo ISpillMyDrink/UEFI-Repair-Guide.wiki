@@ -1,15 +1,19 @@
 ## UEFI Structures
 
 ### Filesystems
+_TODO_
 
 ### DXE Drivers
+_TODO_
 
 ### PEI Modules
+_TODO_
 
 ### SMM Modules
+_TODO_
 
 ### NVRAM
-
+_TODO_
 
 ## [5.1. Identifying Corrupt Sections](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Identifying-Corrupt-Sections)
 
