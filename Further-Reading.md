@@ -3,7 +3,7 @@
 + [EDK II Build Specification](https://edk2-docs.gitbook.io/edk-ii-build-specification/)
 
 
-## Guides, Tutorials
+## Guides, Tutorials, Know-How
 
 + [Guide-How To: Clean Dumped Intel Engine (CS)ME/(CS)TXE Regions with Data Initialization](https://www.win-raid.com/t1658f39-Guide-Clean-Dumped-Intel-Engine-CS-ME-CS-TXE-Regions-with-Data-Initialization.html)
 
