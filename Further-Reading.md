@@ -41,7 +41,7 @@
 
 + [From Stolen Laptop to Inside the Company Network](https://dolosgroup.io/blog/2021/7/9/from-stolen-laptop-to-inside-the-company-network)
 
-+ [Understanding TPM Sniffing Attacks](https://trmm.net/tpm-sniffing/)
++ [Trammell Hudson's Blog - Understanding TPM Sniffing Attacks](https://trmm.net/tpm-sniffing/)
 
 
 ## Others
