@@ -29,6 +29,8 @@
 
 + [Trammell Hudson's Blog - Bootguard](https://trmm.net/Bootguard/)
 
++ [Trammell Hudson's Blog - Sleep Attack: Intel Bootguard vulnerability waking from S3](https://trmm.net/Sleep_attack/)
+
 + [Who Watch BIOS Watchers?](https://medium.com/firmware-threat-hunting/bypass-intel-boot-guard-cc05edfca3a9)
 
 + [Breaking Through Another Side: Bypassing Firmware Security Boundaries](https://matrosov.medium.com/breaking-through-another-side-bypassing-firmware-security-boundaries-85807d3fe604)
