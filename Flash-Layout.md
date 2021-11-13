@@ -10,8 +10,7 @@ _Intel's current Platform Controller Hubs (PCHs) cannot be used in **Non-Descrip
 
 ### Multiple Flash Components
 Intel chipsets running in **Descriptor Mode** can utilize up to two flash chips for firmware storage. If used the firmware image is then split onto
-those chips. _On a machine with a 6MB firmware image for example, one may find two flash chips, one with a capacity of 4MB and another with a capacity of 2MB, the first 4MB of the firmware image would then be contained on the first chip, and the last 2MB on the second chip._
-For analysis or modification of such split images it is necessary to merge the contents of the chip beforehand. Such can be done with any hex editor.
+those chips. For analysis or modification of such split images it is necessary to merge the contents of the chip beforehand. Such can be done with any hex editor. _On a machine with a 6MB firmware image for example, one may find two flash chips, one with a capacity of 4MB and another with a capacity of 2MB, the first 4MB of the firmware image would then be contained on the first chip, and the last 2MB on the second chip. Dumping both chips and appending the 2MB image to the 4MB would yield the full firmware image._
 
 ### Image Layout
 In the following we'll be concentrating on the flash layout as found on platforms utilizing an Intel PCH but most of it still applies to older chipsets running in **Descriptor Mode** with the difference that some regions may be omitted. Note that we're also talking about the full firmware image here, not just the content of a single chip in case of multiple flash components being utilized.
