@@ -2,12 +2,15 @@
 
 + [EDK II Build Specification](https://edk2-docs.gitbook.io/edk-ii-build-specification/)
 
+
 ## Guides, Tutorials
 
 + [Guide-How To: Clean Dumped Intel Engine (CS)ME/(CS)TXE Regions with Data Initialization](https://www.win-raid.com/t1658f39-Guide-Clean-Dumped-Intel-Engine-CS-ME-CS-TXE-Regions-with-Data-Initialization.html)
 
-
 + [HOW TO: Display an Image Using UEFI ](https://uefi.blogspot.com/2012/09/displaying-image-using-uefi.html)
+
++ [UEFI boot: how does that actually work, then?](https://www.happyassassin.net/posts/2014/01/25/uefi-boot-how-does-that-actually-work-then/)
+
 
 ## Research
 
@@ -23,14 +26,11 @@
 
 + [Dissecting the AMD Platform Security Processor](https://media.ccc.de/v/thms-38-dissecting-the-amd-platform-security-processor)
 
++ [Anatomy of the UEFI Boot Sequence on the Intel Galileo](https://blog.hansenpartnership.com/anatomy-of-the-uefi-boot-sequence-on-the-intel-galileo/)
 
 
+## Others
 
 + [Inside the InsydeH2O BIOS](https://ristovski.github.io/posts/inside-insydeh2o/)
 
 + [Neutralizing the Intel Management Engine on Librem Laptops](https://puri.sm/posts/neutralizing-intel-management-engine-on-librem-laptops/)
-
-
-+ [Anatomy of the UEFI Boot Sequence on the Intel Galileo](https://blog.hansenpartnership.com/anatomy-of-the-uefi-boot-sequence-on-the-intel-galileo/)
-
-+ [UEFI boot: how does that actually work, then?](https://www.happyassassin.net/posts/2014/01/25/uefi-boot-how-does-that-actually-work-then/)
