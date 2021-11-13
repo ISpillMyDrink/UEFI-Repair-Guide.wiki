@@ -2,6 +2,8 @@
 
 **BIOS** _Basic Input/Output System_
 
+**BMC** _Baseboard Management Controller_
+
 **CSME** _Intel Converged Security and Manageability Engine_
 
 **DXE** _Driver Execution Environment_
