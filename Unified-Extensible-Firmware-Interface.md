@@ -43,6 +43,9 @@ _TODO_
 ## The S3 Boot Script
 _TODO_
 
+### Security Implications
+_TODO_
+
 ## Secure Boot
 Secure Boot is a feature defined by the UEFI specification, creating a mechanism for verification of UEFI executables such as Bootloaders and Option ROMs through a firmware-backed image database. It's function is to assure that only certified code may be executed by the UEFI and it's intended to protect the platform from bootkits.
 
