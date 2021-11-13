@@ -13,7 +13,7 @@ Intel chipsets running in **Descriptor Mode** can utilize up to two flash chips 
 those chips. For analysis or modification of such split images it is necessary to merge the contents of the chip beforehand. Such can be done with any hex editor. _On a machine with a 6MB firmware image for example, one may find two flash chips, one with a capacity of 4MB and another with a capacity of 2MB, the first 4MB of the firmware image would then be contained on the first chip, and the last 2MB on the second chip. Dumping both chips and appending the 2MB image to the 4MB one would yield the full firmware image._
 
 ### Image Layout
-In the following we'll be concentrating on the flash layout as found on platforms utilizing an Intel PCH but most of it still applies to older chipsets running in **Descriptor Mode** with the difference that some regions may be omitted. Note that we're also talking about the full firmware image here, not just the content of a single chip in case of multiple flash components being utilized.
+_In the following we'll be concentrating on the flash layout as found on platforms utilizing an Intel PCH but most of it still applies to older chipsets running in **Descriptor Mode** with the difference that some regions may be omitted. Note that we're also talking about the full firmware image here, not just the content of a single chip in case of multiple flash components being utilized._
 
 All Intel images begin with the **Descriptor Region** at offset _0x0_ and with a size of 4KB.
 The Descriptor contains the offsets of all other Regions, their access permissions, soft-straps for the PCH and CPU, and
