@@ -8,7 +8,7 @@ Starting with the ICH8 the chipset can be initialized either in **Descriptor Mod
 
 _Intel's current Platform Controller Hubs (PCHs) cannot be used in **Non-Descriptor Mode**, a valid Flash Descriptor at the beginning of the flash is required._
 
-## Multiple Flash Components
+### Multiple Flash Components
 Intel chipsets running in **Descriptor Mode** can utilize up to two flash chips for firmware storage. If used the firmware image is then split onto
 those chips. _On a machine with a 6MB firmware image for example, one may find two flash chips, one with a capacity of 4MB and another with a capacity of 2MB, the first 4MB of the firmware image would then be contained on the first chip, and the last 2MB on the second chip._
 For analysis or modification of such split images it is necessary to merge the contents of the chip beforehand. Such can be done with any hex editor.
