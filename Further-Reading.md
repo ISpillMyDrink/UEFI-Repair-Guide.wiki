@@ -16,11 +16,9 @@
 
 ## Research
 
++ [Anatomy of the UEFI Boot Sequence on the Intel Galileo](https://blog.hansenpartnership.com/anatomy-of-the-uefi-boot-sequence-on-the-intel-galileo/)
+
 + [Trammell Hudson's Blog - Bootguard](https://trmm.net/Bootguard/)
-
-+ [From Stolen Laptop to Inside the Company Network](https://dolosgroup.io/blog/2021/7/9/from-stolen-laptop-to-inside-the-company-network)
-
-+ [Understanding TPM Sniffing Attacks](https://trmm.net/tpm-sniffing/)
 
 + [Who Watch BIOS Watchers?](https://medium.com/firmware-threat-hunting/bypass-intel-boot-guard-cc05edfca3a9)
 
@@ -30,7 +28,9 @@
 
 + [Dissecting the AMD Platform Security Processor](https://media.ccc.de/v/thms-38-dissecting-the-amd-platform-security-processor)
 
-+ [Anatomy of the UEFI Boot Sequence on the Intel Galileo](https://blog.hansenpartnership.com/anatomy-of-the-uefi-boot-sequence-on-the-intel-galileo/)
++ [From Stolen Laptop to Inside the Company Network](https://dolosgroup.io/blog/2021/7/9/from-stolen-laptop-to-inside-the-company-network)
+
++ [Understanding TPM Sniffing Attacks](https://trmm.net/tpm-sniffing/)
 
 
 ## Others
