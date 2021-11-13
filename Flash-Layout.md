@@ -13,7 +13,8 @@ Intel chipsets running in **Descriptor Mode** can utilize up to two flash chips 
 those chips. _On a machine with a 6MB firmware image for example, one may find two flash chips, one with a capacity of 4MB and another with a capacity of 2MB, the first 4MB of the firmware image would then be contained on the first chip, and the last 2MB on the second chip._
 For analysis or modification of such split images it is necessary to merge the contents of the chip beforehand. Such can be done with any hex editor.
 
-In the following we'll be concentrating on the flash layout as found on platforms utilizing an Intel PCH but most of it still applies to older chipsets running in **Descriptor Mode** with the difference that some regions may be omitted.
+### Image Layout
+In the following we'll be concentrating on the flash layout as found on platforms utilizing an Intel PCH but most of it still applies to older chipsets running in **Descriptor Mode** with the difference that some regions may be omitted. Note that we're also talking about the full firmware image here, not just the content of a single chip in case of multiple flash components being utilized.
 
 All Intel images begin with the **Descriptor Region** at offset _0x0_ and with a size of 4KB.
 The Descriptor contains the offsets of all other Regions, their access permissions, soft-straps for the PCH and CPU, and
@@ -34,8 +35,6 @@ Some Intel images may contain a **Platform Data Region** (PDR).
 Some Intel images may contain an **EC Region**, which holds firmware for the [Embedded Controller](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-(EC)).
 
 All Intel images contain a **BIOS Region**, which will always be aligned to the end of the flash image and contains the [UEFI](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Unified-Extensible-Firmware-Interface) implementation.
-
-_Note that we're talking about the logical image here and not the content of a single flash chip as some systems use multiple flash components to store firmware._
 
 ### Firmware Interface Table (FIT)
 The Firmware Interface Table (FIT) is a structure present in any modern Intel system's firmware image. It consists of a table with entries for Microcode updates, Bootguard configuration, and others. A Microcode patch for any processor stepping supported by the platform must be present within the FIT. The CPU locates the FIT pointer at logical address 0xFFFFFFC0 and processes the FIT before control is transferred to the BIOS. That means all Microcode patches matching the current processor that are present in the FIT will be applied before execution of the Reset Vector. If a startup Authenticated Code Module (ACM) is present within the FIT, control will be transferred to its entry point instead of the execution of the Reset Vector.
