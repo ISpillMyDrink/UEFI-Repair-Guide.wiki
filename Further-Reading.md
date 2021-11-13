@@ -14,11 +14,11 @@
 
 ## Guides, Tutorials, Know-How
 
++ [UEFI boot: how does that actually work, then?](https://www.happyassassin.net/posts/2014/01/25/uefi-boot-how-does-that-actually-work-then/)
+
 + [Guide-How To: Clean Dumped Intel Engine (CS)ME/(CS)TXE Regions with Data Initialization](https://www.win-raid.com/t1658f39-Guide-Clean-Dumped-Intel-Engine-CS-ME-CS-TXE-Regions-with-Data-Initialization.html)
 
 + [HOW TO: Display an Image Using UEFI ](https://uefi.blogspot.com/2012/09/displaying-image-using-uefi.html)
-
-+ [UEFI boot: how does that actually work, then?](https://www.happyassassin.net/posts/2014/01/25/uefi-boot-how-does-that-actually-work-then/)
 
 + [Inside the InsydeH2O BIOS](https://ristovski.github.io/posts/inside-insydeh2o/)
 
