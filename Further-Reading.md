@@ -11,6 +11,8 @@
 
 + [UEFI boot: how does that actually work, then?](https://www.happyassassin.net/posts/2014/01/25/uefi-boot-how-does-that-actually-work-then/)
 
++ [Inside the InsydeH2O BIOS](https://ristovski.github.io/posts/inside-insydeh2o/)
+
 
 ## Research
 
@@ -30,7 +32,5 @@
 
 
 ## Others
-
-+ [Inside the InsydeH2O BIOS](https://ristovski.github.io/posts/inside-insydeh2o/)
 
 + [Neutralizing the Intel Management Engine on Librem Laptops](https://puri.sm/posts/neutralizing-intel-management-engine-on-librem-laptops/)
