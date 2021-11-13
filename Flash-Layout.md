@@ -42,3 +42,5 @@ The Firmware Interface Table (FIT) is a structure present in any modern Intel sy
 ## AMD Flash Layout
 
 _TODO_
+
+On AMD platforms with [Platform Security Processor (PSP)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Platform-Security-Processor) the firmware for the PSP is embedded between UEFI filesystems.
