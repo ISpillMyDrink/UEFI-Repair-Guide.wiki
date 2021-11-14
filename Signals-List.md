@@ -12,6 +12,7 @@ A few notes on some of the most important signals on any given platform, what ge
 + Input to the PCH
 + Assertion indicates stable PCH core power rails
 + Upon deassertion the PCH will assert PLTRST#
++ Many PCH hardstraps are sampled at rising edge
 + Assertion is necessary for completion of power up sequence
 
 #### RSMRST# (Resume Well Reset)
