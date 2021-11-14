@@ -1,6 +1,8 @@
 A few notes on some of the most important signals on any given platform, what generates them under which conditions, and how firmware is related with their (de-)assertion.
 
 
+_Signal names used here are taken from specifications if available, actual signal names in schematics may vary._
+
 ### Intel Platforms with Platform Controller Hub
 
 #### PWROK (Power OK)
