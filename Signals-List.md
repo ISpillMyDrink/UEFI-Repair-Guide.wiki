@@ -14,17 +14,17 @@ A few notes on some of the most important signals on any given platform, what ge
 + Deassertion indicates stable suspend plane
 + Many PCH hardstraps are sampled at deassertion
 
-PLTRST#
+#### PLTRST#
 _TODO_
 
-PWRBTN#
+#### PWRBTN#
 _TODO_
 
-SLP_S3#
+#### SLP_S3#
 _TODO_
 
-SLP_S4#
+#### SLP_S4#
 _TODO_
 
-SLP_S5#
+#### SLP_S5#
 _TODO_
