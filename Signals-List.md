@@ -49,15 +49,27 @@ A few notes on some of the most important signals on any given platform, what ge
 
 #### SLP_S3# (S3 Sleep Control)
 + Output from the PCH, usually connected to the EC
-+ Assertion shuts off power to all rails not required in S3/S4/S5
++ Assertion shuts off power to all rails not required in S3
 
 #### SLP_S4# (S4 Sleep Control)
 + Output from the PCH, usually connected to the EC
-+ Assertion shuts off power to all rails not required in S4/S5
++ Assertion shuts off power to all rails not required in S4
 
 #### SLP_S5# (S5 Sleep Control)
 + Output from the PCH, usually connected to the EC
 + Assertion shuts off power to all rails not required in S5
 
 #### SLP_SUS# (Deep Sx Indication)
+_TODO_
+
+
+### AMD Platforms with Fusion Controller Hub
+
+#### PWR_BTN# (Power Button)
+_TODO_
+
+#### SLP_S3# (S3 Sleep Power Plane Control)
+_TODO_
+
+#### SLP_S5# (S5 Sleep Power Plane Control)
 _TODO_
