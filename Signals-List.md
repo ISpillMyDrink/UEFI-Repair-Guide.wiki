@@ -1,7 +1,7 @@
 A few notes on some of the most important signals on any given platform, what generates them under which conditions, and how firmware is related with their (de-)assertion.
 
 
-### Intel Platforms
+### Intel Platforms with Platform Controller Hub
 
 #### PWROK (Power OK)
 + Input to the PCH
