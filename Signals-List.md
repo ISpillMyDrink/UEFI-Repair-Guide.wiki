@@ -13,9 +13,12 @@ A few notes on some of the most important signals on any given platform, what ge
 + Assertion resets the PCH's configuration registers in the suspend well
 + Deassertion indicates stable suspend plane
 + Many PCH hardstraps are sampled at deassertion
++ Bad EC (firmware) may pull this signal low
 
 #### PLTRST#
 _TODO_
+
+#### SYS_RESET#
 
 #### PWRBTN#
 _TODO_
@@ -27,4 +30,7 @@ _TODO_
 _TODO_
 
 #### SLP_S5#
+_TODO_
+
+#### SLP_SUS#
 _TODO_
