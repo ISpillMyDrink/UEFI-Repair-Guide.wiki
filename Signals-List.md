@@ -18,7 +18,12 @@ A few notes on some of the most important signals on any given platform, what ge
 #### PLTRST#
 _TODO_
 
+#### RTCRST#
++ Input to the PCH
++ Assertion resets the PCH's registers in the RTC well
+
 #### SYS_RESET#
+_TODO_
 
 #### PWRBTN#
 _TODO_
