@@ -25,9 +25,6 @@ _Signal names used here are taken from specifications if available, actual signa
 + Bad EC (firmware) may pull this signal low
 + Deassertion is necessary for completion of power up sequence
 
-#### LAN_RST#
-+ Deassertion is necessary for completion of power up sequence
-
 #### PLTRST# (Platform Reset)
 + Deassertion is necessary for completion of power up sequence
 
@@ -63,6 +60,12 @@ _Signal names used here are taken from specifications if available, actual signa
 
 #### SLP_SUS# (Deep Sx Indication)
 _TODO_
+
+
+### Intel Platforms with I/O Controller Hub
+
+#### LAN_RST#
++ Deassertion is necessary for completion of power up sequence
 
 
 ### AMD Platforms with Fusion Controller Hub
