@@ -69,7 +69,9 @@ _TODO_
 _TODO_
 
 #### SLP_S3# (S3 Sleep Power Plane Control)
-_TODO_
++ Output from the FCH, usually connected to the EC
++ Assertion shuts off power to all rails not required in S3
 
 #### SLP_S5# (S5 Sleep Power Plane Control)
-_TODO_
++ Output from the FCH, usually connected to the EC
++ Assertion shuts off power to all rails not required in S5
