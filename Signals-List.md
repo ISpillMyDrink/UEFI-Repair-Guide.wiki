@@ -5,6 +5,13 @@ _Signal names used here are taken from specifications if available, actual signa
 
 ### Intel Platforms with Platform Controller Hub
 
+#### APWROK (Active Sleep Well Power OK)
++ Input to the PCH
+
+#### DPWROK
++ Input to the PCH
++ Tied to RSMRST# on platforms that don't support DeepSx
+
 #### PWROK (Power OK)
 + Input to the PCH
 + Assertion indicates stable PCH core power rails
@@ -26,6 +33,7 @@ _Signal names used here are taken from specifications if available, actual signa
 + Deassertion is necessary for completion of power up sequence
 
 #### PLTRST# (Platform Reset)
++ Output from the PCH
 + Deassertion is necessary for completion of power up sequence
 
 #### RTCRST# (RTC Reset)
@@ -59,6 +67,9 @@ _Signal names used here are taken from specifications if available, actual signa
 + Assertion shuts off power to all rails not required in S5
 
 #### SLP_SUS# (Deep Sx Indication)
+_TODO_
+
+#### SLP_LAN#
 _TODO_
 
 
