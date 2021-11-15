@@ -7,6 +7,7 @@ _Signal names used here are taken from specifications if available, actual signa
 
 #### APWROK (Active Sleep Well Power OK)
 + Input to the PCH
++ Assertion is necessary for completion of power up sequence
 
 #### DPWROK
 + Input to the PCH
