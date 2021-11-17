@@ -41,11 +41,13 @@ _Signal names used here are taken from specifications if available, actual signa
 #### RTCRST# (RTC Reset)
 + Input to the PCH
 + Assertion resets the PCH's registers in the RTC well
++ Usually pulled up to VCCRTC
 + Deassertion is necessary for completion of power up sequence (G3 to S5)
 
 #### SRTCRST# (Secondary RTC Reset)
 + Input to the PCH
 + Assertion resets the PCH's manageability registers in the RTC well
++ Usually pulled up to VCCRTC
 + Deassertion is necessary for completion of power up sequence (G3 to S5)
 
 #### SYS_RESET# (System Reset)
