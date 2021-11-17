@@ -33,6 +33,8 @@
 
 + [Anatomy of the UEFI Boot Sequence on the Intel Galileo](https://blog.hansenpartnership.com/anatomy-of-the-uefi-boot-sequence-on-the-intel-galileo/)
 
++ [Notes on Intel Microcode Updates](http://inertiawar.com/microcode/)
+
 + [Trammell Hudson's Blog - Bootguard](https://trmm.net/Bootguard/)
 
 + [Trammell Hudson's Blog - Sleep Attack: Intel Bootguard vulnerability waking from S3](https://trmm.net/Sleep_attack/)
