@@ -8,6 +8,8 @@ Typical problems that can arise when the ME firmware has become corrupted includ
 + On Apple devices, the system may power on normally but the system kernel panics during boot.
 + Fans spin at 100% at all times independent of temperature or load.
 
+_Problems with the Management Engine can in rare occasions be caused by hardware problems, such as an asserted "SPI Descriptor Security Override" strap (pulled up HDA_SDO on some PCHs)._
+
 The ME Region in any given Intel image is split up into several partitions, the specifics of which change with
 the given version of ME present on the system. For simplicity's sake we'll leave it at this general distinction:
 There are code partitions which are static, only changed when updating the ME firmware through manufacturer updates,
