@@ -4,6 +4,8 @@ Typical problems that can arise when the EC firmware has become corrupted includ
 + Some peripherals such as keyboard do not function or show odd behavior, for example mismatched or non-working keys.
 + System does not detect OEM charger or correct wattage.
 
+Of course all of these problems could also stem from a defective EC, eliminating that possibility is easiest done by reflashing its firmware though.
+
 ## [6.1. Identifying EC Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Identifying-EC-Firmware)
 
 
