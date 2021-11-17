@@ -60,7 +60,7 @@ _Signal names used here are taken from specifications if available, actual signa
 
 #### BATLOW# (Battery Low)
 + Input to the PCH
-+ If asserted keeps the system from waking from S3-S5
++ If asserted keeps the system from waking from Sx
 
 #### SLP_S3# (S3 Sleep Control)
 + Output from the PCH, usually connected to the EC
