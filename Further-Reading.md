@@ -4,6 +4,8 @@
 
 + [EDK II Build Specification](https://edk2-docs.gitbook.io/edk-ii-build-specification/)
 
++ [Coreboot Documentation](https://doc.coreboot.org/index.html)
+
 #### Intel I/O Controller Hub Datasheets
 
 + [Intel I/O Controller Hub 6 (ICH6) Family Datasheet](https://www.intel.com/content/www/us/en/io/io-controller-hub-6-datasheet.html)
