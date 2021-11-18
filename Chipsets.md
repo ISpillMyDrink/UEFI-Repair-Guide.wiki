@@ -4,6 +4,13 @@ A few words on how the chipset is involved in the bring-up of the system.
 
 ### Hard Straps
 
+#### Boot BIOS Strap
++ GPP_B22/GSPI1_MOSI on 100 Series, C230 Series, 300 Series
++ Pulling this signal high will configure the PCH to read firmware from LPC, pulling it low will configure the PCH to read from SPI (Default)
++ SATA1GP/GPIO19 (BBS0) and GPIO51 (BBS1) on 7 Series, 9 Series, X99 Series
++ Pulling BBS0 and BBS1 high will configure the PCH to read firmware from SPI, pulling them low will configure the PCH to read from SPI
++ Sampled at the rising edge of PWROK
+
 #### Flash Descriptor Security Override (HDA_SDO)
 + Pulling this signal high disables access control as defined in the Flash Descriptor and halts the Management Engine after bring up
 + Sampled at the rising edge of PWROK
