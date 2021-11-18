@@ -17,6 +17,8 @@ A few words on how the chipset is involved in the bring-up of the system.
 
 ## Intel Apollo Lake SoC
 
+### Hard Straps
+
 #### Flash Descriptor Security Override (GPIO_118)
 + Pulling this signal high disables access control as defined in the Flash Descriptor and halts the Management Engine after bring up
 + Strap will be ignored if Flash Descriptor Pin-Strap Ignore soft strap has been set
