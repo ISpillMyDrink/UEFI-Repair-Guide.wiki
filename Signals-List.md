@@ -31,7 +31,7 @@ _Signal names used here are taken from specifications if available, actual signa
 + Assertion resets the PCH's configuration registers in the suspend well
 + Deassertion indicates stable suspend plane
 + Many PCH hardstraps are sampled at rising edge
-+ Bad EC (firmware) may pull this signal low
++ Bad EC (firmware) may keep this signal from deasserting
 + Deassertion is necessary for completion of power up sequence (S5 to S0)
 
 #### PLTRST# (Platform Reset)
