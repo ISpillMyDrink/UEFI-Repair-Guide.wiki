@@ -23,3 +23,18 @@ The manifest is then used to verify the Initial Boot Block (IBB, roughly covers 
 
 ## Platform Trust Technology
 _TODO_
+
+## Power States
+
+### M-Off
+Management Engine subsystem is completely shutdown, no power is applied.
+
+### M3
+Management Engine is fully powered but the host is not in S0 power state. The Management Engine PCI-E interface is not available.
+Main memory is not available to the Management Engine.
+
+### M1
+Management Engine is fully powered but the host is not in S0 power state. The Management Engine PCI-E interface is not available.
+
+### M0
+Management Engine subsystem is powered on and host is in S0.
