@@ -23,6 +23,7 @@ When "cleaning" the ME firmware, we use a stock Intel ME firmware image of appro
 with the one extracted from our image, and use the resulting ME firmware to replace our original one.
 
 ## Integrated Firmware Image (IFWI)
+_TODO_
 
 ## [3.1. Intel Flash Image Tool (FIT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Flash-Image-Tool)
 
