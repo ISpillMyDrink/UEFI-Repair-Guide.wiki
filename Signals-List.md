@@ -63,6 +63,9 @@ _Signal names used here are taken from specifications if available, actual signa
 + Input to the PCH
 + If asserted keeps the system from waking from Sx
 
+#### SYS_PWROK
+_TODO_
+
 #### SLP_S3# (S3 Sleep Control)
 + Output from the PCH, usually connected to the EC
 + Assertion shuts off power to all rails not required in S3
