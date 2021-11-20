@@ -81,6 +81,10 @@ _TODO_
 #### SLP_LAN#
 _TODO_
 
+#### PROCPWRGD
++ Input to the CPU
++ Assertion indicates stable VCC and VDDQ supplies
+
 
 ### Intel Platforms with I/O Controller Hub
 
