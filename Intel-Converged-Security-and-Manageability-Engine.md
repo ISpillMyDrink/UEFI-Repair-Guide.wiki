@@ -27,6 +27,7 @@ _TODO_
 ## Power States
 
 The Management Engine has its own power states, similar to the power states as laid out in the ACPI specification.
+Whether these power states are available on any given platform is dependent on the system architecture.
 
 #### M-Off
 Management Engine subsystem is completely shutdown, no power is applied.
