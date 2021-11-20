@@ -37,4 +37,4 @@ Main memory is not available to the Management Engine.
 Management Engine is fully powered but the host is not in S0 power state. The Management Engine PCI-E interface is not available.
 
 ### M0
-Management Engine subsystem is powered on and host is in S0.
+Management Engine subsystem is powered on and host is in S0 power state.
