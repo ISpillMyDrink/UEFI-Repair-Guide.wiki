@@ -88,6 +88,11 @@ _TODO_
 + Input to the CPU
 + Assertion indicates stable VCC and VDDQ supplies
 
+#### PROCHOT# (Processor Hot)
++ I/O from/to the CPU
++ Assertion by the CPU indicates that the CPU has reached its maximum safe operating temperature
++ External assertion activates the CPU's Thermal Control Circuit (TCC)
+
 
 ### Intel Platforms with I/O Controller Hub
 
