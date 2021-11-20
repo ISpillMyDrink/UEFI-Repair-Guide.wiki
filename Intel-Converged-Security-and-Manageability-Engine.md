@@ -26,15 +26,15 @@ _TODO_
 
 ## Power States
 
-### M-Off
+#### M-Off
 Management Engine subsystem is completely shutdown, no power is applied.
 
-### M3
+#### M3
 Management Engine is fully powered but the host is not in S0 power state. The Management Engine PCI-E interface is not available.
 Main memory is not available to the Management Engine.
 
-### M1
+#### M1
 Management Engine is fully powered but the host is not in S0 power state. The Management Engine PCI-E interface is not available.
 
-### M0
+#### M0
 Management Engine subsystem is powered on and host is in S0 power state.
