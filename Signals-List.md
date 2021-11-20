@@ -38,6 +38,7 @@ _Signal names used here are taken from specifications if available, actual signa
 + Output from the PCH
 + Deassertion is necessary for completion of power up sequence (S5 to S0)
 + Corrupted Flash Descriptor may keep this signal from deasserting
++ If this signal deasserts but there is no POST, firmware is the most likely problem
 
 #### RTCRST# (RTC Reset)
 + Input to the PCH
