@@ -41,6 +41,8 @@ Some Intel images may contain an **EC Region**, which holds firmware for the [Em
 #### BIOS Region
 All Intel images contain a **BIOS Region**, which will always be aligned to the end of the flash image and contains the [UEFI](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Unified-Extensible-Firmware-Interface) implementation.
 
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Flash_Layout/BIOS_Region.PNG)
+
 ### Firmware Interface Table (FIT)
 The Firmware Interface Table (FIT) is a structure present in any modern Intel system's firmware image. It consists of a table with entries for Microcode updates, Bootguard configuration, and others. A Microcode patch for any processor stepping supported by the platform must be present within the FIT. The CPU locates the FIT pointer at logical address 0xFFFFFFC0 and processes the FIT before control is transferred to the BIOS. That means all Microcode patches matching the current processor that are present in the FIT will be applied before execution of the Reset Vector. If a startup Authenticated Code Module (ACM) is present within the FIT, control will be transferred to its entry point instead of the execution of the Reset Vector.
 
