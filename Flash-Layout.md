@@ -16,7 +16,7 @@ those chips. For analysis or modification of such split images it is necessary t
 _In the following we'll be concentrating on the flash layout as found on platforms utilizing an Intel PCH but most of it still applies to older chipsets running in **Descriptor Mode** with the difference that some regions may be omitted. Note that we're also talking about the full firmware image here, not just the content of a single chip in case of multiple flash components being utilized._
 
 #### Descriptor Region
-All Intel images begin with the **Descriptor Region** at offset _0x0_ and with a size of 4KB.
+All Intel images begin with the **Descriptor Region** at offset _0x0_ and with a typical size of 4KB (common size of an erase segment in SPI flash).
 The Descriptor contains the offsets of all other Regions, their access permissions, soft-straps for the PCH and CPU, and
 the [Management Engine's VSCC Table](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-Flash-Chips#vendor-specific-component-capabilities) among others. The access permissions determine which regions of the flash are readable or writeable from within the running system. Soft-straps for the PCH include the number of flash components, the clock speed at which they can be accessed, whether Dual or Quad SPI is used, the High Assurance Platform (HAP) bit to soft-disable the Management Engine, and many others. Soft-straps for the CPU include settings to disable Hyperthreading, number of active cores, and other mostly debugging related settings.
 
