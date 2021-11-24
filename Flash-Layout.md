@@ -15,24 +15,30 @@ those chips. For analysis or modification of such split images it is necessary t
 ### Image Layout
 _In the following we'll be concentrating on the flash layout as found on platforms utilizing an Intel PCH but most of it still applies to older chipsets running in **Descriptor Mode** with the difference that some regions may be omitted. Note that we're also talking about the full firmware image here, not just the content of a single chip in case of multiple flash components being utilized._
 
+### Descriptor Region
 All Intel images begin with the **Descriptor Region** at offset _0x0_ and with a size of 4KB.
 The Descriptor contains the offsets of all other Regions, their access permissions, soft-straps for the PCH and CPU, and
 the [Management Engine's VSCC Table](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-Flash-Chips#vendor-specific-component-capabilities) among others. The access permissions determine which regions of the flash are readable or writeable from within the running system. Soft-straps for the PCH include the number of flash components, the clock speed at which they can be accessed, whether Dual or Quad SPI is used, the High Assurance Platform (HAP) bit to soft-disable the Management Engine, and many others. Soft-straps for the CPU include settings to disable Hyperthreading, number of active cores, and other mostly debugging related settings.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Intel_Image_Descriptor_Region.png)
 
+### Management Engine Region
 All Intel images contain an **ME Region**, which holds firmware and configuration settings for the [Management Engine](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Converged-Security-and-Manageability-Engine).
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Intel_Image_ME_Region.png)
 
+### Gigabit Ethernet Region
 On platforms with an Intel Gigabit Ethernet interface, the Intel image will also contain the **GbE Region** with a size of 8KB, which contains LAN configuration such as the device's MAC address. _Not all platforms, such as some ASUS devices, necessarily store the MAC address in the GbE Region._
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Intel_Image_GbE_Region.png)
 
+### Platform Data Region
 Some Intel images may contain a **Platform Data Region** (PDR).
 
+### Embedded Controller Region
 Some Intel images may contain an **EC Region**, which holds firmware for the [Embedded Controller](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-(EC)).
 
+### BIOS Region
 All Intel images contain a **BIOS Region**, which will always be aligned to the end of the flash image and contains the [UEFI](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Unified-Extensible-Firmware-Interface) implementation.
 
 ### Firmware Interface Table (FIT)
