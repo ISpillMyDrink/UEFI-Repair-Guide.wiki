@@ -30,11 +30,11 @@ A few words on how the chipset is involved in the bring-up of the system.
 + Pulling this signal high will configure the PCH to read firmware from LPC, pulling it low will configure the PCH to read from SPI (Default)
 + SATA1GP/GPIO19 (BBS0) and GPIO51 (BBS1) on 7 Series, 9 Series, X99 Series, C610 Series
 + Pulling BBS0 and BBS1 high will configure the PCH to read firmware from SPI, pulling them low will configure the PCH to read from SPI
-+ Sampled at the rising edge of PWROK
++ Sampled at the rising edge of [PWROK](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#pwrok-power-ok)
 
 #### Flash Descriptor Security Override (HDA_SDO)
 + Pulling this signal high disables access control as defined in the Flash Descriptor and halts the Management Engine after bring up
-+ Sampled at the rising edge of PWROK
++ Sampled at the rising edge of [PWROK](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#pwrok-power-ok)
 
 ## Intel Apollo Lake SoC
 
@@ -43,4 +43,4 @@ A few words on how the chipset is involved in the bring-up of the system.
 #### Flash Descriptor Security Override (GPIO_118)
 + Pulling this signal high disables access control as defined in the Flash Descriptor and halts the Management Engine after bring up
 + Strap will be ignored if Flash Descriptor Pin-Strap Ignore soft strap has been set
-+ Sampled at the rising edge of RSMRST#
++ Sampled at the rising edge of [RSMRST#](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#rsmrst-resume-well-reset)
