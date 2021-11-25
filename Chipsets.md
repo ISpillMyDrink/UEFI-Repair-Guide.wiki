@@ -5,23 +5,23 @@ A few words on how the chipset is involved in the bring-up of the system.
 ### Power Planes
 
 #### Processor
-+ Controlled by SLP_S3#
++ Controlled by [SLP_S3#](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#slp_s3-s3-sleep-control)
 
 #### Main
-+ Controlled by SLP_S3#
++ Controlled by [SLP_S3#](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#slp_s3-s3-sleep-control)
 
 #### Memory
-+ Controlled by SLP_S4# / SLP_S5#
++ Controlled by [SLP_S4#](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#slp_s4-s4-sleep-control) / [SLP_S5#](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#slp_s5-s5-sleep-control)
 
 #### Management Engine
-+ Controlled by SLP_A#
++ Controlled by [SLP_A#](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#slp_a-active-sleep-well-control)
 + Signal may be used to control ME, LAN subsytem, and SPI flash power.
 
 #### LAN
-+ Contrlled by SLP_LAN#
++ Contrlled by [SLP_LAN#](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#slp_lan-lan-subsystem-sleep-control)
 
 #### Suspend Well
-+ Controlled by SLP_SUS#
++ Controlled by [SLP_SUS#](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#slp_sus-deep-sx-indication)
 
 ### Hard Straps
 
