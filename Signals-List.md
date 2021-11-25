@@ -22,7 +22,7 @@ _Signal names used here are taken from specifications if available, actual signa
 + Assertion is necessary for completion of power up sequence (S5 to S0)
 
 #### INTVRMEN (Internal Voltage Regulator Enable)
-+ Input to the PCH, sampled at rising edge of PWROK
++ Input to the PCH, sampled at rising edge of [PWROK](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#pwrok-power-ok)
 + Assertion enables the internal 1.05V regulator
 + Signal must always be pulled-up to VCCRTC on desktop platforms
 
