@@ -15,6 +15,7 @@ A few words on how the chipset is involved in the bring-up of the system.
 
 #### Management Engine
 + Controlled by SLP_A#
++ Signal may be used to control ME, LAN subsytem, and SPI flash power.
 
 #### LAN
 + Contrlled by SLP_LAN#
