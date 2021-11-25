@@ -17,7 +17,7 @@ _Signal names used here are taken from specifications if available, actual signa
 #### PWROK (Power OK)
 + Input to the PCH
 + Assertion indicates stable PCH core power rails
-+ Upon deassertion the PCH will assert PLTRST#
++ Upon deassertion the PCH will assert [PLTRST#](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#pltrst-platform-reset)
 + Many PCH hardstraps are sampled at rising edge (for example the Boot BIOS Straps, which select whether BIOS should be accessed from SPI, LPC, or PCI)
 + Assertion is necessary for completion of power up sequence (S5 to S0)
 
