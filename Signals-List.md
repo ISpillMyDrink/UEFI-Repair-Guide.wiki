@@ -67,7 +67,7 @@ _Signal names used here are taken from specifications if available, actual signa
 #### SYS_PWROK
 _TODO_
 
-### SLP_A# (Active Sleep Well Control)
+#### SLP_A# (Active Sleep Well Control)
 + Output from the PCH
 + Assertion shuts off power to all rails not required in M-Off
 + Deassertion is necessary for completion of power up sequence (S5/M-Off to S5/M3)
