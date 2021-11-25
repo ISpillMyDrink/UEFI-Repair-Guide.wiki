@@ -33,6 +33,7 @@ _Signal names used here are taken from specifications if available, actual signa
 + Many PCH hardstraps are sampled at rising edge
 + Bad EC (firmware) may keep this signal from deasserting
 + Deassertion is necessary for completion of power up sequence (S5 to S0)
++ On mobile platforms signal often deasserts only after power button press
 
 #### PLTRST# (Platform Reset)
 + Output from the PCH
