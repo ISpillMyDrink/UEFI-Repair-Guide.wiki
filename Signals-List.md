@@ -67,6 +67,9 @@ _Signal names used here are taken from specifications if available, actual signa
 #### SYS_PWROK
 _TODO_
 
+### SLP_A# (Active Sleep Well Control)
+_TODO_
+
 #### SLP_S3# (S3 Sleep Control)
 + Output from the PCH, usually connected to the EC
 + Assertion shuts off power to all rails not required in S3
@@ -82,7 +85,7 @@ _TODO_
 #### SLP_SUS# (Deep Sx Indication)
 _TODO_
 
-#### SLP_LAN#
+#### SLP_LAN# (LAN Subsystem Sleep Control)
 _TODO_
 
 #### PROCPWRGD
