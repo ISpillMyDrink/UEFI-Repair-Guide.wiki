@@ -2,6 +2,26 @@ A few words on how the chipset is involved in the bring-up of the system.
 
 ## Intel Platform Controller Hub
 
+### Power Planes
+
+#### Processor
++ Controlled by SLP_S3#
+
+#### Main
++ Controlled by SLP_S3#
+
+#### Memory
++ Controlled by SLP_S4# / SLP_S5#
+
+#### Management Engine
++ Controlled by SLP_A#
+
+#### LAN
++ Contrlled by SLP_LAN#
+
+#### Suspend Well
++ Controlled by SLP_SUS#
+
 ### Hard Straps
 
 #### Boot BIOS Strap
