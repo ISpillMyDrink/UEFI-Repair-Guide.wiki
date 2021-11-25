@@ -7,7 +7,7 @@ _Signal names used here are taken from specifications if available, actual signa
 
 #### DPWROK
 + Input to the PCH
-+ Tied to RSMRST# on platforms that don't support DeepSx
++ Tied to [RSMRST#](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#rsmrst-resume-well-reset) on platforms that don't support DeepSx
 + Assertion is necessary for completion of power up sequence (G3 to S5)
 
 #### APWROK (Active Sleep Well Power OK)
