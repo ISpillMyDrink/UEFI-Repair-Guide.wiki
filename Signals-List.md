@@ -68,7 +68,8 @@ _Signal names used here are taken from specifications if available, actual signa
 _TODO_
 
 ### SLP_A# (Active Sleep Well Control)
-_TODO_
++ Output from the PCH
++ Assertion shuts off power to all rails not required in M-Off
 
 #### SLP_S3# (S3 Sleep Control)
 + Output from the PCH, usually connected to the EC
