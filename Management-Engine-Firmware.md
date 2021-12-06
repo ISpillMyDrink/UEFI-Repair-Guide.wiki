@@ -27,7 +27,7 @@ Other reasons to "clean" the ME firmware include:
 + PCH replacement
 
 ## Integrated Firmware Image (IFWI)
-_TODO_
+On some TXE platforms the default Intel layout has been replaced with the [Integrated Firmware Image (IFWI)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Flash-Layout#integrated-firmware-image-ifwi).
 
 ## [3.1. Intel Flash Image Tool (FIT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Flash-Image-Tool)
 
