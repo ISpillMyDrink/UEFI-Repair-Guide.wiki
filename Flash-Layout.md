@@ -46,6 +46,18 @@ All Intel images contain a **BIOS Region**, which will always be aligned to the 
 ### Firmware Interface Table (FIT)
 The Firmware Interface Table (FIT) is a structure present in any modern Intel system's firmware image. It consists of a table with entries for Microcode updates, Bootguard configuration, and others. A Microcode patch for any processor stepping supported by the platform must be present within the FIT. The CPU locates the FIT pointer at logical address 0xFFFFFFC0 and processes the FIT before control is transferred to the BIOS. That means all Microcode patches matching the current processor that are present in the FIT will be applied before execution of the Reset Vector. If a startup Authenticated Code Module (ACM) is present within the FIT, control will be transferred to its entry point instead of the execution of the Reset Vector.
 
+### Integrated Firmware Image (IFWI)
+On some TXE platforms the default Intel layout has been replaced with the Integrated Firmware Image (IFWI) layout, this can often times be found on platforms utilizing eMMC for firmware storage.
+
+#### Descriptor Region
+All IFWI images start with a Descriptor Region at offset _0x0_ and with a typical size of 4KB. Similar to the default Intel layout, the Descriptor contains offsets and access permissions for all other regions.
+
+#### IFWI Region
+All IFWI images contain an IFWI region, which replaces the previously distinct ME and BIOS region. The IFWI region is divided into two Logical Boot Partitions (LBP) with each being divided into multiple sub-partitions for things like TXE Firmware, IA Firmware (BIOS), PMC Firmware, CPU Microcode, etc.
+
+#### Logical Data Region
+The Logical Data region contains all non-volatile data managed by the TXE and the UEFI NVRAM storage.
+
 
 ## AMD Flash Layout
 On AMD platforms with [Platform Security Processor (PSP)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Platform-Security-Processor) the firmware for the PSP is embedded between UEFI filesystems.
