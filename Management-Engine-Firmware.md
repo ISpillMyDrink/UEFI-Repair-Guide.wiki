@@ -22,6 +22,10 @@ failure that renders the data corrupt.
 When "cleaning" the ME firmware, we use a stock Intel ME firmware image of appropriate version, replace its OEM configuration
 with the one extracted from our image, and use the resulting ME firmware to replace our original one.
 
+Other reasons to "clean" the ME firmware include:
++ Using dumped firmware images from another machine
++ PCH replacement
+
 ## Integrated Firmware Image (IFWI)
 _TODO_
 
