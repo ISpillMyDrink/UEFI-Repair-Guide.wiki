@@ -19,6 +19,10 @@ Nowadays the de-facto reference implementation for UEFI is the open source _Tian
 which is forked and extended by so-called _Independent BIOS Vendors (IBVs)_ like American Megatrends International (AMI) or Insyde Software
 to suit the needs of _Original Equipment Manufacturers (OEMs)_ like ASUS, Acer, etc. which in turn also make their own modifications.
 
+
+## The BIOS Boot Process
+_TODO_
+
 ## The UEFI Boot Process
 All x86 processors start off in 16-bit mode and begin executing from the so-called Reset Vector (logical memory location 0xFFFFFFF0; on most devices the top of logical memory map to the SPI ROM on power-on, meaning the Reset Vector is executed directly from the ROM).
 
