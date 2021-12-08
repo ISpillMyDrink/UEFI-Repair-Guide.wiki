@@ -51,6 +51,6 @@ _TODO_
 _TODO_
 
 ## Secure Boot
-Secure Boot is a feature defined by the UEFI specification, creating a mechanism for verification of UEFI executables such as Bootloaders and Option ROMs through a firmware-backed image database. It's function is to assure that only certified code may be executed by the UEFI and it's intended to protect the platform from bootkits.
+Secure Boot is a feature defined by the UEFI specification, creating a mechanism for verification of UEFI executables such as Bootloaders and Option ROMs through a firmware-backed image database. Its function is to assure that only certified code may be executed by the UEFI and it's intended to protect the platform from bootkits.
 
 UEFI Secure Boot defines four databases: the Authorized Image Database (db), the Forbidden Image Database (dbx), the Timestamp Database (dbt), and the Recovery Database (dbr). The db contains the public key information for allowed UEFI executables, the dbx contains public key information for disallowed UEFI executables.
