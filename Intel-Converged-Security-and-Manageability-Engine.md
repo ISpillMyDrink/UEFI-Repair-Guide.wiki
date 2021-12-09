@@ -23,7 +23,7 @@ main x86 CPU, the CPU processing the [Firmware Interface Table (FIT)](https://gi
 The manifest is then used to verify the Initial Boot Block (IBB, roughly covers SEC and PEI phase), at which point the classic boot process begins (assuming all the verifications were successful).
 
 ### Bootguard Configuration
-+ No_FVME _Bootguard disabled_
++ No_FVME _Bootguard Disabled_
 + VE _Verified Boot, Shutdown Timeout_
 + VME _Verified Boot + Measured Boot, Shutdown Timeout_
 + VM _Verified Boot + Measured Boot, Not Enforced_
