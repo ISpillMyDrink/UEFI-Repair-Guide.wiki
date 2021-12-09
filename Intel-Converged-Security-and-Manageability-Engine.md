@@ -23,6 +23,7 @@ main x86 CPU, the CPU processing the [Firmware Interface Table (FIT)](https://gi
 The manifest is then used to verify the Initial Boot Block (IBB, roughly covers SEC and PEI phase), at which point the classic boot process begins (assuming all the verifications were successful).
 
 ### Bootguard Configuration
+Bootguard configuration settings are stored in the ME's Field Programmable Fuses (FPF) and locked at the end of manufacturing, making them permanent. Changing the configuration afterwards in the firmware image will have no effect.
 + No_FVME _Bootguard Disabled_
 + VE _Verified Boot, Shutdown Timeout_
 + VME _Verified Boot + Measured Boot, Shutdown Timeout_
