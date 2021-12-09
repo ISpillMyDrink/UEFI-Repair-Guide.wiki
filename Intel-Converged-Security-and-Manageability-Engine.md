@@ -22,6 +22,14 @@ on-die ROM and validates the signature of the rest of the partition manifest. Wh
 main x86 CPU, the CPU processing the [Firmware Interface Table (FIT)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Flash-Layout#firmware-interface-table-fit) fetching microcode from the firmware image on the SPI ROM, followed by the ME serving the OEM Public Key (PK) hash and Bootguard Profile. The CPU continues to read the BootGuard Key Manifest from the SPI ROM and checks whether it matches the OEM PK.
 The manifest is then used to verify the Initial Boot Block (IBB, roughly covers SEC and PEI phase), at which point the classic boot process begins (assuming all the verifications were successful).
 
+### Bootguard Configuration
++ No_FVME _Bootguard disabled_
++ VE _Verified Boot, Shutdown Timeout_
++ VME _Verified Boot + Measured Boot, Shutdown Timeout_
++ VM _Verified Boot + Measured Boot, Not Enforced_
++ FVE _Verified Boot, Immediate Shutdown_
++ FVME _Verified Boot + Measured Boot, Immediate Shutdown_
+
 ## Platform Trust Technology
 _TODO_
 
