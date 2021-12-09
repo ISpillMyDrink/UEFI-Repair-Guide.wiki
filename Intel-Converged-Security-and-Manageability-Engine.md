@@ -14,7 +14,7 @@ The ME was created to tackle problems in the realm of IT administration and its 
 For typical problems that can arise due to a corrupt ME Region, refer to [3. Management Engine Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Management-Engine-Firmware).
 
 ## Bootguard
-
+_Warning: This section requires a complete rewrite as it's inaccurate and may contain false information._
 On power-up of a modern Bootguard-enabled Intel system, the ME co-processor boots up from its on-die boot ROM, reads hard- and softstraps from its internal one-time-programmable (OTP) fuses and the Flash Descriptor Region on the SPI ROM, and copies the flash partition table of the
 ME Region to its on-die SRAM. It then continues to check that the hash of the key stored in the partition manifest matches the one in its
 on-die ROM and validates the signature of the rest of the partition manifest. What follows is a complex interaction of the ME booting up the
