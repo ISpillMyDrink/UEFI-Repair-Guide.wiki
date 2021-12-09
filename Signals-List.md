@@ -8,7 +8,7 @@ _Signal names used here are taken from specifications if available, actual signa
 #### DPWROK
 + Input to the PCH
 + Tied to [RSMRST#](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#rsmrst-resume-well-reset) on platforms that don't support DeepSx
-+ Assertion is necessary for completion of power up sequence (G3 to S5)
++ Assertion is necessary for completion of power up sequence (G3 to S5/S4)
 
 #### APWROK (Active Sleep Well Power OK)
 + Input to the PCH
@@ -32,7 +32,7 @@ _Signal names used here are taken from specifications if available, actual signa
 + Deassertion indicates stable suspend plane
 + Many PCH hardstraps are sampled at rising edge
 + Bad EC (firmware) may keep this signal from deasserting
-+ Deassertion is necessary for completion of power up sequence (S5 to S0)
++ Deassertion is necessary for completion of power up sequence (G3 to S5/S4)
 + On mobile platforms signal often deasserts only after power button press
 
 #### PLTRST# (Platform Reset)
