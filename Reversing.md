@@ -29,6 +29,6 @@ As we can see one of the first instructions to run is a jump instruction to addr
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Reversing/Entry_Point_TE_Image_UEFITool.PNG)
 
-Extracting the body of the TE image and disassembling it with Ghidra we see that the address 0xFFFF:FC42 is shortly after what Ghidra identifies as the TE images module entry point.
+Extracting the body of the TE image and disassembling it with Ghidra we see that the address 0xFFFF:FC42 is shortly after what Ghidra identifies as the TE image's module entry point.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Reversing/Entry_Point_TE_Image_Disassembly.PNG)
