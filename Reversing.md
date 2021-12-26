@@ -14,11 +14,11 @@ Let's have a look at what that actually means in the context of a modern UEFI im
 
 Disassembly of the opcodes at the reset vector yields the following result:
 
-`0:  90                      nop<br>
+0:  90                      nop
 1:  90                      nop
 2:  e9 3b fc 00 00          jmp    0xfc42
 7:  00 fc                   add    ah,bh
 9:  00 00                   add    BYTE PTR [eax],al
 b:  00 00                   add    BYTE PTR [eax],al
 d:  00 f0                   add    al,dh
-f:  ff                      .byte 0xff `
+f:  ff                      .byte 0xff
