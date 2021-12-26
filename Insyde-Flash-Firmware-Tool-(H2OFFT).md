@@ -11,7 +11,7 @@ The files that we just copied need to be extracted before we can use them to fla
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Insyde_FFT_IsFlash_UEFITool.PNG)
 
-Extraction can easily be done with the [Insyde Image Extractor](https://github.com/LongSoft/InsydeImageExtractor/).
+Extraction can easily be done with the [Insyde Image Extractor](https://github.com/LongSoft/InsydeImageExtractor/) using the following command:
 
 ```Batch
 extractor.exe PATH\TO\INPUT.fd PATH\TO\OUTPUT.bin
