@@ -3,6 +3,7 @@ Embedded Controller (EC) are low-power, single-chip microcontroller embedded int
 + Thermal management and fan control
 + Embedded keyboard controller and PS/2 controller
 + SMBus controller and battery interface
+
 The EC runs its own firmware that is either stored in chip internal flash or is provided by external flash components therefore any given ECs functionality depends highly on its specific programming.
 
 The EC is typically connected to the southbridge through the Low Pin Count (LPC) bus or the Extended Serial Peripheral Interface (eSPI) bus.
