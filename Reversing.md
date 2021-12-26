@@ -12,7 +12,7 @@ Let's have a look at what that actually means in the context of a modern UEFI im
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Reversing/Reset_Vector_UEFITool.PNG)
 
-Disassembly of the opcodes at the reset vector yields the following result:
+Disassembly of the opcodes at the Reset Vector yields the following result:
 
 ```Assembly
 90                      nop
