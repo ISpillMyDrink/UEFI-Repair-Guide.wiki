@@ -14,7 +14,8 @@ Let's have a look at what that actually means in the context of a modern UEFI im
 
 Disassembly of the opcodes at the reset vector yields the following result:
 
-```0:  90                      nop
+```Assembly
+0:  90                      nop
 1:  90                      nop
 2:  e9 3b fc 00 00          jmp    0xfc42
 7:  00 fc                   add    ah,bh
