@@ -1,4 +1,9 @@
-Embedded Controller (EC) are low-power, single-chip microcontroller embedded into most mobile computer platforms. They manage key system functions such as power distribution including the power on process and thermal management, and control a multitude of peripherals such as keyboard and trackpad.
+Embedded Controller (EC) are low-power, single-chip microcontroller embedded into most mobile computer platforms. They manage key system functions and control a multitude of peripherals. Some of the ECs typical functionality includes:
++ Power management including control over the power on process
++ Thermal management and fan control
++ Embedded keyboard controller and PS/2 controller
++ SMBus controller and battery interface
+The EC runs its own firmware that is either stored in chip internal flash or is provided by external flash components therefore any given ECs functionality depends highly on its specific programming.
 
 The EC is typically connected to the southbridge through the Low Pin Count (LPC) bus or the Extended Serial Peripheral Interface (eSPI) bus.
 
@@ -6,7 +11,7 @@ Typical manufacturers for ECs are ENE, ITE, Nuvoton, SMC, and Renesas.
 
 ## The Power On Process
 On a typical mobile computer platform the EC is powered the second either the primary battery or AC adapter power is present.
-Once the EC is powered up it will start to load its firmware which could either be stored in internal flash or on an externally connected flash component. The EC listens to the power button signal and once detected begins the power on process.
+Once the EC is powered up it will start to load its firmware either from internal or external flash. Once booted up the EC listens to the power button signal and once detected begins the power on process.
 
 ## Super I/O (SIO)
 _TODO_
