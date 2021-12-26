@@ -24,3 +24,7 @@ e9 3b fc 00 00          jmp    0xfc42
 00 f0                   add    al,dh
 ff                      .byte 0xff
 ```
+
+As we can see one of the first instructions to run is a jump instruction to address 0xFFFF:FC42. UEFITool tells us that this address must be somewhere inside of the "TE image section" just before the Reset Vector.
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Reversing/Entry_Point_TE_Image_UEFITool.PNG)
