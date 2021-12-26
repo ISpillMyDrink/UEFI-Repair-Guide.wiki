@@ -1,5 +1,7 @@
 Embedded Controller (EC) are low-power, single-chip microcontroller embedded into most mobile computer platforms. They manage key system functions such as power distribution including the power on process and thermal management, and control a multitude of peripherals such as keyboard and trackpad.
 
+The EC is typically connected to the southbridge through the Low Pin Count (LPC) bus or the Extended Serial Peripheral Interface (eSPI) bus.
+
 Typical manufacturers for ECs are ENE, ITE, Nuvoton, SMC, and Renesas.
 
 ## The Power On Process
