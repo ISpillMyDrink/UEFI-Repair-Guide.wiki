@@ -24,7 +24,7 @@ to suit the needs of _Original Equipment Manufacturers (OEMs)_ like ASUS, Acer, 
 _TODO_
 
 ## The UEFI Boot Process
-All x86 processors start off in 16-bit mode and begin executing from the so-called Reset Vector (logical memory location 0xFFFFFFF0; on most devices the top of logical memory map to the SPI ROM on power-on, meaning the Reset Vector is executed directly from the ROM).
+All x86 processors start off in 16-bit mode and begin executing from the so-called [Reset Vector](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Reversing#the-reset-vector) (logical memory location 0xFFFF:FFF0; on most devices the top of logical memory map to the SPI ROM on power-on, meaning the Reset Vector is executed directly from the ROM).
 
 _This is actually not true for most modern systems for a couple of reasons; on Intel machines the ME will power on the x86 but only release it from reset after the ME bringup is completed and the CPU has undergone a Microcode update (see [Firmware Interface Table](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Flash-Layout#firmware-interface-table-fit)). Similar is true for AMD's PSP. The reset vector is no longer the entry point to the system but rather is executed early in the sequence (see [Bootguard](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Converged-Security-and-Manageability-Engine#bootguard)). On some systems the SPI ROM contents are also not directly read but rather mirrored on a separate SRAM (for example the TXE internal SRAM), which is then mapped to the top of logical memory before execution._
 
