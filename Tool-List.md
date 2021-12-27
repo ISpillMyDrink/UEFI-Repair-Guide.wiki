@@ -1,5 +1,5 @@
 ### [UEFITool by LongSoft](https://github.com/LongSoft/UEFITool)
-By far the most used tool when working with UEFI images, capable of parsing the UEFI specification and platform dependent structures such as Intel's Firmware Interface Table and many others. There are two branches of this tool, the [https://github.com/LongSoft/UEFITool/tree/master](old engine branch) capable of parsing as well as modifying firmware images, and the [https://github.com/LongSoft/UEFITool/tree/new_engine](new engine branch) with much improved parsing capabilities. The new engine branch is used whenever we are interested in understanding a given image, and the old engine branch when specific modifications are necessary.
+By far the most used tool when working with UEFI images, capable of parsing the UEFI specification and platform dependent structures such as Intel's Firmware Interface Table and many others. There are two branches of this tool, the old engine branch capable of parsing as well as modifying firmware images, and the new engine branch with much improved parsing capabilities. The new engine branch is used whenever we are interested in understanding a given image, and the old engine branch when specific modifications are necessary.
 
 
 ### [ME Analyzer by platomav](https://github.com/platomav/MEAnalyzer)
