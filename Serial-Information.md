@@ -7,7 +7,7 @@ Serial information is often times contained in what UEFITool parses as Padding b
 _TODO_
 
 ## ASUS
-On some ASUS motherboards serial information and MAC address are contained within the SMBiosFlashData structure with GUID _FD44820B-F1AB-41C0-AE4E-0C55556EB9BD_ and can either be copied with UEFITool or modified with the [FD44Editor](https://github.com/LongSoft/FD44Editor).
+On some ASUS motherboards serial information and MAC address are contained within the SMBiosFlashData structure with GUID _FD44820B-F1AB-41C0-AE4E-0C55556EB9BD_ and can either be copied with UEFITool (by right-clicking the section and extracting as is in the backup image, and replacing it as is in the functional image) or modified with the [FD44Editor](https://github.com/LongSoft/FD44Editor).
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/FD44.PNG)
 
