@@ -1,4 +1,4 @@
-Files in AMI's capsule format are extracted easiest by opening them in UEFITool, right-clicking on the image inside,
+Files in AMI's capsule format are extracted easiest by opening them in [UEFITool](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Tool-List#uefitool-by-longsoft), right-clicking on the image inside,
 and extracting it as is.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/AMI_Capsule_UEFITool.PNG)
