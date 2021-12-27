@@ -7,7 +7,7 @@ Embedded Controller (EC) are low-power, single-chip microcontroller embedded int
 
 The EC runs its own firmware that is either stored in chip internal flash or is provided by external flash components therefore any given ECs functionality depends highly on its specific programming.
 
-The EC is typically connected to the southbridge through the Low Pin Count (LPC) bus or the Extended Serial Peripheral Interface (eSPI) bus.
+The EC is typically connected to the southbridge through the Low Pin Count (LPC) bus or the Enhanced Serial Peripheral Interface (eSPI) bus.
 
 Typical manufacturers for ECs are ENE, ITE, Nuvoton, SMC, and Renesas.
 
