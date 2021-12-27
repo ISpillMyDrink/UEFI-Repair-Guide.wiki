@@ -1,7 +1,7 @@
 It's often times necessary to transfer serial information, Windows activation keys, etc. from corrupted to functional dumps.
 As there is no universal tool to achieve this, it is often times a matter of looking for differences between images with something like a hex editor.
 
-Serial information is usually contained in what UEFITool parses as Padding between UEFI structures, which greatly reduces the amount of data we need to manually compare.
+Serial information is often times contained in what UEFITool parses as Padding between UEFI structures or in the NVRAM structure, which greatly reduces the amount of data we need to manually compare.
 
 ## Apple
 _TODO_
