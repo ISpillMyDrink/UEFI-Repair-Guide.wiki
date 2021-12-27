@@ -3,6 +3,9 @@ As there is no universal tool to achieve this, it is often times a matter of loo
 
 Serial information is usually contained in what UEFITool parses as Padding between UEFI structures, which greatly reduces the amount of data we need to manually compare.
 
+## Apple
+_TODO_
+
 ## ASUS
 On some ASUS motherboards serial information and MAC address are contained within the SMBiosFlashData structure with GUID _FD44820B-F1AB-41C0-AE4E-0C55556EB9BD_ and can either be copied with UEFITool or modified with the [FD44Editor](https://github.com/LongSoft/FD44Editor).
 
