@@ -13,7 +13,7 @@ Typical manufacturers for ECs are ENE, ITE, Nuvoton, SMC, and Renesas.
 
 ## The Power On Process
 On a typical mobile computer platform the EC is powered the second either the primary battery or AC adapter power is present.
-Once the EC is powered up it will start to load its firmware either from internal or external flash. Once booted up the EC listens to the power button signal and once detected begins the power on process.
+Once the EC is powered up it will start to load its firmware either from internal or external flash. Once booted the EC listens to the power button signal and once detected begins the power on process by powering up the southbridge.
 
 ## Super I/O (SIO)
 _TODO_
