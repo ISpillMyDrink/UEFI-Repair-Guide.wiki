@@ -5,14 +5,19 @@ This can be done with [ME Cleaner](https://github.com/corna/me_cleaner) (not to 
 Versions of the Management Engine >= 11 can be disabled by setting the High Assurance Platform (HAP) bit in the Flash Descriptor effectively disabling the ME after bring up. Versions < 11 can similarly be disabled by setting the AltMeDisable bit.
 [ME Cleaner](https://github.com/corna/me_cleaner) can be used to soft-disable the Management Engine.
 ```Bash
-me_cleaner -s # Disable the ME by setting the HAP/AltMeDisable bit
+# Disable the ME by setting the HAP/AltMeDisable bit
+me_cleaner -s
 ```
 
 ## Hard Disabling
 Another way to disable the Management Engine is to remove partitions and modules from its firmware not related to system bring up, effectively disabling the Management Engine after bring up but also setting the ME's status to "Image Failure" which may or may not cause problems.
 [ME Cleaner](https://github.com/corna/me_cleaner) can again be used to hard-disable the Management Engine this way.
 ```Bash
-me_cleaner -s
+# Disable the ME by removing the code partitions
+me_cleaner
+
+# OR disable the ME by removing the code partitions and setting the HAP/AltMeDisable bit
+me_cleaner -S
 ```
 
 _It should be noted that disabling the Management Engine can result in several issues, such as an unstable LPC bus._
