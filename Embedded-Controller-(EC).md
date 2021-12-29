@@ -11,6 +11,8 @@ The EC is typically connected to the southbridge through the Low Pin Count (LPC)
 
 Typical manufacturers for ECs are ENE, ITE, Nuvoton, SMC, and Renesas.
 
+For typical problems that can arise due to bad EC firmware refer to [6. Embedded Controller Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-Firmware).
+
 ## The Power On Process
 On a typical mobile computer platform the EC is powered the second either the primary battery or AC adapter power is present.
 Once the EC is powered up it will start to load its firmware either from internal or external flash. Once booted the EC listens to the power button signal and once detected begins the power on process by powering up the southbridge.
@@ -21,5 +23,3 @@ _TODO_
 
 ## Baseboard Management Controller (BMC)
 _TODO_
-
-For typical problems that can arise due to bad EC firmware refer to [6. Embedded Controller Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-Firmware).
