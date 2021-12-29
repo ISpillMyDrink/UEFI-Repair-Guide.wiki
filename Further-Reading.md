@@ -22,6 +22,10 @@
 
 + [Intel 5 Series Chipset and Intel 3400 Series Chipset Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/5-chipset-3400-chipset-datasheet.pdf)
 
++ [Intel 6 Series Chipset and Intel C200 Series Chipset Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/6-chipset-c200-chipset-datasheet.pdf)
+
++ [Intel 7 Series / C216 Chipset Family Platform Controller Hub Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/7-series-chipset-pch-datasheet.pdf)
+
 ## Guides, Tutorials, Know-How
 
 + [UEFI boot: how does that actually work, then?](https://www.happyassassin.net/posts/2014/01/25/uefi-boot-how-does-that-actually-work-then/)
