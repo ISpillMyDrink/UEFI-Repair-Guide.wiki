@@ -10,7 +10,7 @@ me_cleaner -s
 ```
 
 ## Hard Disabling
-Another way to disable the Management Engine is to remove partitions and modules from its firmware not related to system bring up, effectively disabling the Management Engine after bring up but also setting the ME's status to "Image Failure" which may or may not cause problems.
+Another way to disable the Management Engine is to remove partitions and modules from its firmware not related to system bring up, effectively disabling the Management Engine after bring up by locking it up, which may or may not cause problems.
 [ME Cleaner](https://github.com/corna/me_cleaner) can again be used to hard-disable the Management Engine this way.
 ```Bash
 # Disable the ME by removing the code partitions
