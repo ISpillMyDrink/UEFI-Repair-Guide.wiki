@@ -4,7 +4,7 @@ This can be done with [ME Cleaner](https://github.com/corna/me_cleaner) (not to 
 ### Soft Disabling
 Versions of the Management Engine >= 11 can be disabled by setting the High Assurance Platform (HAP) bit in the Flash Descriptor effectively disabling the ME after bring up. Versions < 11 can similarly be disabled by setting the AltMeDisable bit.
 [ME Cleaner](https://github.com/corna/me_cleaner) can be used to soft-disable the Management Engine.
-``Batch
+``Bash
 me_cleaner -s
 ``
 
