@@ -24,7 +24,7 @@
 
 + [Intel 6 Series Chipset and Intel C200 Series Chipset Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/6-chipset-c200-chipset-datasheet.pdf)
 
-+ [Intel 7 Series / C216 Chipset Family Platform Controller Hub Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/7-series-chipset-pch-datasheet.pdf)
++ [Intel 7 Series / C216 Chipset Family Platform Controller Hub (PCH) Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/7-series-chipset-pch-datasheet.pdf)
 
 ## Guides, Tutorials, Know-How
 
