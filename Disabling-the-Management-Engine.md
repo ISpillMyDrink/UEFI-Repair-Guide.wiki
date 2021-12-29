@@ -1,7 +1,7 @@
 It is possible to clear out part of the Management Engine's firmware to disable it after system bringup.
 This can be done with [ME Cleaner](https://github.com/corna/me_cleaner) (not to be confused with the process of "cleaning" the Management Engine firmware). This will have the added benefit of reducing the required size of the firmware image.
 
-### Soft Disabling
+## Soft Disabling
 Versions of the Management Engine >= 11 can be disabled by setting the High Assurance Platform (HAP) bit in the Flash Descriptor effectively disabling the ME after bring up. Versions < 11 can similarly be disabled by setting the AltMeDisable bit.
 [ME Cleaner](https://github.com/corna/me_cleaner) can be used to soft-disable the Management Engine.
 ```Bash
