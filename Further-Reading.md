@@ -26,6 +26,10 @@
 
 + [Intel 7 Series / C216 Chipset Family Platform Controller Hub (PCH) Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/7-series-chipset-pch-datasheet.pdf)
 
++ [Intel 8 Series / C220 Chipset Family Platform Controller Hub (PCH) Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/8-series-chipset-pch-datasheet.pdf)
+
++ [Intel 9 Series Chipset Family Platform Controller Hub (PCH) Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/9-series-chipset-pch-datasheet.pdf)
+
 ## Guides, Tutorials, Know-How
 
 + [UEFI boot: how does that actually work, then?](https://www.happyassassin.net/posts/2014/01/25/uefi-boot-how-does-that-actually-work-then/)
