@@ -35,7 +35,7 @@ On platforms with an Intel Gigabit Ethernet interface, the Intel image will also
 #### Platform Data Region
 Some Intel images may contain a **Platform Data Region** (PDR).
 
-#### Embedded Controller Region
+#### Embedded Controller Region (since Skylake)
 Some Intel images may contain an **EC Region**, which holds firmware for the [Embedded Controller](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-(EC)).
 
 #### BIOS Region
