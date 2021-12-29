@@ -7,7 +7,7 @@ A few notes on reverse engineering UEFI firmware. _Don't expect much._
 + [Ghidra Firmware Utils](https://github.com/al3xtjames/ghidra-firmware-utils)
 
 ## The Reset Vector
-All x86 processors start off in 16-bit mode and begin executing from the so-called Reset Vector at address 0xFFFF:FFF0 (at least in theory).
+All x86 processors start off executing from the so-called Reset Vector at address 0xFFFF:FFF0 (at least in theory).
 Let's have a look at what that actually means in the context of a modern UEFI image. We'll use [UEFITool](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Tool-List#uefitool-by-longsoft) to locate the Reset Vector in the firmware image of an ASUS ROG Z370-I mainboard by scrolling down to the end of the image where we can find the "SEC core" containing the following "Raw section" body which [UEFITool](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Tool-List#uefitool-by-longsoft) tells us would be mapped to address 0xFFFF:FFC0.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Reversing/Reset_Vector_UEFITool.PNG)
