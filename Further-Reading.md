@@ -18,6 +18,10 @@
 
 + [Intel I/O Controller Hub 10 (ICH10) Family Datasheet](https://www.intel.com/content/www/us/en/io/io-controller-hub-10-family-datasheet.html)
 
+#### Intel Platform Controller Hub Datasheets
+
++ [Intel 5 Series Chipset and Intel 3400 Series Chipset Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/5-chipset-3400-chipset-datasheet.pdf)
+
 ## Guides, Tutorials, Know-How
 
 + [UEFI boot: how does that actually work, then?](https://www.happyassassin.net/posts/2014/01/25/uefi-boot-how-does-that-actually-work-then/)
