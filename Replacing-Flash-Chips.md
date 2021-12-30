@@ -11,6 +11,9 @@ Some makes of SPI flash tend to fail more frequently than others. When in doubt 
 
 When working on a system which stores firmware on more than one flash chip, where one of the chips is damaged, it might be prudent to replace both chips.
 
+## Chip Naming Conventions
+_TODO_
+
 ## Vendor Specific Component Capabilities
 For Intel-based systems it's important to choose replacement flash that is contained in the Management Engine's
 Vendor Specific Component Capabilities (VSCC) table. If the replacement chip is not contained in this table the ME
