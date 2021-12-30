@@ -1,4 +1,4 @@
-When replacing flash chips, it's usually a good idea to use the exact same chip as was originally on the board though
+When replacing 25 series flash chips on a motherboard, it's usually a good idea to use the exact same chip as was originally on the board though
 it is possible to replace with similar ones. When doing so, there are a few things that have to be taken into account:
 + The replacement chip will have to have the same pinout (duh).
 + The replacement chip will have to have the same or a compatible package type.
