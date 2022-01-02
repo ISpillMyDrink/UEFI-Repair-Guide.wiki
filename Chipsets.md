@@ -25,6 +25,9 @@ A few words on how the chipset is involved in the bring-up of the system.
 
 ### Hard Straps
 
+#### SPI Operation Voltage Select (SPIVCCIOSEL)
++ Pulling this signal high will configure the SPI bus to use 1.8v logic, pulling it low will configure the SPI bus to use 3.3v logic
+
 #### Boot BIOS Strap
 + GPP_B22/GSPI1_MOSI on 100 Series, C230 Series, 300 Series
 + Pulling this signal high will configure the PCH to read firmware from LPC, pulling it low will configure the PCH to read from SPI (Default)
