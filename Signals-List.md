@@ -5,16 +5,18 @@ _Signal names used here are taken from specifications if available, actual signa
 
 ### Intel Platforms with Platform Controller Hub
 
-#### DPWROK
+#### DPWROK / DSW_PWROK (Deep Sx Well Power OK)
 + Input to the PCH
++ Assertion indicates stable Deep Sx 3.3v power rail
 + Tied to [RSMRST#](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#rsmrst-resume-well-reset) on platforms that don't support DeepSx
 + Assertion is necessary for completion of power up sequence (G3 to S5/S4)
 
 #### APWROK (Active Sleep Well Power OK)
 + Input to the PCH
++ Assertion indicates stable ASW power rails
 + Assertion is necessary for completion of power up sequence (S5 to S0)
 
-#### PWROK (Power OK)
+#### PWROK / PCH_PWROK (Power OK / PCH Power OK)
 + Input to the PCH
 + Assertion indicates stable PCH core power rails
 + Upon deassertion the PCH will assert [PLTRST#](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Signals-List#pltrst-platform-reset)
