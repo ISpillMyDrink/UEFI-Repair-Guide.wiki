@@ -9,7 +9,7 @@ _On this board a corrupted or missing ROM would still allow the system to enter 
 
 
 ## Shared Storage / Common EC and UEFI ROM
-The following shows a Dell Vostro 15 mainboard where UEFI/BIOS aswell as EC firmware are stored on a single, shared ROM (MX25L12873F) with a capacity of 128 MBit close to the Embedded Controller (MEC1404-NU). On EC power-up the EC executes its internal Boot ROM code, enables power to the shared ROM, and reads its user firmware into embedded SRAM.
+The following shows a Dell Vostro 15 mainboard where UEFI/BIOS aswell as EC firmware are stored on a single, shared ROM (MX25L12873F) with a capacity of 128 MBit close to the Embedded Controller (MEC1404-NU). On EC power-up the EC executes its internal Boot ROM code, enables power to the shared ROM, and mirrors its OEM-defined firmware into embedded SRAM.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Identifying_Flash/Dell_Vostro_15_Layout.png)
 
