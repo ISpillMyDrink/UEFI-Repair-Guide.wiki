@@ -6,7 +6,7 @@ The following shows an Acer Aspire 5 mainboard where UEFI/BIOS is stored on a si
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Identifying_Flash/Acer_Aspire_5_Layout.png)
 
-_On this board a corrupted or missing ROM would still allow the system to power on._
+_On this board a corrupted or missing ROM would still allow the system to enter S5 and begin the S5-to-S0 sequence._
 
 ***
 
@@ -14,4 +14,4 @@ The following shows a Dell Vostro 15 mainboard where UEFI/BIOS aswell as EC firm
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Identifying_Flash/Dell_Vostro_15_Layout.png)
 
-_On this board a corrupted or missing ROM would stop the system from powering on completely._
+_On this board a corrupted or missing ROM would stop the system from beginning the S5-to-S0 sequence._
