@@ -26,6 +26,16 @@ On power-up of a modern Bootguard-enabled Intel system, the ME co-processor boot
 + FVE _Verified Boot, Immediate Shutdown_
 + FVME _Verified Boot + Measured Boot, Immediate Shutdown_
 
+UEFITool can be used to determine which sections of the firmware are covered by which Bootguard mechanisms.
+
+_Red_ sections are fully covered by an IBB entry (validated before execution of the SEC).
+_Cyan_ sections are fully covered by vendor's chain-of-trust code entries (validated by the PEI phase).
+_Yellow_ sections are partially or fully covered by either IBB or vendor's entries.
+_White_ sections are not covered by any Bootguard mechanism known to UEFITool.
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/UEFITool_Bootguard.PNG)
+
+
 ## Platform Trust Technology
 _TODO_
 
