@@ -13,3 +13,6 @@ To understand the kind of problems we can expect from firmware corruption, I rec
 
 
 ## [1.4. AMD Platform Security Processor (PSP)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Platform-Security-Processor)
+
+
+## [1.5. Embedded Controller (EC)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-(EC))
