@@ -16,5 +16,5 @@ of the transistors in NAND memory whilst NOR flash is generally expected to be f
 
 
 
-## SPI Flash
+## 25xx Flash / SPI Flash
 _TODO_
