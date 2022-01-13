@@ -6,7 +6,7 @@ it is possible to replace with similar ones. When doing so, there are a few thin
 + The replacement chip will have to have at least the same size of storage. If your original chip is 8MB in size, it's fine to use a 16MB sized one (this may require some additional work on the firmware image though).
 + If the original chip supported Dual or Quad SPI, the replacement chip will also have to support those.
 + The replacement chip will have to support at least the same clock speed as the replacement. Higher clock speeds are fine.
-+ The replacement chip will have to be part of the [VSCC](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-Flash-Chips#vendor-specific-component-capabilities) table on Intel systems
++ The replacement chip will have to be part of the [VSCC](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Replacing-Flash-Chips#vendor-specific-component-capabilities) table on Intel systems.
 
 When working on a system which stores firmware on more than one flash chip, where one of the chips is damaged, it might be prudent to replace both chips.
 
