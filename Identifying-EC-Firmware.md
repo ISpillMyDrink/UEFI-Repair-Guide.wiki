@@ -20,4 +20,11 @@ Here is an example of an UEFI image from an ASUS UX510UWK board.
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/EC_Section_ENE_Hex.PNG)
 
 
+## MEC Firmware
+Firmware for ECs manufactured by Microchip are often times stored within the first filesystem of the BIOS Region.
+Here is an example of an UEFI image from a Dell Vostro 15 board.
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Identifying_Flash/Dell_Vostro_15_EC_Firmware.png)
+
+
 _Note that sometimes none of the identifiers described here are present. It might be necessary to compare with a dump found on the internet._
