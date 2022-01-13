@@ -14,4 +14,8 @@ The following shows a Dell Vostro 15 mainboard where UEFI/BIOS aswell as EC firm
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Identifying_Flash/Dell_Vostro_15_Layout.png)
 
+The firmware for the Embedded Controller is stored within the first filesystem of the BIOS Region containing the raw file with GUID "05CA0203-0FC1-11DC-9011-00173153EBA8".
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Identifying_Flash/Dell_Vostro_15_EC_Firmware.png)
+
 _On this board a corrupted or missing ROM could stop the system from beginning the S5-to-S0 sequence._
