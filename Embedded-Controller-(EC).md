@@ -9,7 +9,7 @@ The EC runs its own firmware that is either stored in chip internal flash or is 
 
 The EC is typically connected to the southbridge through the Low Pin Count (LPC) bus or the Enhanced Serial Peripheral Interface (eSPI) bus.
 
-Typical manufacturers for ECs are ENE, ITE, Nuvoton, SMC, and Renesas.
+Typical manufacturers for ECs are ENE, ITE, Microchip, Nuvoton, SMC, and Renesas.
 
 For typical problems that can arise due to bad EC firmware refer to [6. Embedded Controller Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-Firmware).
 
