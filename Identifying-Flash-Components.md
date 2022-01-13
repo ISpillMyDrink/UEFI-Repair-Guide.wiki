@@ -14,4 +14,4 @@ The following shows a Dell Vostro 15 mainboard where UEFI/BIOS aswell as EC firm
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Identifying_Flash/Dell_Vostro_15_Layout.png)
 
-_On this board a corrupted or missing ROM would stop the system from beginning the S5-to-S0 sequence._
+_On this board a corrupted or missing ROM could stop the system from beginning the S5-to-S0 sequence._
