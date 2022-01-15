@@ -3,16 +3,18 @@ By far the most used tool when working with UEFI images, capable of parsing the 
 
 
 ### [ME Analyzer by platomav](https://github.com/platomav/MEAnalyzer)
-Intel Engine parser.
+Parser for the Management Engine Region of Intel firmware images, capable of displaying the ME version, chipset suppport, filesystem state, and many other important bits of information.
 
 
 ### [BIOS Utilities by platomav](https://github.com/platomav/BIOSUtilities)
+A collection of tools mostly for extraction of firmware images from manufacturer firmware update packages.
 
 
 ### [Insyde Image Extractor by LongSoft](https://github.com/LongSoft/InsydeImageExtractor)
 Small tool to identify Insyde Flash Images and extract their image portion.
 
 ### [Intel Systems Tools available from the Win-Raid Forum](https://www.win-raid.com/t624f39-Intel-Converged-Security-Trusted-Execution-Engine-Drivers-Firmware-and-Tools.html)
+Collection of Intel's System Tools for all different versions of Management Engine firmware.
 
 ### [Xgecu Programmer Software](https://www.mediafire.com/folder/hfg5kfj7euw5j/xgecu)
 
