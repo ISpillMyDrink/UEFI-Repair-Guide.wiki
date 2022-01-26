@@ -32,6 +32,8 @@
 
 + [Intel 100 Series / C230 Series Chipset Family Platform Controller Hub](https://cdrdv2.intel.com/v1/dl/getContent/332690?explicitVersion=true)
 
++ [Intel 7th Generation CPU Family I/O for U/Y Platforms / 8th Generation I/O for U Quad Core Platforms](https://cdrdv2.intel.com/v1/dl/getContent/334658)
+
 ## Guides, Tutorials, Know-How
 
 + [UEFI boot: how does that actually work, then?](https://www.happyassassin.net/posts/2014/01/25/uefi-boot-how-does-that-actually-work-then/)
