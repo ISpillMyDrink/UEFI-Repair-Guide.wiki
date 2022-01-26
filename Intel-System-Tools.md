@@ -6,6 +6,10 @@ _TODO_
 
 ## MEInfo & MEManuf
 
+MEInfo can be used to display general information on the Management Engine running on the current platform, such as version, Descriptor access permissions, SPI component IDs, and Bootguard related information such as the OEM Public Key stored in both manufacturing fuses and the ME region.
+
+The following shows the output of an ASUS Z170-A on BIOS version 3802 with ME firmware updated to 11.8.86.3909.
+
 ```
 > MEInfoWin64.exe
 
