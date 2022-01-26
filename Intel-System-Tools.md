@@ -7,7 +7,7 @@ _TODO_
 ## MEInfo & MEManuf
 
 ```
->MEInfoWin64.exe
+> MEInfoWin64.exe
 
 Intel(R) MEInfo Version: 11.8.90.4052
 Copyright(C) 2005 - 2020, Intel Corporation. All rights reserved.
