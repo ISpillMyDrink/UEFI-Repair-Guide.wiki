@@ -4,9 +4,9 @@ _TODO_
 ## Flash Programming Tool
 _TODO_
 
-## MEInfo & MEManuf
+## MEInfo
 
-**MEInfo** can be used to display general information on the Management Engine running on the current platform, such as version, Descriptor access permissions, SPI component IDs, and Bootguard related information like the OEM Public Key stored in both manufacturing fuses and the ME region.
+**MEInfo** can be used to display general information on the Management Engine running on the current platform, such as version, Descriptor access permissions, SPI component IDs, and Bootguard related information like the OEM Public Key stored in both manufacturing fuses and the ME region. It can be used to identify problems with the ME configuration (for instance mismatch between Bootguard policy in fuses and firmware).
 
 The following shows the output of an ASUS Z170-A on BIOS version 3802 with ME firmware updated to 11.8.86.3909.
 
@@ -88,6 +88,83 @@ PTT Lockout Override Counter                 0x0
 EK Revoke State                              Not Revoked
 PTT RTC Clear Detection FPF                  Not set
 ```
+
+## MEManuf
+**MEManuf** can be used to run diagnostic tests on the Management Engine hardware and reports any errors it might find.
+
+The following shows the output of the same ASUS Z170-A board as before.
+```
+>MEManufWin64.exe -VERBOSE
+
+Intel(R) MEManuf Version: 11.8.86.3909
+Copyright(C) 2005 - 2021, Intel Corporation. All rights reserved.
+
+
+Windows OS Version : 10.0
+
+FW Status Register1: 0x94000245
+FW Status Register2: 0x00010506
+FW Status Register3: 0x00000020
+FW Status Register4: 0x00084404
+FW Status Register5: 0x00000000
+FW Status Register6: 0x40000000
+
+  CurrentState:                               Normal
+  ManufacturingMode:                          Disabled
+  FlashPartition:                             Valid
+  OperationalState:                           CM0 with UMA
+  InitComplete:                               Complete
+  BUPLoadState:                               Success
+  ErrorCode:                                  No Error
+  ModeOfOperation:                            Normal
+  SPI Flash Log:                              Present
+  FPF HW Source value:                        Not Applicable
+  ME FPF Fusing Patch Status:                 ME FPF Fusing patch NOT applicable
+  Phase:                                      ROM/Preboot
+  ICC:                                        Valid OEM data, ICC programmed
+  ME File System Corrupted:                   No
+  PhaseStatus:                                INIT_HARDWARE
+  FPF and ME Config Status:                   Match
+
+FW Capabilities value is 0x31111540
+Feature enablement is 0x11111140
+Platform type is 0x71220322
+No Intel Wireless device was found
+Feature enablement is 0x11111140
+ME initialization state valid
+ME operation mode valid
+Current operation state valid
+ME error state valid
+OEM ICC data valid and programmed correctly
+MFS is not corrupted
+PCH SKU Emulation is correct
+FPF and ME Config values matched
+
+Request Intel(R) ME BIST status command... done
+
+Get Intel(R) ME test data command... done
+
+Get Intel(R) ME test data command... done
+Total of 10 Intel(R) ME test result retrieved
+
+
+Policy Kernel - Boot Guard : Self Test - Passed
+MCA - MCA Tests : Blob - Passed
+MCA - MCA Tests : MCA Manuf - Passed
+SMBus - SMBus : Read byte - Passed
+VDM - General : VDM engine - Passed
+PAVP - General : Verify Edp and Lspcon Configurations - Passed
+PAVP - General : Set Lspcon Port - Passed
+PAVP - General : Set Edp Port - Passed
+
+Clear Intel(R) ME test data command... done
+
+
+
+
+MEManuf Operation Passed
+```
+
 
 ## FWUpdate
 _TODO_
