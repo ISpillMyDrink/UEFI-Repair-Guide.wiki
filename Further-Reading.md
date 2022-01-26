@@ -30,6 +30,8 @@
 
 + [Intel 9 Series Chipset Family Platform Controller Hub (PCH) Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/9-series-chipset-pch-datasheet.pdf)
 
++ [Intel 100 Series / C230 Series Chipset Family Platform Controller Hub](https://cdrdv2.intel.com/v1/dl/getContent/332690?explicitVersion=true)
+
 ## Guides, Tutorials, Know-How
 
 + [UEFI boot: how does that actually work, then?](https://www.happyassassin.net/posts/2014/01/25/uefi-boot-how-does-that-actually-work-then/)
