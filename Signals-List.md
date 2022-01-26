@@ -42,6 +42,7 @@ _Signal names used here are taken from specifications if available, actual signa
 + Deassertion is necessary for completion of power up sequence (S5 to S0)
 + Corrupted Flash Descriptor may keep this signal from deasserting
 + If this signal deasserts but there is no POST, firmware is the most likely problem
++ If the CPU fails to fetch its first instruction after reset and times out, this signal is asserted
 
 #### RTCRST# (RTC Reset)
 + Input to the PCH
