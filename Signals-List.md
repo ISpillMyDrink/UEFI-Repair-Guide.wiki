@@ -94,6 +94,9 @@ _TODO_
 #### SLP_LAN# (LAN Subsystem Sleep Control)
 _TODO_
 
+#### SLP_WLAN# (WLAN Subsystem Sleep Control)
+_TODO_
+
 #### PROCPWRGD
 + Input to the CPU
 + Assertion indicates stable VCC and VDDQ supplies
