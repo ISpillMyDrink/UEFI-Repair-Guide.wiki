@@ -93,8 +93,9 @@ PTT RTC Clear Detection FPF                  Not set
 **MEManuf** can be used to run diagnostic tests on the Management Engine hardware and reports any errors it might find.
 
 The following shows the output of the same ASUS Z170-A board as before.
+
 ```
->MEManufWin64.exe -VERBOSE
+> MEManufWin64.exe -VERBOSE
 
 Intel(R) MEManuf Version: 11.8.86.3909
 Copyright(C) 2005 - 2021, Intel Corporation. All rights reserved.
