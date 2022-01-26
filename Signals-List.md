@@ -102,6 +102,11 @@ _TODO_
 + Assertion by the CPU indicates that the CPU has reached its maximum safe operating temperature
 + External assertion activates the CPU's Thermal Control Circuit (TCC)
 
+#### INTRUDER# (Intruder Detect)
++ Input to the PCH
++ Assertion indicates chassis opening
++ Can be set to disable the system when asserted
+
 
 ### Intel Platforms with I/O Controller Hub
 
