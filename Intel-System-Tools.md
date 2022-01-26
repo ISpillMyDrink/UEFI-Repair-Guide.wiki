@@ -1,7 +1,7 @@
 ## Flash Image Tool (FITC)
 _TODO_
 
-## Flash Programming Tool
+## Flash Programming Tool (FPT)
 _TODO_
 
 ## MEInfo
