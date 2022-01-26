@@ -6,7 +6,7 @@ _TODO_
 
 ## MEInfo & MEManuf
 
-```Bash
+```
 >MEInfoWin64.exe
 
 Intel(R) MEInfo Version: 11.8.90.4052
