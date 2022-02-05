@@ -6,7 +6,7 @@ obvious reasons.
 
 ## [7.2. Owning the Splash Screen]()
 
-## [7.3. Updating the Management Engine]()
+## [7.3. Updating the Management Engine](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Updating-the-Management-Engine)
 
 ## [7.4. Disabling the Management Engine](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Disabling-the-Management-Engine)
 
