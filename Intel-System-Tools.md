@@ -168,4 +168,4 @@ MEManuf Operation Passed
 
 
 ## FWUpdate
-FWUpdate can be used to update the Management Engine firmware of a running system.
+FWUpdate can be used to update the Management Engine firmware of a running system. For specific instructions on how to update the ME firmware refer to [7.3. Updating the Management Engine](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Updating-the-Management-Engine).
