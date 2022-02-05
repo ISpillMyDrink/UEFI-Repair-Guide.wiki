@@ -35,3 +35,8 @@ Probing the MISO line of the CH341A with an oscilloscope whilst programming show
 ### RT809F/H
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/RT809F_Hardware.jpg)
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/RT809F_Software.png)
+
+## EC Programming Hardware
+
+### Vertyanov JIG
+_TODO_
