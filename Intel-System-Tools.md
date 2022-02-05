@@ -168,4 +168,4 @@ MEManuf Operation Passed
 
 
 ## FWUpdate
-_TODO_
+FWUpdate can be used to update the Management Engine firmware of a running system.
