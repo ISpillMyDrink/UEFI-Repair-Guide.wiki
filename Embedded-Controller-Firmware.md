@@ -6,6 +6,8 @@ Typical problems that can arise when the EC firmware has become corrupted includ
 
 _All of the problems listed here could also stem from a defective EC or surrounding circuitry._
 
+Embedded Controller firmware is either located entirely inside of EC internal flash, partially in internal flash and on external flash, or entirely stored in external flash. External flash may either be in the form of a dedicated ROM or a shared ROM with the UEFI/BIOS.
+
 ## [6.1. Identifying EC Firmware](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Identifying-EC-Firmware)
 
 
