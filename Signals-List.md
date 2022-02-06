@@ -76,6 +76,10 @@ _TODO_
 + Assertion shuts off power to all rails not required in M-Off
 + Deassertion is necessary for completion of power up sequence (S5/M-Off to S5/M3)
 
+#### SLP_S0# (S0 Sleep Control)
++ Output from the PCH, usually connected to the VRM or EC
++ Asserted when PCH is idle and CPU is in C10 state to indicate VRM may go into a light load mode
+
 #### SLP_S3# (S3 Sleep Control)
 + Output from the PCH, usually connected to the EC
 + Assertion shuts off power to all rails not required in S3
