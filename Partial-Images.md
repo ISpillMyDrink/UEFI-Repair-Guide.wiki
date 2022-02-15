@@ -11,7 +11,7 @@ Next we take a look at the update capsule we can extract from the firmware updat
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/Capsule_Extraction/Update_Extraction.png)
 
-We can now continue by replacing the BIOS region in our backup image with the one we have extracted from the capsule. By right-clicking the _BIOS Region_ in the _Structure_ view, selecting _Replace as is..._, and choosing our just extracted file body. Saving will yield a new image containing the old Descriptor and ME region and the updated BIOS region.
+We can now continue by replacing the BIOS region in our backup image with the one we have extracted from the capsule by right-clicking the _BIOS Region_ in the _Structure_ view, selecting _Replace as is..._, and choosing our just extracted file body. Saving will yield a new image containing the old Descriptor and ME region and the updated BIOS region.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/Capsule_Extraction/BIOS_Region_Replacement.png)
 
