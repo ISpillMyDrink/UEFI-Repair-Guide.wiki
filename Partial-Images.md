@@ -20,7 +20,7 @@ If we are interested in retaining serial information and other settings stored i
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/Capsule_Extraction/NVRAM_Extraction.png)
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/Capsule_Extraction/NVRAM_Replacement.png)
 
-Finally we are left with a firmware image with update BIOS region but retaining NVRAM.
+Finally we are left with a firmware image with updated BIOS region but retaining NVRAM.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/Capsule_Extraction/Final_Image.png)
 
@@ -31,12 +31,24 @@ When faced with a no-POST situation as was the case in this particular example, 
 
 In this next example, we'll look at an update for an ASUS FX705GM. The original image as parsed by [UEFITool](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Tool-List#uefitool-by-longsoft) looks like this:
 
-![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/ASUS_FX705GM_Original.PNG)
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/Extra_Volume/Original_Image.png)
 
-And the available update capsule from ASUS looks like this:
+And the available update capsule from ASUS looks as follows. What is noticeable is the presence of an extra volume at the end of the image not contained in the backup.
 
-![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/ASUS_FX705GM_Update.PNG)
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/Extra_Volume/Extra_ME_Volume.png)
 
-To note here is that the image contained within the AMI capsule matches our original BIOS region both in size as well as structure up to the last volume at offset 0xC00000 (which is also the size of our original BIOS region). This last volume seems to contain an update for the Management Engine of this machine and is likely executed during the update procedure. As it isn't required for stitching together our backup with the update, we will cut it out of the image after extracting the image from the capsule by opening the resulting file in a hex editor and removing any content starting at offset 0xC00000 to the end of the file. The resulting image looks like this:
+To note here is that the image contained within the AMI capsule matches our original BIOS region both in size as well as structure up to that last volume at offset 0xC00000. This last volume contains an update for the Management Engine of this machine and is executed during the update procedure. As it isn't required for stitching together our backup with the update, we will cut it out of the image after extracting the image from the capsule by opening the resulting file in a hex editor and removing any content starting at offset 0xC00000 to the end of the file.
 
-![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/ASUS_FX705GM_Update_Extracted.PNG)
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/Extra_Volume/Cutting_ME_Volume.png)
+
+The resulting partial update image looks like this and can now be transplanted into the backup.
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/Extra_Volume/After_Cutting_Volume.png)
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/Extra_Volume/BIOS_Region_Replacement.png)
+
+The final image containing the updated BIOS region looks like this:
+
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Partial_Updates/Extra_Volume/Final_Image.png)
+
+Again it is recommended to afterwards [clean the ME Region](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/ME-Cleaning) of the image (on Intel platforms) to exclude ME firmware as well as UEFI/BIOS as problem sources.
