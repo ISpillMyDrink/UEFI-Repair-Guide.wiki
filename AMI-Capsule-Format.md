@@ -1,4 +1,4 @@
-Images in AMI's capsule format are most commonly (but not necessarily) found with a .CAP file extension and are the most common capsule format used on desktop mainboards and some laptop brands. They are easiest extracted by opening them in [UEFITool](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Tool-List#uefitool-by-longsoft), right-clicking on the _AMI Aptio capsule_ in the _Structure_ view, selecting _Extract Body..._, and saving the image.
+Images in AMI's capsule format are most commonly (but not necessarily) found with a .CAP file extension and are the most common capsule format used on desktop motherboards and some laptop brands. They are easiest extracted by opening them in [UEFITool](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Tool-List#uefitool-by-longsoft), right-clicking on the _AMI Aptio capsule_ in the _Structure_ view, selecting _Extract Body..._, and saving the image.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Extracting_Updates/AMI_Capsule_Extract.png)
 
