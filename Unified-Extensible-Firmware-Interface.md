@@ -41,7 +41,8 @@ The PEI ends with the check for the current boot mode. When the system is in S3 
 
 
 ### Driver Execution Environment (DXE) / Boot Device Select (BDS)
-_TODO_
+The DXE phase begins with the discovery of DXE drivers in the available firmware volumes, determining whether their respective conditions for running are met, and executing them until all are run. Most of the high level functionality of a platform is implemented in the form of DXE drivers, that includes components such as I/O drivers, network drivers, and other platform specific drivers.
+Once all drivers have been dispatched, control is transferred to the Boot Device Select (BDS) driver. The BDS determines the necessary devices connected for the given boot path and invokes the selected boot target.
 
 
 ## The S3 Boot Script
