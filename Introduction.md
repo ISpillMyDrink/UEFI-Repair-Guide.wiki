@@ -6,7 +6,7 @@ To understand the kind of problems we can expect from firmware corruption, I rec
 ## [1.1. Unified Extensible Firmware Interface (UEFI)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Unified-Extensible-Firmware-Interface)
 
 
-## [1.2. Chipset / Platform Controller Hub (PCH)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Chipset)
+## [1.2. Chipset / Platform Controller Hub (PCH)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Chipsets)
 
 
 ## [1.3. Intel Converged Security and Manageability Engine (CSME)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Converged-Security-and-Manageability-Engine)
