@@ -42,6 +42,8 @@
 
 + [Intel 400 Series Chipset Family Platform Controller Hub Datasheet, Volume 2 of 2](https://cdrdv2.intel.com/v1/dl/getContent/620855)
 
++ [Intel 400 Series Chipset Family On-Package Platform Controller Hub Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/615170)
+
 + [Intel 500 Series Chipset Family Platform Controller Hub Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getcontent/635218)
 
 + [Intel 600 Series Chipset Family Platform Controller Hub Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getcontent/648364)
