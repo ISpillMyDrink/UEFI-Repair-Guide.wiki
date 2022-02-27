@@ -38,6 +38,8 @@
 
 + [Intel 300 Series Chipset Family On-Package Platform Controller Hub Datasheet, Volume 2 of 2](https://www.intel.com/content/www/us/en/products/docs/chipsets/300-series-chipset-on-package-pch-datasheet-vol-2.html)
 
++ [Intel 400 Series Chipset Family Platform Controller Hub Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/620854?explicitVersion=true)
+
 + [Intel 7th Generation CPU Family I/O for U/Y Platforms / 8th Generation I/O for U Quad Core Platforms](https://cdrdv2.intel.com/v1/dl/getContent/334658)
 
 #### Embedded Controller / Super I/O Datasheets
