@@ -32,7 +32,9 @@
 
 + [Intel 100 Series / C230 Series Chipset Family Platform Controller Hub](https://cdrdv2.intel.com/v1/dl/getContent/332690?explicitVersion=true)
 
-+ [Intel 200 Series Chipset Family Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/200-series-chipset-pch-datasheet-vol-1.pdf)
++ [Intel 200 Series Chipset Family Datasheet, Volume 1 of 2](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/200-series-chipset-pch-datasheet-vol-1.pdf)
+
++ [Intel 300 Series Chipset Family On-Package Platform Controller Hub Datasheet, Volume 1 of 2](https://www.intel.com/content/www/us/en/products/docs/chipsets/300-series-chipset-on-package-pch-datasheet-vol-1.html)
 
 + [Intel 7th Generation CPU Family I/O for U/Y Platforms / 8th Generation I/O for U Quad Core Platforms](https://cdrdv2.intel.com/v1/dl/getContent/334658)
 
