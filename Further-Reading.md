@@ -58,6 +58,8 @@
 
 + [Intel 7th Generation CPU Family I/O for U/Y Platforms / 8th Generation I/O for U Quad Core Platforms](https://cdrdv2.intel.com/v1/dl/getContent/334658)
 
+#### Intel SoC Datasheets
+
 #### Embedded Controller / Super I/O Datasheets
 + [Nuvoton NCT6796D LPC/eSPI SI/O](https://www.nuvoton.com/resource-files/NCT6796D_Datasheet_V0_6.pdf)
 
