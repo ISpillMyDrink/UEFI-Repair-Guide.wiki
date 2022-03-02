@@ -60,9 +60,7 @@
 
 + [Intel 600 Series Chipset Family On-Package Platform Controller Hub Datasheet, Volume 2 of 2](https://cdrdv2.intel.com/v1/dl/getContent/710279)
 
-#### Intel CPU Datasheets
-
-+ [Intel 7th Generation CPU Family I/O for U/Y Platforms / 8th Generation I/O for U Quad Core Platforms Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/334658)
+#### Intel Atom Processor Datasheets
 
 + [Intel Atom Processor E6xx Series Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-e6xx-series-datasheet.pdf)
 
@@ -73,6 +71,10 @@
 + [Intel Atom Processor D400 & D500 Series Datasheet, Volume 1 of 2](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-d400-d500-vol-1-datasheet.pdf)
 
 + [Intel Atom Processor D2000 & N2000 Series Datasheet, Volume 1 of 2](https://www.intel.com/content/dam/doc/datasheet/atom-d2000-n2000-vol-1-datasheet.pdf)
+
+#### Intel Core Series CPU Datasheets
+
++ [Intel 7th Generation CPU Family I/O for U/Y Platforms / 8th Generation I/O for U Quad Core Platforms Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/334658)
 
 #### Embedded Controller / Super I/O Datasheets
 + [Nuvoton NCT6796D LPC/eSPI SI/O](https://www.nuvoton.com/resource-files/NCT6796D_Datasheet_V0_6.pdf)
