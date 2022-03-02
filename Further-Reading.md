@@ -56,7 +56,7 @@
 
 #### Intel CPU Datasheets
 
-+ [Intel 7th Generation CPU Family I/O for U/Y Platforms / 8th Generation I/O for U Quad Core Platforms](https://cdrdv2.intel.com/v1/dl/getContent/334658)
++ [Intel 7th Generation CPU Family I/O for U/Y Platforms / 8th Generation I/O for U Quad Core Platforms Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/334658)
 
 + [Intel Atom Processor E6xx Series Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-e6xx-series-datasheet.pdf)
 
