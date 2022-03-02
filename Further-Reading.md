@@ -62,11 +62,13 @@
 
 #### Intel Atom Processor Datasheets
 
++ [Intel Atom Processor Z5xx Series Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-z540-z530-z520-z510-z500-45-nm-technology-datasheet.pdf)
+
++ [Intel Atom Processor Z6xx Series Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-z6xx-datasheet.pdf)
+
 + [Intel Atom Processor E6xx Series Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-e6xx-series-datasheet.pdf)
 
 + [Intel Atom Processor N400 & N500 Series Datasheet, Volume 1 of 2](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-n400-vol-1-datasheet-.pdf)
-
-+ [Intel Atom Processor Z5xx Series Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-z540-z530-z520-z510-z500-45-nm-technology-datasheet.pdf)
 
 + [Intel Atom Processor D400 & D500 Series Datasheet, Volume 1 of 2](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-d400-d500-vol-1-datasheet.pdf)
 
