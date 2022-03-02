@@ -62,6 +62,8 @@
 
 #### Intel Atom Processor Datasheets
 
++ [Intel Atom Processor 230 Series Datasheet](https://www.intel.cn/content/dam/doc/datasheet/atom-230-datasheet.pdf)
+
 + [Intel Atom Processor Z5xx Series Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-z540-z530-z520-z510-z500-45-nm-technology-datasheet.pdf)
 
 + [Intel Atom Processor Z6xx Series Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-z6xx-datasheet.pdf)
