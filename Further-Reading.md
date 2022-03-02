@@ -66,11 +66,11 @@
 
 + [Intel Atom Processor Z6xx Series Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-z6xx-datasheet.pdf)
 
-+ [Intel Atom Processor E6xx Series Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-e6xx-series-datasheet.pdf)
-
 + [Intel Atom Processor N400 & N500 Series Datasheet, Volume 1 of 2](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-n400-vol-1-datasheet-.pdf)
 
 + [Intel Atom Processor D400 & D500 Series Datasheet, Volume 1 of 2](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-d400-d500-vol-1-datasheet.pdf)
+
++ [Intel Atom Processor E6xx Series Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-e6xx-series-datasheet.pdf)
 
 + [Intel Atom Processor D2000 & N2000 Series Datasheet, Volume 1 of 2](https://www.intel.com/content/dam/doc/datasheet/atom-d2000-n2000-vol-1-datasheet.pdf)
 
