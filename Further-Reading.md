@@ -76,6 +76,8 @@
 
 + [Intel Atom Processor D2000 & N2000 Series Datasheet, Volume 1 of 2](https://www.intel.com/content/dam/doc/datasheet/atom-d2000-n2000-vol-1-datasheet.pdf)
 
++ [Intel Atom Processor Z8000 Series Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getcontent/332065)
+
 #### Intel Core Series CPU Datasheets
 
 + [Intel 7th Generation CPU Family I/O for U/Y Platforms / 8th Generation I/O for U Quad Core Platforms Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/334658)
