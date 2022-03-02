@@ -66,6 +66,8 @@
 
 + [Intel Atom Processor E6xx Series Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-e6xx-series-datasheet.pdf)
 
++ [Intel Atom Processor N400 & N500 Series Datasheet, Volume 1 of 2](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/atom-n400-vol-1-datasheet-.pdf)
+
 #### Embedded Controller / Super I/O Datasheets
 + [Nuvoton NCT6796D LPC/eSPI SI/O](https://www.nuvoton.com/resource-files/NCT6796D_Datasheet_V0_6.pdf)
 
