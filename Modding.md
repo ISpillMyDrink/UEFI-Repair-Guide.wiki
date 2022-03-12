@@ -4,7 +4,7 @@ obvious reasons.
 
 ## [7.1. Adding DXE Drivers](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Adding-DXE-Drivers)
 
-## [7.2. Owning the Splash Screen]()
+## [7.2. Owning the Splash Screen](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Owning-the-Splash-Screen)
 
 ## [7.3. Updating the Management Engine](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Updating-the-Management-Engine)
 
