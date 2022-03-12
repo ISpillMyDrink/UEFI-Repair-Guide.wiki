@@ -6,7 +6,7 @@
 
 + [UEFI Shell Specification Version 2.2](http://www.uefi.org/sites/default/files/resources/UEFI_Shell_2_2.pdf)
 
-+ [UEFI Platform Initialization Specification Version 1.7 (Errata A](https://uefi.org/sites/default/files/resources/PI_Spec_1_7_A_final_May1.pdf)
++ [UEFI Platform Initialization Specification Version 1.7 (Errata A)](https://uefi.org/sites/default/files/resources/PI_Spec_1_7_A_final_May1.pdf)
 
 + [EDK II Build Specification](https://edk2-docs.gitbook.io/edk-ii-build-specification/)
 
