@@ -1,6 +1,8 @@
 ## Specifications
 
-+ [UEFI Specification](https://uefi.org/specifications/)
++ [UEFI Specification Version 2.9 (March 2021)](https://uefi.org/sites/default/files/resources/UEFI_Spec_2_9_2021_03_18.pdf)
+
++ [ACPI Specification Version 6.4 (January 2021)](https://uefi.org/sites/default/files/resources/ACPI_Spec_6_4_Jan22.pdf)
 
 + [EDK II Build Specification](https://edk2-docs.gitbook.io/edk-ii-build-specification/)
 
