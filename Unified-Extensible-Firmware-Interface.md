@@ -58,3 +58,5 @@ UEFI Secure Boot defines four databases: the Authorized Image Database (db), the
 
 ## Advanced Configuration and Power Interface (ACPI)
 _TODO_
+### Differentiated System Description Table (DSDT)
+_TODO_
