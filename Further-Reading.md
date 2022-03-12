@@ -1,10 +1,14 @@
-## Specifications, Documentation
+## Specifications
 
 + [UEFI Specification](https://uefi.org/specifications/)
 
 + [EDK II Build Specification](https://edk2-docs.gitbook.io/edk-ii-build-specification/)
 
+## Documentation
+
 + [Coreboot Documentation](https://doc.coreboot.org/index.html)
+
+## Datasheets
 
 #### Intel I/O Controller Hub Datasheets
 
