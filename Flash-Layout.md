@@ -22,7 +22,7 @@ the [Management Engine's VSCC Table](https://github.com/ISpillMyDrink/UEFI-Repai
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Intel_Image_Descriptor_Region.png)
 
-The descriptor region begins with a 16 byte reserved space for the ARM Reset Vector (likely to support ARM based Embedded Controller with shared flash storage) followed by the Descriptor signature of 0x0FF0A55A. The signature is the first thing an Intel PCH will look for at power on.
+The **Descriptor Region** begins with a 16 byte reserved space for the ARM Reset Vector (likely to support ARM based Embedded Controller with shared flash storage) followed by the Descriptor signature of 0x0FF0A55A. The signature is the first thing an Intel PCH will look for at power on.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/UEFI_Boot_Process/Intel_Flash_Descriptor_Signature.png)
 
