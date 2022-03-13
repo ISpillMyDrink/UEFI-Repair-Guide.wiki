@@ -24,7 +24,7 @@ UEFITool can be used to determine which sections of the firmware are covered by 
 + _Yellow_ sections are partially or fully covered by either IBB or vendor's entries.
 + _White_ sections are not covered by any Bootguard mechanism known to UEFITool.
 
-![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/UEFITool_Bootguard.PNG)
+![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Management_Engine/UEFITool_Bootguard.PNG)
 
 ### Bootguard Configuration
 + No_FVME _Bootguard Disabled_
