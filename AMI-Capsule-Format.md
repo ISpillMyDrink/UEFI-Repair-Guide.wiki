@@ -2,8 +2,4 @@ Images in AMI's capsule format are most commonly (but not necessarily) found wit
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Extracting_Updates/AMI_Capsule_Extract.png)
 
-These capsule files simply contain an additional header 2kB in size, so it's also possible to just remove the first 2kB of data with a hex editor. As it is always more advisable to visually compare the structure of the update image and the taken backup this is not recommended.
-
-![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/AMI_Capsule_HexPNG.PNG)
-
 _Capsules do not necessarily contain the entire flash image, it might be necessary to [stitch](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Partial-Images#stitching) the extracted image together with the backup image taken from the machine._
