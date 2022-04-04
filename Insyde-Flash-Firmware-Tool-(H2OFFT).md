@@ -14,7 +14,7 @@ The files that we just copied need to be extracted before we can use them to fla
 Extraction can easily be done with the [Insyde Image Extractor](https://github.com/LongSoft/InsydeImageExtractor/) using the following command:
 
 ```Batch
-extractor.exe PATH\TO\INPUT.fd PATH\TO\OUTPUT.bin
+> extractor.exe PATH\TO\INPUT.fd PATH\TO\OUTPUT.bin
 ```
 
 Extraction can also be done using [ISpillMyDrink's fork of UEFITool](https://github.com/ISpillMyDrink/UEFITool) by opening, right-clicking on the InsydeFlasher capsule in the Structure view, selecting Extract Body..., and saving the image.
