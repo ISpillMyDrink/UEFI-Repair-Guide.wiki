@@ -17,7 +17,7 @@ Extraction can easily be done with the [Insyde Image Extractor](https://github.c
 > extractor.exe PATH\TO\INPUT.fd PATH\TO\OUTPUT.bin
 ```
 
-Extraction can also be done using [ISpillMyDrink's fork of UEFITool](https://github.com/ISpillMyDrink/UEFITool) by opening, right-clicking on the InsydeFlasher capsule in the Structure view, selecting Extract Body..., and saving the image.
+Extraction can alternatively be done using [ISpillMyDrink's fork of UEFITool](https://github.com/ISpillMyDrink/UEFITool) by opening, right-clicking on the InsydeFlasher capsule in the Structure view, selecting Extract Body..., and saving the image.
 
 ![](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/blob/main/Pictures/Extracting_Updates/Insyde_Capsule_Extract.png)
 
