@@ -128,6 +128,8 @@
 
 + [Trammell Hudson's Blog - Understanding TPM Sniffing Attacks](https://trmm.net/tpm-sniffing/)
 
++ [KaKaRoTo's Blog - Exploiting Intel’s Management Engine – Part 1: Understanding PT’s TXE PoC (INTEL-SA-00086)](https://kakaroto.homelinux.net/2019/11/exploiting-intels-management-engine-part-1-understanding-pts-txe-poc/)
+
 
 ## Others
 
