@@ -132,6 +132,8 @@
 
 + [KaKaRoTo's Blog - Exploiting Intel’s Management Engine – Part 2: Enabling Red JTAG Unlock on Intel ME 11.x (INTEL-SA-00086)](https://kakaroto.homelinux.net/2019/11/exploiting-intels-management-engine-part-2-enabling-red-jtag-unlock-on-intel-me-11-x-intel-sa-00086/)
 
++ [https://kakaroto.ca/2020/08/exploiting-intels-management-engine-part-3-usb-hijacking-intel-sa-00086/](https://kakaroto.ca/2020/08/exploiting-intels-management-engine-part-3-usb-hijacking-intel-sa-00086/)
+
 ## Others
 
 + [Neutralizing the Intel Management Engine on Librem Laptops](https://puri.sm/posts/neutralizing-intel-management-engine-on-librem-laptops/)
