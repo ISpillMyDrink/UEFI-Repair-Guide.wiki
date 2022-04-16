@@ -2,7 +2,7 @@ Executable updates for Insyde firmware are easily identified by the application 
 
 ### Extracting the Executable
 
-Executable updaters for Insyde firmware are best extracted by opening the updater, ignoring the error that will pop up on an unsupported machine, keeping the error message open, and locating the folder that is decompressed into the temporary file directory (%TEMP%) which typically starts with the suffix "7z".
+Executable updaters for Insyde firmware are best extracted by opening the updater, ignoring the error that will pop up on an unsupported machine, keeping the error message open, and locating the folder that is decompressed into the temporary file directory (%TEMP%) which typically starts with the prefix "7z".
 
 _With some versions of Insyde Flasher executables it is possible to open the program directly with something like 7-Zip and extract the files without going through the trouble of running the program._
 
