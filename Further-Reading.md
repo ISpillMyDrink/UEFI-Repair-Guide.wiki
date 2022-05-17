@@ -58,7 +58,7 @@
 
 ##### Intel 100 Series Chipset (Sunrise Point)
 
-+ [Intel 100 Series / C230 Series Chipset Family Platform Controller Hub Datasheet](https://cdrdv2.intel.com/v1/dl/getContent/332690?explicitVersion=true)
++ [Intel 100 Series / C230 Series Chipset Family Platform Controller Hub Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/332690)
 
 ##### Intel 200 Series Chipset (Union Point)
 
