@@ -36,21 +36,35 @@
 
 #### Intel Platform Controller Hub Datasheets
 
-##### T
+##### Intel 5 Series Chipset
 
 + [Intel 5 Series Chipset and Intel 3400 Series Chipset Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/5-chipset-3400-chipset-datasheet.pdf)
 
+##### Intel 6 Series Chipset
+
 + [Intel 6 Series Chipset and Intel C200 Series Chipset Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/6-chipset-c200-chipset-datasheet.pdf)
+
+##### Intel 7 Series Chipset
 
 + [Intel 7 Series / C216 Chipset Family Platform Controller Hub (PCH) Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/7-series-chipset-pch-datasheet.pdf)
 
+##### Intel 8 Series Chipset
+
 + [Intel 8 Series / C220 Chipset Family Platform Controller Hub (PCH) Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/8-series-chipset-pch-datasheet.pdf)
+
+##### Intel 9 Series Chipset
 
 + [Intel 9 Series Chipset Family Platform Controller Hub (PCH) Datasheet](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/9-series-chipset-pch-datasheet.pdf)
 
+##### Intel 100 Series Chipset
+
 + [Intel 100 Series / C230 Series Chipset Family Platform Controller Hub Datasheet](https://cdrdv2.intel.com/v1/dl/getContent/332690?explicitVersion=true)
 
+##### Intel 200 Series Chipset
+
 + [Intel 200 Series Chipset Family Datasheet, Volume 1 of 2](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/200-series-chipset-pch-datasheet-vol-1.pdf)
+
+##### Intel 300 Series Chipset
 
 + [Intel 300 Series / C240 Series Chipset Family Platform Controller Hub Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/337347)
 
@@ -58,13 +72,19 @@
 
 + [Intel 300 Series Chipset Family On-Package Platform Controller Hub Datasheet, Volume 2 of 2](https://www.intel.com/content/www/us/en/products/docs/chipsets/300-series-chipset-on-package-pch-datasheet-vol-2.html)
 
+##### Intel 400 Series Chipset
+
 + [Intel 400 Series Chipset Family Platform Controller Hub Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/620854)
 
 + [Intel 400 Series Chipset Family Platform Controller Hub Datasheet, Volume 2 of 2](https://cdrdv2.intel.com/v1/dl/getContent/620855)
 
 + [Intel 400 Series Chipset Family On-Package Platform Controller Hub Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/615170)
 
+##### Intel 500 Series Chipset
+
 + [Intel 500 Series Chipset Family Platform Controller Hub Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getcontent/635218)
+
+##### Intel 600 Series Chipset
 
 + [Intel 600 Series Chipset Family Platform Controller Hub Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getcontent/648364)
 
