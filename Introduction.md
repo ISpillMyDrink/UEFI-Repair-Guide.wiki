@@ -7,12 +7,13 @@ To understand the kind of problems we can expect from firmware corruption, this 
 A short introduction to the UEFI specification and the platform boot process.
 
 ## [1.2. Chipsets (ICH/PCH/FCH)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Chipsets)
-
+Some differences and commonalities between AMD and Intel based platforms.
 
 ## [1.3. Intel Converged Security and Manageability Engine (CSME)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Intel-Converged-Security-and-Manageability-Engine)
-
+Information specific to Intel's Converged Security and Manageability Engine embedded into the chipset.
 
 ## [1.4. AMD Platform Security Processor (PSP)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Platform-Security-Processor)
-
+Information specific to AMD's Platform Security Processor embedded into the CPU.
 
 ## [1.5. Embedded Controller (EC)](https://github.com/ISpillMyDrink/UEFI-Repair-Guide/wiki/Embedded-Controller-(EC))
+Some information on Embedded Controller, Super I/O, Baseboard Management Controller, and similar platform-embedded microcontroller.
