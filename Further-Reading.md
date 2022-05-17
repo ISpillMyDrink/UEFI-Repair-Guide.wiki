@@ -50,7 +50,7 @@
 
 + [Intel 200 Series Chipset Family Datasheet, Volume 1 of 2](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/200-series-chipset-pch-datasheet-vol-1.pdf)
 
-+ [Intel 300 Series / C240 Series Chipset Family Platform Controller Hub Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/337347?explicitVersion=true&wapkw=300%20series%20pch)
++ [Intel 300 Series / C240 Series Chipset Family Platform Controller Hub Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/337347)
 
 + [Intel 300 Series Chipset Family On-Package Platform Controller Hub Datasheet, Volume 1 of 2](https://www.intel.com/content/www/us/en/products/docs/chipsets/300-series-chipset-on-package-pch-datasheet-vol-1.html)
 
