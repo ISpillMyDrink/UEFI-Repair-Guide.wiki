@@ -20,4 +20,4 @@ me_cleaner
 me_cleaner -S
 ```
 
-_It should be noted that disabling the Management Engine can result in several issues, such as an unstable LPC bus._
+_It should be noted that in addition to losing functionality such as fTPM, disabling the Management Engine can result in several issues, such as an unstable LPC bus._
