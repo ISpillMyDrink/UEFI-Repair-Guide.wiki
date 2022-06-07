@@ -1,5 +1,5 @@
 It is possible to set a special firmware bit or clear out part of the Management Engine's firmware to disable it after system bringup.
-This can be done with [ME Cleaner](https://github.com/corna/me_cleaner) (not to be confused with the process of "cleaning" the Management Engine firmware). It may be necessary to disable the ME when using incompatible CPUs triggering the Watchdog timer.
+This can be done with [ME Cleaner](https://github.com/corna/me_cleaner) (not to be confused with the process of "cleaning" the Management Engine firmware). It may be necessary to disable the ME when using "unblessed" combinations of chipset and CPU (e.g. a mobile CPU on a desktop platform).
 
 ## Soft Disabling
 Versions of the Management Engine >= 11 can be disabled by setting the High Assurance Platform (HAP) bit in the Flash Descriptor effectively disabling the ME after bring up. Versions < 11 can similarly be disabled by setting the AltMeDisable bit.
