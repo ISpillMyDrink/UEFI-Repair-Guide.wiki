@@ -126,6 +126,10 @@
 
 + [Intel 10th Generation Core Processor Families Datasheet - Volume 1 of 2](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/10th-gen-core-families-datasheet-vol-1-datasheet.pdf)
 
+##### Intel 11th Generation Core-i CPU (Tiger Lake)
+
++ [Intel 11th generation Core Processor Families Desktop Datasheet - Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/634648)
+
 #### Embedded Controller / Super I/O Datasheets
 + [Nuvoton NCT6796D LPC/eSPI SI/O](https://www.nuvoton.com/resource-files/NCT6796D_Datasheet_V0_6.pdf)
 
