@@ -118,6 +118,10 @@
 
 + [Intel 7th Generation CPU Family I/O for U/Y Platforms / 8th Generation I/O for U Quad Core Platforms Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/334658)
 
+##### Intel 8th/9th Generation Core-i CPU (Coffee Lake)
+
++ [Intel 8th / 9th Generation Processor Families Datasheet - Volume 1 of 2](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/8th-gen-core-family-datasheet-vol-1.pdf)
+
 ##### Intel 10th Generation Core-i CPU (Ice Lake)
 
 + [Intel 10th Generation Core Processor Families Datasheet - Volume 1 of 2](https://www.intel.com/content/dam/www/public/us/en/documents/datasheets/10th-gen-core-families-datasheet-vol-1-datasheet.pdf)
