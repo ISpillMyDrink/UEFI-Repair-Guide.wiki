@@ -114,6 +114,10 @@
 
 #### Intel Core-i Series CPU Datasheets
 
+##### Intel 6th Generation Core-i CPU (Skylake)
+
++ [Intel 6th Generation CPU Family for U/Y Platforms Datasheet - Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/332990)
+
 ##### Intel 7th Generation Core-i CPU (Kaby Lake)
 
 + [Intel 7th Generation CPU Family I/O for U/Y Platforms / 8th Generation I/O for U Quad Core Platforms Datasheet, Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/334658)
