@@ -3,6 +3,10 @@ A few notes on some of the most important signals on any given platform, what ge
 
 _Signal names used here are taken from specifications if available, actual signal names in schematics may vary._
 
+
+_Disclaimer: This page requires a complete rewrite with signals being sorted by chipset generation. The current page is lacking in many regards and may confuse the reader as some signals aren't common across all generations of chipset or have slightly different functions._
+
+
 ### Intel Platforms with Platform Controller Hub
 
 #### DPWROK / DSW_PWROK (Deep Sx Well Power OK)
