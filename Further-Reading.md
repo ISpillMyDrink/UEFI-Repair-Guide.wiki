@@ -130,6 +130,10 @@
 
 + [Intel 11th generation Core Processor Families Desktop Datasheet - Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/634648)
 
+##### Intel 12th Generation Core-i CPU (Alder Lake)
+
++ [Intel 12th Generation Core Processors Datasheet - Volume 1 of 2](https://cdrdv2.intel.com/v1/dl/getContent/655258)
+
 #### Embedded Controller / Super I/O Datasheets
 + [Nuvoton NCT6796D LPC/eSPI SI/O](https://www.nuvoton.com/resource-files/NCT6796D_Datasheet_V0_6.pdf)
 
