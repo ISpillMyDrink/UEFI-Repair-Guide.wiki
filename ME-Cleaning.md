@@ -1,6 +1,6 @@
 _TODO_
 
-For a much more thorough explanation of the process, refer to [plutomaniac's post on the Win-Raid forum](https://www.win-raid.com/t1658f39-Guide-Clean-Dumped-Intel-Engine-CS-ME-CS-TXE-Regions-with-Data-Initialization.html).
+For a much more thorough explanation of the process, refer to [plutomaniac's post on the Win-Raid forum](https://winraid.level1techs.com/t/guide-clean-dumped-intel-me-txe-regions-with-data-initialization/31277).
 
 
 ## Case Studies
